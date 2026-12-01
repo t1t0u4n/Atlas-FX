@@ -1,16 +1,16 @@
 {
- "updated": "2026-11-30T19:30",
- "updatedLabel": "Lun. 30/11 · 19h30 (clôtures US du vendredi 27/11, séance de lundi en cours)",
+ "updated": "2026-12-01T19:30",
+ "updatedLabel": "Mar. 1/12 · 19h30 (clôtures US du lundi 30/11)",
  "account": {
   "size": 25000,
   "dailyLoss": 1250,
   "dailyGainCap": 800
  },
  "market": {
-  "src": "VIX et Peur & Avidité : fin de semaine du 27/11 (récap hebdo) · Lundi 30/11 : en séance",
+  "src": "VIX : clôture du lun. 30/11 · Peur & Avidité : dernière valeur connue (≈ 25, fin de semaine du 27/11)",
   "vix": {
-   "v": 23.81,
-   "p": 26.8,
+   "v": 21.96,
+   "p": 23.81,
    "hist": [
     {
      "d": "18/11",
@@ -51,6 +51,11 @@
      "d": "27/11",
      "v": 23.81,
      "fg": 25
+    },
+    {
+     "d": "30/11",
+     "v": 21.96,
+     "fg": null
     }
    ]
   },
@@ -58,9 +63,50 @@
    "v": 25,
    "p": 15
   },
-  "context": "Wall Street sort de sa meilleure semaine depuis avril 2025 (Nasdaq +6,7 %, S&P 500 +5,6 %, Dow +5,5 %). Lundi 30/11 en séance : la tech prolonge le rebond (Broadcom désignée meilleur choix semi-conducteurs par Morgan Stanley, Micron en hausse), alors que Nvidia recule. Le dollar termine novembre près de son plus haut de 20 mois."
+  "context": "Lundi 30/11 : deuxième séance de hausse (S&P 500 +0,65 %, Nasdaq +1,45 %), le VIX recule à 21,96. Novembre se termine quand même en baisse pour les trois indices. Mardi 1/12 en séance : JOLTS au plus haut depuis mai 2024, le 10 ans repasse au-dessus de 5 % et l'USDJPY franchit 160."
  },
  "morning": [
+  {
+   "d": "01/12/26",
+   "tone": "up",
+   "ccy": {
+    "USD": [
+     "haussier",
+     "JOLTS au plus haut depuis mai 2024, ISM au-dessus des attentes et 10 ans au-dessus de 5 %"
+    ],
+    "EUR": [
+     "baissier",
+     "inflation à 3,7 % sous les attentes, EURUSD vers 1,0858, nouveau plus bas depuis mars 2025"
+    ],
+    "GBP": [
+     "neutre/baissier",
+     "Breeden prudente sur la suite, GBPUSD vers 1,302 près de 1,30"
+    ],
+    "JPY": [
+     "neutre",
+     "hausse de décembre confirmée par des sources, mais USDJPY au-dessus de 160 et risque d'intervention"
+    ],
+    "CHF": [
+     "neutre",
+     "franc faible avec le retour du risque (USDCHF vers 0,846), inflation suisse demain"
+    ],
+    "CAD": [
+     "neutre",
+     "PMI à 50,1 et pétrole en hausse, le huard résiste au dollar"
+    ],
+    "AUD": [
+     "neutre/baissier",
+     "Bullock ferme, mais déficit courant creusé avant le PIB de demain"
+    ],
+    "NZD": [
+     "baissier",
+     "léger rebond vers 0,544 grâce au climat de risque"
+    ]
+   },
+   "pos": "EURJPY SHORT : SL à break-even, paire vers 174,2, gain latent d'environ +85 $ (≈ 0,9 R). AUDCHF SHORT : paire vers 0,563, SL (0,5620) très probablement touché, perte d'environ 1 % à vérifier sur la plateforme.",
+   "next": "Mer. 2/12 : PIB australien T3 (1h30), inflation suisse, ADP. Jeu. 3/12 : ISM services. Ven. 4/12 : emploi américain (+90 000 attendu) et canadien. RBA le 8/12, Fed les 8-9/12, BoC et RBNZ le 9/12, BNS le 10/12, BCE et BoE le 17/12, BoJ les 17-18/12.",
+   "key": "Des offres d'emploi américaines au plus haut depuis plus de deux ans poussent le 10 ans au-dessus de 5 % et relancent le dollar, ce qui envoie l'EURUSD à un nouveau plus bas malgré une inflation européenne plus faible et l'USDJPY au-dessus de 160, en pleine zone d'intervention."
+  },
   {
    "d": "30/11/26",
    "tone": "up",
@@ -82,8 +128,8 @@
      "Ueda pousse vers une hausse en décembre, mais USDJPY bloqué vers 159,6"
     ],
     "CHF": [
-     "neutre/baissier",
-     "demande refuge en baisse, USDCHF vers 0,843"
+     "neutre/haussier",
+     "BNS inquiète de l'inflation, malgré un franc faible aujourd'hui (USDCHF vers 0,843)"
     ],
     "CAD": [
      "neutre/baissier",
@@ -98,7 +144,7 @@
      "nouveau plus bas depuis 2009 vers 0,542"
     ]
    },
-   "pos": "EURJPY SHORT : environ 0,2 lot à 174,897, SL 175,661, TP vers 173,142. Paire vers 173,8-173,9 : gain latent d'environ +130 $ (≈ 1,3 R), à 70 pips du TP. Stop à break-even conseillé avant l'emploi de vendredi.",
+   "pos": "EURJPY SHORT : stop passé à break-even (174,897), gain latent d'environ +130 $. AUDCHF SHORT ouvert ce soir à 0,55615 (SL 0,5620, TP 0,5386, risque 1 %).",
    "next": "Mar. 1/12 : ISM manufacturier et JOLTS, IPC flash zone euro. Mer. 2/12 : ADP, PIB australien T3, IPC suisse. Jeu. 3/12 : ISM services. Ven. 4/12 : emploi américain (+90 000 attendu) et canadien. RBA le 8/12, Fed les 8-9/12, BoC et RBNZ le 9/12, BNS le 10/12, BCE et BoE le 17/12, BoJ les 17-18/12.",
    "key": "Le dollar termine novembre près de son plus haut de 20 mois grâce aux flux de fin de mois et au retour du risque, ce qui pousse l'EURUSD vers 1,089 après la perspective négative sur la France et le kiwi à un nouveau plus bas depuis 2009, alors qu'Ueda rapproche une hausse de la BoJ en décembre."
   },
@@ -429,47 +475,6 @@
    "pos": "Short NZDJPY : paire vers 87,6, gain latent d'environ 180 $ (≈ 2 R).",
    "next": "Résultats de Nvidia le soir ; mer. 18 CPI britannique.",
    "key": "Le dollar touche un plus haut de 19 mois grâce aux paris sur plusieurs hausses de la Fed."
-  },
-  {
-   "d": "16/11/26",
-   "tone": "down",
-   "ccy": {
-    "USD": [
-     "haussier",
-     "indice dollar vers 103,5 malgré l'Empire State, Warsh muet sur les taux"
-    ],
-    "EUR": [
-     "neutre/baissier",
-     "production industrielle en chute, EURUSD au contact de 1,10"
-    ],
-    "GBP": [
-     "neutre",
-     "BoE ferme, mais GBPUSD bloqué vers 1,32"
-    ],
-    "JPY": [
-     "neutre/baissier",
-     "PIB du T3 négatif, mais intervention crainte sous 160"
-    ],
-    "CHF": [
-     "baissier",
-     "devise de financement face à une Fed qui resserre"
-    ],
-    "CAD": [
-     "baissier",
-     "CPI sous les attentes et sous-jacent vers 2 %, USDCAD vers 1,43"
-    ],
-    "AUD": [
-     "baissier",
-     "chiffres chinois décevants, plus bas depuis le début d'année"
-    ],
-    "NZD": [
-     "baissier",
-     "nouveau plus bas depuis avril 2025"
-    ]
-   },
-   "pos": "Short NZDJPY : paire vers 88,0, gain latent d'environ 110 $ (≈ 1,4 R).",
-   "next": "Minutes RBA et Bullock ; mar. 17 emploi britannique et Nvidia.",
-   "key": "Le CPI canadien plus doux éloigne une nouvelle hausse de la BoC, et les chiffres chinois envoient l'AUD et le NZD à de nouveaux plus bas."
   }
  ],
  "macro": [
@@ -673,13 +678,24 @@
  "cotDate": "17/11",
  "trades": [
   {
+   "a": "AUDCHF",
+   "s": "SHORT",
+   "e": "En cours",
+   "q": "⭐⭐⭐⭐⭐",
+   "d": "2026-11-30",
+   "g": null,
+   "r": "N/A",
+   "risk": 0.01,
+   "rr": 3
+  },
+  {
    "a": "EURJPY",
    "s": "SHORT",
    "e": "En cours",
    "q": "⭐⭐⭐½",
    "d": "2026-11-26",
    "g": null,
-   "r": "N/A",
+   "r": "BE",
    "risk": 0.0038,
    "rr": 2.3
   },
@@ -877,41 +893,50 @@
    "side": "SHORT",
    "lot": "≈ 0,2",
    "entry": "174,897",
-   "sl": "175,661",
+   "sl": "174,897 (BE)",
    "tp": "173,142",
-   "status": "Gain latent d'environ +130 $ (≈ 1,3 R), paire vers 173,8-173,9, à 70 pips du TP. Perspective négative sur la France et ton ferme d'Ueda dans le sens du trade : stop à break-even conseillé avant l'emploi américain de vendredi."
+   "status": "Stop à break-even depuis le 30/11 : plus de risque. Paire vers 174,2, gain latent d'environ +85 $. Une intervention japonaise au-dessus de 160 jouerait en sa faveur."
+  },
+  {
+   "pair": "AUDCHF",
+   "side": "SHORT",
+   "lot": "risque 1 %",
+   "entry": "0,55615",
+   "sl": "0,5620",
+   "tp": "0,5386",
+   "status": "Paire vers 0,563 en fin de séance européenne : le SL a très probablement été touché (≈ −1 %). À vérifier sur la plateforme puis à mettre à jour dans le Track Record."
   }
  ],
  "alerts": [
   {
    "lvl": "high",
-   "t": "EURJPY : protéger le gain",
-   "x": "Le short est à environ +130 $ (≈ 1,3 R), à 70 pips du TP. Avec l'IPC zone euro demain et l'emploi américain vendredi, passer le stop à break-even sécurise le trade."
+   "t": "AUDCHF : SL probablement touché",
+   "x": "Le rebond de l'AUD après Bullock et la chute du franc ont envoyé la paire vers 0,563, au-dessus de ton SL à 0,5620 (≈ −1 %). Vérifie sur la plateforme et mets à jour le Track Record."
   },
   {
    "lvl": "high",
-   "t": "USDJPY à 159,6, sous la zone d'intervention",
-   "x": "Ueda rapproche une hausse en décembre et le yen reste collé à 160. Une intervention ferait plonger les croisements yen (favorable à ton EURJPY), avec des écarts de prix importants."
+   "t": "Risque de 1 % sur l'AUDCHF",
+   "x": "C'est plus du double de tes trades récents (0,3 à 0,4 %), sur une entrée au marché prise avant le PIB australien. Respecte ta taille habituelle sur les prochains setups."
   },
   {
    "lvl": "high",
-   "t": "Semaine très chargée",
-   "x": "IPC zone euro et ISM mardi, PIB australien et IPC suisse mercredi, ISM services jeudi, emploi américain (+90 000 attendu) et canadien vendredi."
+   "t": "USDJPY au-dessus de 160",
+   "x": "L'USDJPY touche 160,44 avec le 10 ans américain au-dessus de 5 %. Le risque d'intervention du Japon est maximal : mouvements de 300 à 500 pips possibles sur tous les croisements yen."
   },
   {
    "lvl": "med",
-   "t": "EUR au plus bas de 20 mois",
-   "x": "L'EURUSD teste 1,088-1,089 après la perspective négative de S&P sur la France. ING voit ce support testé par de bons chiffres américains cette semaine."
+   "t": "EURUSD au plus bas depuis mars 2025",
+   "x": "L'inflation de la zone euro à 3,7 % (3,9 % attendu) et des JOLTS solides envoient l'EURUSD vers 1,0858. Ton EURJPY profite de la faiblesse de l'euro."
   },
   {
    "lvl": "med",
-   "t": "NZD et AUD : nouveaux plus bas, COT extrêmes",
-   "x": "Le NZDUSD touche 0,5422, plus bas depuis 2009, et l'AUD recule avec le cuivre. Les fonds sont déjà très vendeurs (82,3 % et 76,4 %) : risque de rachat brutal."
+   "t": "Données clés jusqu'à vendredi",
+   "x": "PIB australien et inflation suisse demain, ISM services jeudi, emploi américain et canadien vendredi."
   },
   {
    "lvl": "med",
-   "t": "CAD : Macro Map neutre, Morning neutre à baissier",
-   "x": "Le PIB du T3 (+2,2 % annualisé) soutient une hausse de la BoC le 9/12, mais le dollar fort freine le huard. L'emploi de vendredi tranchera."
+   "t": "CHF : Macro Map neutre, Morning neutre à haussier puis neutre",
+   "x": "La BNS s'inquiète de l'inflation, mais le franc chute avec le retour du risque. L'inflation suisse de demain tranchera."
   }
  ],
  "calendar": [
@@ -1199,7 +1224,7 @@
   "Risque : 3★ = 0,3 % · 4★ = 0,5-0,7 % · 5★ = 1 %."
  ],
  "stocks": {
-  "context": "Wall Street enchaîne après sa meilleure semaine depuis avril 2025 : la tech mène, mais le leadership change (Broadcom préférée à Nvidia par Morgan Stanley). Le S&P 500 reste à environ 6 % de son record ; l'ISM mardi et l'emploi vendredi diront si le rebond tient face à une Fed qui monte encore.",
+  "context": "La tech prolonge le rebond pour la deuxième séance, mais la hausse reste étroite et novembre se solde par une baisse des trois indices. Le 10 ans au-dessus de 5 % après les JOLTS est le nouveau test pour les valorisations avant l'emploi de vendredi.",
   "criteria": [
    "Thèse en une phrase : pourquoi cette entreprise, pourquoi maintenant",
    "Croissance du chiffre d'affaires et des bénéfices",
@@ -1210,42 +1235,82 @@
    "Niveau technique d'entrée, stop et objectif"
   ],
   "market": {
-   "date": "Ven. 27/11 (clôture) · lundi 30/11 en séance",
+   "date": "Lun. 30/11 (clôture)",
    "idx": [
     {
      "n": "S&P 500",
-     "v": "7 297,49",
-     "c": 1.6,
-     "w": 5.6
+     "v": "7 344,73",
+     "c": 0.65,
+     "w": null
     },
     {
      "n": "Nasdaq Composite",
-     "v": "24 129,50",
-     "c": 2.31,
-     "w": 6.7
+     "v": "24 479,21",
+     "c": 1.45,
+     "w": null
     },
     {
      "n": "Dow Jones",
-     "v": "50 774,94",
-     "c": 1.18,
-     "w": 5.5
+     "v": "50 823,73",
+     "c": 0.1,
+     "w": null
     },
     {
      "n": "VIX",
-     "v": "23,81",
-     "c": -11.2,
-     "w": -33.7
+     "v": "21,96",
+     "c": -7.77,
+     "w": null
     }
    ],
    "notes": [
-    "Semaine de Thanksgiving : Nasdaq +6,7 %, S&P 500 +5,6 %, Dow +5,5 %, meilleure semaine depuis avril 2025.",
-    "Lundi 30/11 en séance : Nasdaq environ +1 %, S&P 500 +0,6 %, Dow +0,3 % ; Broadcom +4 % après le choix de Morgan Stanley, Micron +5 %, Nvidia en baisse.",
-    "Le S&P 500 reste environ 6 % sous son record d'octobre, après une chute de plus de 11 % en novembre."
+    "Lundi 30/11 : deuxième séance de hausse, menée par l'IA, les puces et la cybersécurité ; hausse étroite (plus de baisses que de hausses), valeurs défensives délaissées.",
+    "Novembre se termine en baisse pour les trois indices, après un passage en correction (plus de 10 % sous les records).",
+    "Mardi 1/12 en séance : JOLTS à 7,74 M (plus haut depuis mai 2024), 10 ans au-dessus de 5 %, Nasdaq 100 environ +1,3 % selon ton Morning."
    ],
-   "src": "Récap hebdo, Zacks, AP, 24/7 Wall St., CNBC TV18"
+   "src": "AP, Capp Notes, Kalkine, Stock Market Watch, CNBC"
   }
  },
  "news": [
+  {
+   "d": "30/11",
+   "src": "AP",
+   "t": "How major US stock indexes fared Monday 11/30/2026",
+   "fr": "S&P 500 +0,6 % à 7 344,73, Nasdaq +1,4 % à 24 479,21, Dow +0,1 % à 50 823,73.",
+   "url": "https://www.ctpost.com/business/article/how-major-us-stock-indexes-fared-monday-11-30-2026-22557302.php",
+   "tag": "Actions"
+  },
+  {
+   "d": "30/11",
+   "src": "Kalkine",
+   "t": "Why the VIX Eased Below 22 as Wall Street Closed Out November",
+   "fr": "Le VIX recule de 1,85 point à 21,96, après 23,81 vendredi.",
+   "url": "https://kalkine.com/news/general-news/why-the-vix-eased-below-22-as-wall-street-closed-out-november",
+   "tag": "Macro"
+  },
+  {
+   "d": "30/11",
+   "src": "Capp Notes",
+   "t": "Closing Look — Monday, November 30, 2026",
+   "fr": "Hausse étroite menée par l'IA et les puces ; les trois indices finissent novembre en baisse, le dollar vise un plus haut de 20 mois.",
+   "url": "https://cappnotes.substack.com/p/closing-look-monday-november-30-2026",
+   "tag": "Actions"
+  },
+  {
+   "d": "30/11",
+   "src": "CNBC",
+   "t": "Nasdaq rises more than 1% Monday, but index posts back-to-back monthly losses",
+   "fr": "Les trois indices sont passés en correction en novembre avant de rebondir ; Nvidia finit à +1 %.",
+   "url": "https://cnbc.com/2026/11/29/stock-market-today-live-updates.html",
+   "tag": "Actions"
+  },
+  {
+   "d": "30/11",
+   "src": "Stock Market Watch",
+   "t": "Market Digest — Monday, November 30, 2026",
+   "fr": "Russell 2000 quasi stable (+0,04 %), or vers 3 653 $.",
+   "url": "https://stockmarketwatch.com/digest/2026-11-30",
+   "tag": "Actions"
+  },
   {
    "d": "30/11",
    "src": "Zacks",
@@ -1364,46 +1429,6 @@
    "t": "How major US stock indexes fared Tuesday 11/24/2026",
    "fr": "Le S&P 500 perd 0,5 % (8e baisse en 9 séances) et le Nasdaq 1,5 %, alors que le Dow gagne plus de 400 points.",
    "url": "https://wtop.com/national/2026/11/how-major-us-stock-indexes-fared-tuesday-11-24-2026",
-   "tag": "Actions"
-  },
-  {
-   "d": "24/11",
-   "src": "Capp Notes",
-   "t": "Closing Look — Tuesday, November 24, 2026",
-   "fr": "Le rebond de l'IA s'essouffle ; le Dow clôture au-dessus de 50 000 points pour la première fois.",
-   "url": "https://cappnotes.substack.com/p/closing-look-tuesday-november-24",
-   "tag": "Actions"
-  },
-  {
-   "d": "23/11",
-   "src": "CNBC",
-   "t": "Dow soars 1,400 points; Nasdaq surges 6% in its best day since April 2025",
-   "fr": "S&P 500 +4,73 % à 7 237,17 et Nasdaq +6,51 % à 24 089,56 à la clôture.",
-   "url": "https://www.cnbc.com/2026/11/22/stock-market-today-live-updates.html",
-   "tag": "Actions"
-  },
-  {
-   "d": "23/11",
-   "src": "NBC News",
-   "t": "Stocks surge in best day since 2025 after Jensen Huang returns to Nvidia",
-   "fr": "Nvidia clôture à +31,5 %, environ 950 Md$ gagnés : la plus forte hausse en valeur de l'histoire en une séance.",
-   "url": "https://www.nbcnews.com/business/markets/stocks-rebound-ai-tech-selloff-nvidia-rcna610833",
-   "tag": "Actions"
-  },
-  {
-   "d": "24/11",
-   "src": "Yahoo Finance",
-   "t": "Chip stocks led a $3 trillion comeback on Monday — now comes Turnaround Tuesday",
-   "fr": "Le S&P 500 a gagné environ 3 000 Md$ lundi ; historiquement, la semaine qui suit ce type de rebond est souvent agitée.",
-   "url": "https://finance.yahoo.com/markets/article/chip-stocks-led-a-3-trillion-comeback-on-monday--now-comes-turnaround-tuesday-chart-of-the-day-110000187.html",
-   "tag": "Actions"
-  },
-  {
-   "d": "24/11",
-   "src": "CNBC",
-   "t": "Nasdaq declines as Nvidia slides, giving back part of Monday's rally",
-   "fr": "Mardi en séance, le Nasdaq recule et rend une partie du rallye de lundi.",
-   "url": "https://cnbc.com/2026/11/23/stock-market-today-live-updates.html",
    "tag": "Actions"
   }
  ],
