@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-01T19:30",
- "updatedLabel": "Mar. 1/12 · 19h30 (clôtures US du lundi 30/11)",
+ "updated": "2026-12-02T19:30",
+ "updatedLabel": "Mer. 2/12 · 19h30 (clôtures US du mardi 1/12)",
  "account": {
   "size": 25000,
   "dailyLoss": 1250,
   "dailyGainCap": 800
  },
  "market": {
-  "src": "VIX : clôture du lun. 30/11 · Peur & Avidité : dernière valeur connue (≈ 25, fin de semaine du 27/11)",
+  "src": "VIX : clôture du mar. 1/12 · Peur & Avidité : dernière valeur connue (≈ 25, fin de semaine du 27/11)",
   "vix": {
-   "v": 21.96,
-   "p": 23.81,
+   "v": 19.26,
+   "p": 21.96,
    "hist": [
     {
      "d": "18/11",
@@ -56,6 +56,11 @@
      "d": "30/11",
      "v": 21.96,
      "fg": null
+    },
+    {
+     "d": "01/12",
+     "v": 19.26,
+     "fg": null
     }
    ]
   },
@@ -63,9 +68,50 @@
    "v": 25,
    "p": 15
   },
-  "context": "Lundi 30/11 : deuxième séance de hausse (S&P 500 +0,65 %, Nasdaq +1,45 %), le VIX recule à 21,96. Novembre se termine quand même en baisse pour les trois indices. Mardi 1/12 en séance : JOLTS au plus haut depuis mai 2024, le 10 ans repasse au-dessus de 5 % et l'USDJPY franchit 160."
+  "context": "Mardi 1/12 : troisième séance de hausse (S&P 500 +0,81 %, Nasdaq +1,31 %), le S&P 500 repasse au-dessus de sa moyenne mobile à 200 jours et le VIX clôture sous 20 pour la première fois depuis le 13/11. Mercredi 2/12 : l'indice dollar touche un plus haut de 21 mois, l'USDJPY dépasse 161 et le 10 ans reste au-dessus de 5 %."
  },
  "morning": [
+  {
+   "d": "02/12/26",
+   "tone": "down",
+   "ccy": {
+    "USD": [
+     "haussier",
+     "ADP à 76 000 proche des attentes, indice dollar au plus haut de 21 mois vers 104,8"
+    ],
+    "EUR": [
+     "baissier",
+     "chômage à 6,6 % au-dessus des attentes, EURUSD vers 1,0837, nouveau plus bas depuis mars 2025"
+    ],
+    "GBP": [
+     "neutre/baissier",
+     "Mann ferme, mais GBPUSD bloqué vers 1,30"
+    ],
+    "JPY": [
+     "neutre",
+     "USDJPY au-dessus de 161, risque d'intervention avant l'échange Katayama-Bessent"
+    ],
+    "CHF": [
+     "neutre/baissier",
+     "inflation à 1,4 % conforme, hausse de la BNS peu probable en décembre"
+    ],
+    "CAD": [
+     "neutre",
+     "pétrole en hausse, USDCAD vers 1,427"
+    ],
+    "AUD": [
+     "baissier",
+     "PIB à 0,3 % sous les attentes, AUDUSD vers 0,6625"
+    ],
+    "NZD": [
+     "baissier",
+     "toujours près du plus bas depuis 2009 vers 0,543"
+    ]
+   },
+   "pos": "EURJPY SHORT : la paire est montée vers 175,24, stop à break-even très probablement touché (≈ 0 $). AUDCHF SHORT : paire vers 0,561-0,563, au-dessus du SL, perte d'environ 1 % très probable. À vérifier sur la plateforme.",
+   "next": "Jeu. 3/12 : ISM services et échange Katayama-Bessent (15h). Ven. 4/12 : emploi américain (+90 000 attendu) et canadien. RBA le 8/12, Fed les 8-9/12, BoC et RBNZ le 9/12, BNS et IPC américain le 10/12, BCE et BoE le 17/12, BoJ les 17-18/12.",
+   "key": "Le dollar touche un nouveau plus haut de 21 mois avec un 10 ans au-dessus de 5 %, ce qui envoie l'USDJPY au-dessus de 161 et place une intervention japonaise au premier plan, alors que le PIB australien décevant et le chômage européen en hausse affaiblissent l'AUD et l'EUR."
+  },
   {
    "d": "01/12/26",
    "tone": "up",
@@ -434,47 +480,6 @@
    "pos": "Short NZDJPY : plus bas vers 87,31-87,34, quelques pips au-dessus du TP. Gain latent d'environ 225 $ (≈ 2,8 R).",
    "next": "Minutes du FOMC le soir ; jeu. 19 IPO d'Anthropic et sommet de Shenzhen.",
    "key": "Waller pousse le dollar à un nouveau plus haut alors que le CPI britannique affaiblit la livre."
-  },
-  {
-   "d": "17/11/26",
-   "tone": "down",
-   "ccy": {
-    "USD": [
-     "haussier",
-     "indice dollar au plus haut depuis 19 mois, ventes au détail solides et Musalem très ferme"
-    ],
-    "EUR": [
-     "neutre/baissier",
-     "ZEW solide, mais EURUSD sous 1,10, au plus bas depuis mai 2025"
-    ],
-    "GBP": [
-     "neutre",
-     "chômage en baisse, mais salaires et offres d'emploi en recul"
-    ],
-    "JPY": [
-     "neutre/baissier",
-     "USDJPY bloqué sous 160 par la crainte d'intervention"
-    ],
-    "CHF": [
-     "baissier",
-     "USDCHF au plus haut depuis 18 mois"
-    ],
-    "CAD": [
-     "neutre/baissier",
-     "pas de donnée, USDCAD vers 1,43"
-    ],
-    "AUD": [
-     "baissier",
-     "minutes de la RBA fermes, sans effet face au dollar"
-    ],
-    "NZD": [
-     "baissier",
-     "anticipations d'inflation stables, NZDUSD vers 0,55"
-    ]
-   },
-   "pos": "Short NZDJPY : paire vers 87,6, gain latent d'environ 180 $ (≈ 2 R).",
-   "next": "Résultats de Nvidia le soir ; mer. 18 CPI britannique.",
-   "key": "Le dollar touche un plus haut de 19 mois grâce aux paris sur plusieurs hausses de la Fed."
   }
  ],
  "macro": [
@@ -895,7 +900,7 @@
    "entry": "174,897",
    "sl": "174,897 (BE)",
    "tp": "173,142",
-   "status": "Stop à break-even depuis le 30/11 : plus de risque. Paire vers 174,2, gain latent d'environ +85 $. Une intervention japonaise au-dessus de 160 jouerait en sa faveur."
+   "status": "La paire est montée vers 175,24 avec la chute du yen : stop à break-even très probablement touché, résultat ≈ 0 $. À vérifier puis à clôturer dans le Track Record."
   },
   {
    "pair": "AUDCHF",
@@ -904,39 +909,39 @@
    "entry": "0,55615",
    "sl": "0,5620",
    "tp": "0,5386",
-   "status": "Paire vers 0,563 en fin de séance européenne : le SL a très probablement été touché (≈ −1 %). À vérifier sur la plateforme puis à mettre à jour dans le Track Record."
+   "status": "Paire vers 0,561-0,563, au-dessus du SL depuis mardi : perte d'environ 1 % (−1 R) très probable. À vérifier puis à clôturer dans le Track Record."
   }
  ],
  "alerts": [
   {
    "lvl": "high",
-   "t": "AUDCHF : SL probablement touché",
-   "x": "Le rebond de l'AUD après Bullock et la chute du franc ont envoyé la paire vers 0,563, au-dessus de ton SL à 0,5620 (≈ −1 %). Vérifie sur la plateforme et mets à jour le Track Record."
+   "t": "Deux positions à vérifier et clôturer",
+   "x": "EURJPY : stop à break-even probablement touché (≈ 0 $). AUDCHF : SL probablement touché (≈ −1 %). Les deux sont encore « En cours » dans le Track Record."
   },
   {
    "lvl": "high",
-   "t": "Risque de 1 % sur l'AUDCHF",
-   "x": "C'est plus du double de tes trades récents (0,3 à 0,4 %), sur une entrée au marché prise avant le PIB australien. Respecte ta taille habituelle sur les prochains setups."
+   "t": "USDJPY au-dessus de 161",
+   "x": "Plus haut depuis l'intervention de juillet. Katayama parle à Bessent jeudi à 15h : risque d'intervention conjointe, avec des mouvements de plusieurs centaines de pips sur les croisements yen."
   },
   {
    "lvl": "high",
-   "t": "USDJPY au-dessus de 160",
-   "x": "L'USDJPY touche 160,44 avec le 10 ans américain au-dessus de 5 %. Le risque d'intervention du Japon est maximal : mouvements de 300 à 500 pips possibles sur tous les croisements yen."
+   "t": "Bilan de la semaine : −1 R probable",
+   "x": "Après le CADJPY (−0,4 %), l'AUDCHF coûterait environ 1 %. Trois entrées prises juste avant une annonce majeure en une semaine : reprends ta taille habituelle (0,3 à 0,4 %) et évite d'entrer avant les chiffres."
   },
   {
    "lvl": "med",
-   "t": "EURUSD au plus bas depuis mars 2025",
-   "x": "L'inflation de la zone euro à 3,7 % (3,9 % attendu) et des JOLTS solides envoient l'EURUSD vers 1,0858. Ton EURJPY profite de la faiblesse de l'euro."
+   "t": "Emploi américain vendredi",
+   "x": "+90 000 attendu, chômage à 4,1 %. Avec un 10 ans au-dessus de 5 %, un chiffre fort pousserait encore le dollar et l'USDJPY."
   },
   {
    "lvl": "med",
-   "t": "Données clés jusqu'à vendredi",
-   "x": "PIB australien et inflation suisse demain, ISM services jeudi, emploi américain et canadien vendredi."
+   "t": "EUR et AUD en baisse",
+   "x": "EURUSD à un nouveau plus bas depuis mars 2025 (1,0837), AUD affaibli par un PIB à 0,3 %. Les biais du Morning et de la Macro Map concordent."
   },
   {
    "lvl": "med",
-   "t": "CHF : Macro Map neutre, Morning neutre à haussier puis neutre",
-   "x": "La BNS s'inquiète de l'inflation, mais le franc chute avec le retour du risque. L'inflation suisse de demain tranchera."
+   "t": "VIX sous 20",
+   "x": "Le VIX clôture à 19,3, son plus bas depuis le 12-13/11 : le climat redevient neutre après trois semaines de tension."
   }
  ],
  "calendar": [
@@ -1123,6 +1128,13 @@
    "imp": 2
   },
   {
+   "d": "2026-12-03",
+   "h": "15:00",
+   "ccy": "JPY",
+   "ev": "Échange Katayama-Bessent sur le yen",
+   "imp": 3
+  },
+  {
    "d": "2026-12-04",
    "h": "",
    "ccy": "USD",
@@ -1193,6 +1205,13 @@
    "imp": 3
   },
   {
+   "d": "2026-12-10",
+   "h": "14:30",
+   "ccy": "USD",
+   "ev": "IPC américain",
+   "imp": 3
+  },
+  {
    "d": "2026-12-17",
    "h": "",
    "ccy": "GBP",
@@ -1224,7 +1243,7 @@
   "Risque : 3★ = 0,3 % · 4★ = 0,5-0,7 % · 5★ = 1 %."
  ],
  "stocks": {
-  "context": "La tech prolonge le rebond pour la deuxième séance, mais la hausse reste étroite et novembre se solde par une baisse des trois indices. Le 10 ans au-dessus de 5 % après les JOLTS est le nouveau test pour les valorisations avant l'emploi de vendredi.",
+  "context": "Le rebond de l'IA tient pour la troisième séance et le S&P 500 reprend sa moyenne à 200 jours, alors que le VIX repasse sous 20. Le 10 ans au-dessus de 5 % reste le principal frein avant l'ISM services jeudi et l'emploi vendredi.",
   "criteria": [
    "Thèse en une phrase : pourquoi cette entreprise, pourquoi maintenant",
    "Croissance du chiffre d'affaires et des bénéfices",
@@ -1235,42 +1254,82 @@
    "Niveau technique d'entrée, stop et objectif"
   ],
   "market": {
-   "date": "Lun. 30/11 (clôture)",
+   "date": "Mar. 1/12 (clôture)",
    "idx": [
     {
      "n": "S&P 500",
-     "v": "7 344,73",
-     "c": 0.65,
-     "w": null
+     "v": "7 404,20",
+     "c": 0.81,
+     "w": 1.5
     },
     {
      "n": "Nasdaq Composite",
-     "v": "24 479,21",
-     "c": 1.45,
-     "w": null
+     "v": "24 800,05",
+     "c": 1.31,
+     "w": 2.8
     },
     {
      "n": "Dow Jones",
-     "v": "50 823,73",
-     "c": 0.1,
-     "w": null
+     "v": "50 935,33",
+     "c": 0.22,
+     "w": 0.3
     },
     {
      "n": "VIX",
-     "v": "21,96",
-     "c": -7.77,
+     "v": "19,26",
+     "c": -12.3,
      "w": null
     }
    ],
    "notes": [
-    "Lundi 30/11 : deuxième séance de hausse, menée par l'IA, les puces et la cybersécurité ; hausse étroite (plus de baisses que de hausses), valeurs défensives délaissées.",
-    "Novembre se termine en baisse pour les trois indices, après un passage en correction (plus de 10 % sous les records).",
-    "Mardi 1/12 en séance : JOLTS à 7,74 M (plus haut depuis mai 2024), 10 ans au-dessus de 5 %, Nasdaq 100 environ +1,3 % selon ton Morning."
+    "Mardi 1/12 : troisième séance de hausse, menée par les puces, l'infrastructure IA, l'énergie et les data centers ; la santé est le secteur le plus faible.",
+    "Le S&P 500 reprend sa moyenne mobile à 200 jours ; le VIX passe sous 20 pour la première fois depuis mi-novembre.",
+    "Variations « semaine » depuis la clôture du 27/11 (AP). Mercredi 2/12 : 10 ans au-dessus de 5 % et dollar au plus haut de 21 mois."
    ],
-   "src": "AP, Capp Notes, Kalkine, Stock Market Watch, CNBC"
+   "src": "AP, Capp Notes, Reading the Market, Stock Market Watch"
   }
  },
  "news": [
+  {
+   "d": "01/12",
+   "src": "AP",
+   "t": "How major US stock indexes fared Tuesday 12/1/2026",
+   "fr": "S&P 500 +0,8 % à 7 404,20, Nasdaq +1,3 % à 24 800,05, Dow +0,2 % à 50 935,33 ; la reprise de l'IA se poursuit.",
+   "url": "https://www.ctpost.com/business/article/how-major-us-stock-indexes-fared-tuesday-12-1-2026-22559093.php",
+   "tag": "Actions"
+  },
+  {
+   "d": "01/12",
+   "src": "Capp Notes",
+   "t": "Closing Look — Tuesday, December 1, 2026",
+   "fr": "Puces et infrastructures IA en tête ; rendements et pétrole en hausse, dollar au plus haut depuis mars 2025, yen au-delà du seuil d'intervention.",
+   "url": "https://cappnotes.substack.com/p/closing-look-tuesday-december-1-2026",
+   "tag": "Actions"
+  },
+  {
+   "d": "01/12",
+   "src": "Reading the Market",
+   "t": "AI stocks lead December rebound as S&P 500 reclaims its 200-day average",
+   "fr": "Le S&P 500 repasse au-dessus de sa moyenne à 200 jours ; le VIX clôture sous 20 pour la première fois depuis le 13/11.",
+   "url": "https://stephenkates.substack.com/p/reading-the-market-december-1-2026",
+   "tag": "Actions"
+  },
+  {
+   "d": "01/12",
+   "src": "TokenPost",
+   "t": "VIX Drops Nearly Three Points as Investors Return to U.S. Stocks",
+   "fr": "Le VIX recule de près de 3 points, à son plus bas niveau de clôture depuis le 12/11.",
+   "url": "https://www.tokenpost.com/news/investing/66489",
+   "tag": "Macro"
+  },
+  {
+   "d": "01/12",
+   "src": "Stock Market Watch",
+   "t": "Market Digest — Tuesday, December 1, 2026",
+   "fr": "Hausse portée par l'IA et un ISM meilleur que prévu ; santé et distribution à la traîne.",
+   "url": "https://stockmarketwatch.com/digest/2026-12-01",
+   "tag": "Actions"
+  },
   {
    "d": "30/11",
    "src": "AP",
@@ -1390,46 +1449,6 @@
    "fr": "Dernière clôture publiée du VIX : 26,80, après 28,29 le 25/11.",
    "url": "https://fred.stlouisfed.org/series/VIXCLS",
    "tag": "Macro"
-  },
-  {
-   "d": "25/11",
-   "src": "AP",
-   "t": "How major US stock indexes fared Wednesday 11/25/2026",
-   "fr": "Le S&P 500 finit à −0,3 % (7 182,78) après une chute de 3,2 % en séance ; le Dow gagne 0,3 % et le Nasdaq perd 0,6 %.",
-   "url": "https://wtop.com/national/2026/11/how-major-us-stock-indexes-fared-wednesday-11-25-2026",
-   "tag": "Actions"
-  },
-  {
-   "d": "25/11",
-   "src": "Swingfolio",
-   "t": "US Close Nov 25, 2026: S&P 500 -0.25%, NVDA -3.91%",
-   "fr": "Nvidia recule de 3,9 %, Amazon de 3,1 % ; HP bondit de 11,5 %. PCE sous-jacent à 3,3 % et nouveaux droits de douane.",
-   "url": "https://swingfolio.com/daily/us/2026-11-25/afternoon",
-   "tag": "Actions"
-  },
-  {
-   "d": "25/11",
-   "src": "ad-hoc-news",
-   "t": "VIX Closed Wednesday at 28.29 as Inflation Risks Rose",
-   "fr": "Le VIX clôture à 28,29 (+7,3 %) avec l'inflation, la révision du PIB et les nouveaux droits de douane.",
-   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closed-wednesday-at-28-29-as-inflation-risks-rose/70557948",
-   "tag": "Macro"
-  },
-  {
-   "d": "26/11",
-   "src": "MNI",
-   "t": "MNI INTERVIEW: Yen To Drive BOJ's Dec Hike Decision - Momma",
-   "fr": "Pour l'ex-directeur de la BoJ Kazuo Momma, un USDJPY vers 160 rendrait la hausse de décembre certaine.",
-   "url": "https://www.mnimarkets.com/mni-interview-yen-to-drive-bojs-dec-hike-decision-momma-1764132799889",
-   "tag": "FX"
-  },
-  {
-   "d": "24/11",
-   "src": "AP",
-   "t": "How major US stock indexes fared Tuesday 11/24/2026",
-   "fr": "Le S&P 500 perd 0,5 % (8e baisse en 9 séances) et le Nasdaq 1,5 %, alors que le Dow gagne plus de 400 points.",
-   "url": "https://wtop.com/national/2026/11/how-major-us-stock-indexes-fared-tuesday-11-24-2026",
-   "tag": "Actions"
   }
  ],
  "research": {
