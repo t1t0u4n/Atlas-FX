@@ -1358,7 +1358,7 @@
     {
      "n": "S&P 500",
      "v": "7 297,07",
-     "c": null,
+     "c": -1.47,
      "w": -0.01
     },
     {
@@ -1376,14 +1376,14 @@
     {
      "n": "VIX",
      "v": "21,67",
-     "c": null,
+     "c": 17.4,
      "w": -9.0
     }
    ],
    "notes": [
     "Semaine stable pour le S&P 500 (−0,01 %) malgré trois séances de hausse en début de semaine.",
     "Vendredi 4/12 : le Nasdaq chute de 2,4 % (OpenAI sous ses objectifs, Nvidia, bitcoin) et le VIX repasse au-dessus de 20.",
-    "Chiffres du S&P 500 et du VIX tirés de ton récap hebdo ; Nasdaq et Dow : dernière clôture connue (jeudi 3/12)."
+    "Chiffres du S&P 500 et du VIX tirés de ton récap hebdo (variations du jour calculées depuis jeudi) ; Nasdaq et Dow : dernière clôture connue (jeudi 3/12)."
    ],
    "src": "AP, Capp Notes, Market Scholars, Swingfolio"
   }
