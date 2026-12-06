@@ -7,10 +7,10 @@
   "dailyGainCap": 800
  },
  "market": {
-  "src": "VIX : clôture du jeu. 3/12 · Peur & Avidité : dernière valeur connue (≈ 25, fin de semaine du 27/11)",
+  "src": "VIX : clôture du 04/12 · Peur & Avidité : ≈ 32 au 02/12 (récap hebdo, valeur du 04/12 non trouvée)",
   "vix": {
-   "v": 18.46,
-   "p": 18.38,
+   "v": 21.67,
+   "p": 18.46,
    "hist": [
     {
      "d": "18/11",
@@ -71,14 +71,19 @@
      "d": "03/12",
      "v": 18.46,
      "fg": null
+    },
+    {
+     "d": "04/12",
+     "v": 21.67,
+     "fg": 32
     }
    ]
   },
   "fg": {
-   "v": 25,
-   "p": 15
+   "v": 32,
+   "p": 29
   },
-  "context": "Jeudi 3/12 : séance mitigée (S&P 500 +0,06 %, Nasdaq +0,34 %, Dow −0,2 %) après une alerte du gouvernement américain sur le chiffrement : le bitcoin tombe à un plus bas de deux ans, la cybersécurité s'envole. Vendredi 4/12 : l'emploi américain recule (−6 000) et casse l'élan du dollar, alors que le Nasdaq chute en séance (OpenAI, Nvidia environ −7 %)."
+  "context": "Semaine du 30/11 au 4/12 : le dollar touche un plus haut de 21 mois (105,31) avant que l'emploi négatif (−6 000) ne casse son élan. Le S&P 500 finit stable (7 297), le Nasdaq chute de 2,4 % vendredi (OpenAI, Nvidia, bitcoin) et le VIX remonte au-dessus de 20. L'or rebondit vers 3 793 $."
  },
  "morning": [
   {
@@ -499,22 +504,22 @@
    "cb": "Fed",
    "rate": "3,75-4,00 %",
    "next": "09/12",
-   "proba": "Hausse de 25 pb ≈ 99,2 % (29/11)",
+   "proba": "Hausse de 25 pb le 9/12 ≈ 95 %",
    "cpi": "3,7 % (sept.)",
    "core": "2,6 %",
-   "unemp": "4,1 %",
+   "unemp": "4,0 %",
    "pmiM": "55,5",
    "pmiS": "54,5",
    "gdp": "+4,3 % ann. (T3 révisé)",
    "cot": {
     "side": "acheteur",
-    "pct": 61.2,
+    "pct": 61.5,
     "net": null
    },
    "etat": "Hawkish",
-   "note": "Acheteur : hausse Fed de 25 pb le 09/12 pricée à 99,2 %, PIB T3 révisé à 4,3 %, PCE sous-jacent 3,3 %, Conference Board 103,3, COT acheteur (61,2 %) malgré des permis au plus bas.",
+   "note": "Acheteur : hausse Fed de 25 pb le 09/12 pricée à ~95 % malgré le NFP à -6k, chômage 4,0 %, ISM services 55,8, Michigan 55,7, COT acheteur (61,5 %).",
    "horizon": null,
-   "upd": "29/11",
+   "upd": "06/12",
    "url": "https://app.notion.com/p/451c6fc6303d83c592af01ddec64d4c0"
   },
   {
@@ -523,22 +528,22 @@
    "cb": "BCE",
    "rate": "2,50 % (dépôt)",
    "next": "17/12",
-   "proba": "Hausse du 17/12 quasi entièrement pricée",
-   "cpi": "4,0 % (oct.)",
-   "core": "2,6 %",
-   "unemp": "6,5 %",
+   "proba": "Hausse du 17/12 ≈ 98 %",
+   "cpi": "3,7 % (nov.)",
+   "core": "2,4 %",
+   "unemp": "6,6 %",
    "pmiM": "52,7",
    "pmiS": "51,2",
    "gdp": "+1,3 % a/a (T3)",
    "cot": {
     "side": "vendeur",
-    "pct": 61.8,
+    "pct": 58.4,
     "net": null
    },
    "etat": "N-Dovish",
-   "note": "Neutre à vendeur : hausse BCE du 17/12 déjà pricée, mais PMI services décevant (51,2), sentiment au plus bas depuis juin, inflation France/Espagne en net repli, Fed plus agressive et COT vendeur (61,8 %).",
+   "note": "Neutre à vendeur : hausse BCE du 17/12 déjà pricée (~98 %), IPC en repli à 3,7 % (sous-jacent 2,4 %), chômage 6,6 %, Fed plus agressive ; COT toujours vendeur (58,4 %) malgré des rachats.",
    "horizon": null,
-   "upd": "29/11",
+   "upd": "06/12",
    "url": "https://app.notion.com/p/318c6fc6303d837face68134c7e49961"
   },
   {
@@ -547,26 +552,26 @@
    "cb": "BoE",
    "rate": "4,00 %",
    "next": "17/12",
-   "proba": "Hausse ≈ 86 % (29/11)",
+   "proba": "Hausse du 17/12 ≈ 83 %",
    "cpi": "3,6 % (oct.)",
    "core": "2,8 %",
    "unemp": "4,6 %",
-   "pmiM": "52,8",
-   "pmiS": "52,0",
+   "pmiM": "53,0",
+   "pmiS": "53,3",
    "gdp": "+0,7 % t/t (T3)",
    "cot": {
     "side": "vendeur",
-    "pct": 59.3,
+    "pct": 60.7,
     "net": null
    },
    "etat": "N-Hawkish",
-   "note": "Neutre à acheteur : hausse BoE du 17/12 pricée à 86 % (contre 76 %), PMI composite flash 52,3 au-dessus des attentes et CBI +9, COT vendeur en couverture (59,3 %), mais services au plus bas depuis 5 mois, IPC 3,6 % sous consensus et salaires en ralentissement.",
+   "note": "Neutre à acheteur : hausse BoE du 17/12 pricée à ~83 %, PMI finaux révisés en hausse (services 53,3, manufacturier 53,0), mais Breeden prudente et COT encore vendeur (60,7 %).",
    "horizon": [
     "Neutre / haussier",
     "Neutre",
     "Neutre"
    ],
-   "upd": "29/11",
+   "upd": "06/12",
    "url": "https://app.notion.com/p/a27c6fc6303d824d8ce881caaf2d5908"
   },
   {
@@ -575,7 +580,7 @@
    "cb": "BoJ",
    "rate": "1,25 %",
    "next": "18/12",
-   "proba": "Hausse à 1,50 % ≈ 80 % (swaps)",
+   "proba": "Hausse à 1,50 % le 18/12 ≈ 86 %",
    "cpi": "2,3 % (oct.)",
    "core": "2,2 %",
    "unemp": "2,4 %",
@@ -584,13 +589,13 @@
    "gdp": "−0,1 % ann. (T3)",
    "cot": {
     "side": "acheteur",
-    "pct": 64.5,
+    "pct": 62.2,
     "net": null
    },
    "etat": "N-Hawkish",
-   "note": "Neutre à acheteur : swaps à ~80 % pour 1,50 % le 18/12, Tamura vise ~2 %, IPC Tokyo 2,9 %, COT acheteur (64,5 %) ; mais PMI services 50,5, PIB T3 à l'arrêt et USDJPY à 159,5.",
+   "note": "Neutre à acheteur : hausse BoJ du 18/12 à ~86 % après Ueda, ventes au détail +3,6 %, chômage 2,4 % ; mais COT acheteur en net repli (62,2 %), production en baisse et USDJPY vers 159.",
    "horizon": null,
-   "upd": "29/11",
+   "upd": "06/12",
    "url": "https://app.notion.com/p/9e6c6fc6303d83ae888a01072645edf2"
   },
   {
@@ -599,22 +604,22 @@
    "cb": "BNS",
    "rate": "0,00 %",
    "next": "10/12",
-   "proba": "Hausse ≈ 24,5 % (73 % d'ici mars 2027)",
-   "cpi": "1,5 % (oct.)",
-   "core": "0,5 %",
+   "proba": "Hausse du 10/12 ≈ 14 % (mars 2027 ≈ 77 %)",
+   "cpi": "1,4 % (nov.)",
+   "core": "0,6 %",
    "unemp": "3,0 %",
    "pmiM": "56,7",
    "pmiS": "59,9",
    "gdp": "+0,2 % t/t (T3)",
    "cot": {
     "side": "vendeur",
-    "pct": 55.5,
+    "pct": 57.0,
     "net": null
    },
    "etat": "Neutre",
-   "note": "Neutre : paris de hausse BNS relevés (24,5 % en décembre, 73 % en mars 2027) et ZEW à 2,3, mais taux à 0 % et PIB T3 à +0,2 % t/t ; COT vendeur (55,5 %) en reflux.",
+   "note": "Neutre : hausse BNS en mars 2027 pricée (~77 %) et ventes au détail +3,8 %, mais hausse du 10/12 à 14 % seulement, IPC en repli à 1,4 %, KOF en baisse et COT plus vendeur (57,0 %).",
    "horizon": null,
-   "upd": "29/11",
+   "upd": "06/12",
    "url": "https://app.notion.com/p/952c6fc6303d83f8871b814abcda821a"
   },
   {
@@ -623,22 +628,22 @@
    "cb": "BoC",
    "rate": "2,50 %",
    "next": "09/12",
-   "proba": "Hausse ≈ 77-84 % (29/11)",
+   "proba": "Hausse du 9/12 > 90 %",
    "cpi": "3,1 % (oct.)",
    "core": "1,8 % (trim)",
-   "unemp": "6,7 %",
+   "unemp": "6,4 %",
    "pmiM": "49,6",
-   "pmiS": "48,1",
-   "gdp": "+0,8 % t/t (T2)",
+   "pmiS": "47,7",
+   "gdp": "+0,5 % t/t (T3)",
    "cot": {
     "side": "vendeur",
-    "pct": 58.4,
+    "pct": 65.8,
     "net": null
    },
-   "etat": "Neutre",
-   "note": "Neutre : Macklem hawkish (24/11) fait remonter la hausse BoC du 09/12 à ~77-84 % mais la Fed monte aussi, activité faible et COT vendeur (58,4 %). PIB T3 le 30/11, emploi le 04/12.",
+   "etat": "N-Hawkish",
+   "note": "Neutre à acheteur : PIB T3 +0,5 % t/t et emploi +23,9k (chômage 6,4 %) valident une hausse BoC le 09/12 pricée à plus de 90 % ; freins : PMI services 47,7, Fed en hausse et COT très vendeur (65,8 %).",
    "horizon": null,
-   "upd": "29/11",
+   "upd": "06/12",
    "url": "https://app.notion.com/p/525c6fc6303d82339a1c81b33754912e"
   },
   {
@@ -647,22 +652,22 @@
    "cb": "RBA",
    "rate": "4,85 %",
    "next": "08/12",
-   "proba": "Pause ≈ 80 %, baisses en 2027",
+   "proba": "Pause du 8/12 ≈ 97 %, baisses en 2027",
    "cpi": "4,9 % (oct.)",
    "core": "3,8 % (trim)",
    "unemp": "4,9 %",
-   "pmiM": "48,7",
-   "pmiS": "46,2",
-   "gdp": "+0,4 % t/t (T2)",
+   "pmiM": "49,1",
+   "pmiS": "46,3",
+   "gdp": "+0,3 % t/t (T3)",
    "cot": {
     "side": "vendeur",
-    "pct": 76.4,
-    "net": -182060
+    "pct": 78.8,
+    "net": null
    },
    "etat": "N-Dovish",
-   "note": "Neutre à vendeur : PMI en chute (services 46,2, manuf. 48,7), chômage 4,9 %, COT très vendeur (76,4 %), pause RBA pricée à 80 % puis baisses en 2027 ; IPC 4,9 % et capex record (+12,2 %) limitent la baisse.",
+   "note": "Neutre à vendeur : PIB T3 décevant (+0,3 %), PMI en contraction (services 46,3, manuf. 49,1), RBA en pause pricée à 97 % puis baisses en 2027, COT très vendeur (78,8 %) ; l'IPC à 4,9 % limite la baisse.",
    "horizon": null,
-   "upd": "29/11",
+   "upd": "06/12",
    "url": "https://app.notion.com/p/3c3c6fc6303d82eba2ff81721590f27b"
   },
   {
@@ -671,7 +676,7 @@
    "cb": "RBNZ",
    "rate": "2,75 %",
    "next": "09/12",
-   "proba": "Hausse > 80 % (29/11)",
+   "proba": "Hausse à 3,00 % le 9/12 ≈ 85-88 %",
    "cpi": "3,7 % (T3)",
    "core": "—",
    "unemp": "5,7 %",
@@ -680,17 +685,17 @@
    "gdp": "+2,6 % a/a (T2)",
    "cot": {
     "side": "vendeur",
-    "pct": 82.3,
-    "net": -63245
+    "pct": 81.1,
+    "net": null
    },
    "etat": "N-Dovish",
-   "note": "Neutre à vendeur : ventes au détail T3 fortes (+2,2 %) et hausse RBNZ du 09/12 pricée à > 80 %, mais Fed aussi en hausse, parlement sans majorité et kiwi au plus bas depuis 2009 ; COT 82,3 % vendeur (risque de rachat).",
+   "note": "Neutre à vendeur : ANZ 57,0 et hausse RBNZ du 09/12 pricée à ~85 %, mais marché déjà très agressif, Fed en hausse, GDT -3,6 % et kiwi au plus bas en 17 ans ; COT 81,1 % vendeur (risque de rachat).",
    "horizon": null,
-   "upd": "29/11",
+   "upd": "06/12",
    "url": "https://app.notion.com/p/fdcc6fc6303d836fa482814444fd3270"
   }
  ],
- "cotDate": "17/11",
+ "cotDate": "01/12",
  "trades": [
   {
    "a": "AUDCHF",
@@ -926,32 +931,32 @@
   {
    "lvl": "high",
    "t": "Semaine des banques centrales",
-   "x": "RBA mardi (statu quo attendu), Fed, BoC et RBNZ mercredi (hausses largement pricées), BNS et IPC américain jeudi. Pas d'entrée juste avant ces annonces."
+   "x": "RBA mardi (pause ≈ 97 %), RBNZ, BoC et Fed mercredi (hausses à 85-95 %), BNS et IPC américain jeudi, PIB britannique vendredi. Pas d'entrée juste avant les annonces."
   },
   {
    "lvl": "high",
-   "t": "Clôturer EURJPY et AUDCHF",
-   "x": "Les deux sont « En cours » dans le Track Record depuis mardi-mercredi (≈ 0 $ et ≈ −1 %). Mets à jour avant le récap de dimanche."
+   "t": "EURJPY et AUDCHF toujours « En cours »",
+   "x": "Ton récap note une sortie probable à break-even sur l'EURJPY (≈ 0 $) et un SL probable sur l'AUDCHF (≈ −250 $, −1 %). Vérifie et clôture les deux lignes du Track Record."
   },
   {
    "lvl": "high",
-   "t": "Emploi américain négatif",
-   "x": "−6 000 postes en novembre et −78 000 de révisions. La hausse de mercredi reste pricée, mais le marché ne voit plus que deux hausses en 2027 : le dollar perd son élan."
+   "t": "COT extrêmes sur NZD et AUD",
+   "x": "Rapport du 01/12 : NZD vendu à 81,1 % et AUD à 78,8 % (record). Une RBNZ plus ferme que prévu mercredi peut déclencher un rachat brutal."
   },
   {
    "lvl": "med",
-   "t": "CAD : devise la plus forte de la semaine",
-   "x": "Emploi à +23 900 et chômage à 6,4 % : la BoC devrait monter mercredi. La Macro Map le note neutre, le Morning passe à neutre à haussier."
+   "t": "CAD : COT très vendeur malgré une BoC qui monte",
+   "x": "Les fonds sont vendeurs à 65,8 % (56,8 % avant), alors que la Macro Map passe le CAD en neutre à acheteur : place pour un rachat de shorts si la BoC est ferme."
   },
   {
    "lvl": "med",
-   "t": "Nasdaq sous pression en séance",
-   "x": "Article du WSJ sur des revenus d'OpenAI sous les objectifs et Nvidia vers −7 %. Après la chute du bitcoin jeudi, le risque peut repartir à la hausse sur le VIX."
+   "t": "Intervention sur le yen possible après la Fed",
+   "x": "L'USDJPY reste vers 160,5-161 ; Katayama et Bessent ont promis une coordination urgente. Pas de long USDJPY sans confirmation."
   },
   {
    "lvl": "med",
-   "t": "Risque d'intervention sur le yen",
-   "x": "L'USDJPY reste vers 160,5-161 ; Katayama et Bessent ont promis une coordination urgente. Une action reste possible après la Fed du 9/12."
+   "t": "Macro Map et Morning alignés",
+   "x": "Les huit biais concordent (USD haussier, CAD, GBP et JPY neutre à haussier, EUR, AUD et NZD neutre à baissier, CHF neutre). Scénarios du récap : USDCHF, CADCHF et GBPNZD à l'achat ; NZDUSD, AUDUSD et EURCAD à la vente."
   }
  ],
  "calendar": [
@@ -1173,6 +1178,20 @@
    "imp": 3
   },
   {
+   "d": "2026-12-07",
+   "h": "",
+   "ccy": "EUR",
+   "ev": "PIB T3 (3e estimation) et Sentix",
+   "imp": 2
+  },
+  {
+   "d": "2026-12-07",
+   "h": "",
+   "ccy": "GBP",
+   "ev": "Discours de Bailey",
+   "imp": 2
+  },
+  {
    "d": "2026-12-08",
    "h": "",
    "ccy": "AUD",
@@ -1181,10 +1200,24 @@
   },
   {
    "d": "2026-12-08",
+   "h": "",
+   "ccy": "JPY",
+   "ev": "Salaires d'octobre et PIB T3 révisé",
+   "imp": 2
+  },
+  {
+   "d": "2026-12-08",
    "h": "04:30",
    "ccy": "AUD",
    "ev": "Décision de la RBA",
    "imp": 3
+  },
+  {
+   "d": "2026-12-08",
+   "h": "14:30",
+   "ccy": "USD",
+   "ev": "Balance commerciale d'octobre",
+   "imp": 1
   },
   {
    "d": "2026-12-09",
@@ -1229,6 +1262,13 @@
    "imp": 3
   },
   {
+   "d": "2026-12-09",
+   "h": "",
+   "ccy": "EUR",
+   "ev": "Discours de Lagarde",
+   "imp": 2
+  },
+  {
    "d": "2026-12-10",
    "h": "",
    "ccy": "CHF",
@@ -1255,6 +1295,20 @@
    "ccy": "USD",
    "ev": "IPC américain",
    "imp": 3
+  },
+  {
+   "d": "2026-12-11",
+   "h": "",
+   "ccy": "USD",
+   "ev": "Date limite de financement du gouvernement",
+   "imp": 2
+  },
+  {
+   "d": "2026-12-11",
+   "h": "08:00",
+   "ccy": "GBP",
+   "ev": "PIB d'octobre",
+   "imp": 2
   },
   {
    "d": "2026-12-17",
@@ -1299,13 +1353,13 @@
    "Niveau technique d'entrée, stop et objectif"
   ],
   "market": {
-   "date": "Jeu. 3/12 (clôture) · vendredi 4/12 en séance",
+   "date": "Ven. 4/12 (clôture, selon ton récap)",
    "idx": [
     {
      "n": "S&P 500",
-     "v": "7 405,98",
-     "c": 0.06,
-     "w": 1.5
+     "v": "7 297,07",
+     "c": null,
+     "w": -0.01
     },
     {
      "n": "Nasdaq Composite",
@@ -1321,15 +1375,15 @@
     },
     {
      "n": "VIX",
-     "v": "18,46",
-     "c": 0.44,
-     "w": null
+     "v": "21,67",
+     "c": null,
+     "w": -9.0
     }
    ],
    "notes": [
-    "Jeudi 3/12 : alerte du gouvernement américain sur une menace liée au chiffrement découverte par des sociétés d'IA ; Palo Alto Networks +14 %, Coinbase −10 %, bitcoin au plus bas de deux ans.",
-    "Le S&P 500 efface une baisse de 0,8 % en matinée ; Nvidia fait le yo-yo pendant le témoignage de Jensen Huang au Sénat.",
-    "Vendredi 4/12 en séance : emploi américain à −6 000, Nasdaq en baisse après un article du WSJ sur OpenAI et Nvidia vers −7 % selon ton Morning."
+    "Semaine stable pour le S&P 500 (−0,01 %) malgré trois séances de hausse en début de semaine.",
+    "Vendredi 4/12 : le Nasdaq chute de 2,4 % (OpenAI sous ses objectifs, Nvidia, bitcoin) et le VIX repasse au-dessus de 20.",
+    "Chiffres du S&P 500 et du VIX tirés de ton récap hebdo ; Nasdaq et Dow : dernière clôture connue (jeudi 3/12)."
    ],
    "src": "AP, Capp Notes, Market Scholars, Swingfolio"
   }
