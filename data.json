@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-04T19:30",
- "updatedLabel": "Ven. 4/12 · 19h30 (clôtures US du jeudi 3/12, séance de vendredi en cours)",
+ "updated": "2026-12-07T19:30",
+ "updatedLabel": "Lun. 7/12 · 19h30 (clôtures US du vendredi 4/12, séance de lundi en cours)",
  "account": {
   "size": 25000,
   "dailyLoss": 1250,
   "dailyGainCap": 800
  },
  "market": {
-  "src": "VIX : clôture du 04/12 · Peur & Avidité : ≈ 32 au 02/12 (récap hebdo, valeur du 04/12 non trouvée)",
+  "src": "VIX : clôture du ven. 4/12 · Peur & Avidité : ≈ 32 au 02/12 (récap hebdo)",
   "vix": {
    "v": 21.67,
    "p": 18.46,
@@ -83,9 +83,50 @@
    "v": 32,
    "p": 29
   },
-  "context": "Semaine du 30/11 au 4/12 : le dollar touche un plus haut de 21 mois (105,31) avant que l'emploi négatif (−6 000) ne casse son élan. Le S&P 500 finit stable (7 297), le Nasdaq chute de 2,4 % vendredi (OpenAI, Nvidia, bitcoin) et le VIX remonte au-dessus de 20. L'or rebondit vers 3 793 $."
+  "context": "Vendredi 4/12 : la chute des valeurs de l'IA efface les gains de la semaine (S&P 500 −1,5 %, Nasdaq −2,4 %) et le VIX bondit de 17 % à 21,67. Lundi 7/12 en séance : le Nasdaq recule encore d'environ 1,5 % (Nvidia, Tesla environ −10 %), le dollar se replie légèrement avant la Fed de mercredi et Trump réclame une baisse de taux « géante »."
  },
  "morning": [
+  {
+   "d": "07/12/26",
+   "tone": "flat",
+   "ccy": {
+    "USD": [
+     "haussier",
+     "léger repli vers 104,7 avant la Fed, hausse de mercredi pricée à 95 % malgré Trump"
+    ],
+    "EUR": [
+     "neutre/baissier",
+     "Sentix et commandes allemandes décevants, mais EURUSD vers 1,086 avec le repli du dollar"
+    ],
+    "GBP": [
+     "neutre/haussier",
+     "GBPUSD revenu vers 1,30, BoE pricée à 84 %"
+    ],
+    "JPY": [
+     "neutre",
+     "BoJ à 1,50 % confirmée sans accélération, USDJPY vers 160,5"
+    ],
+    "CHF": [
+     "neutre/baissier",
+     "USDCHF vers 0,853, plus haut depuis avril 2025 avant la BNS"
+    ],
+    "CAD": [
+     "neutre/haussier",
+     "hausse de la BoC attendue mercredi, USDCAD vers 1,421"
+    ],
+    "AUD": [
+     "baissier",
+     "statu quo de la RBA attendu cette nuit, AUDUSD vers 0,659"
+    ],
+    "NZD": [
+     "neutre/baissier",
+     "devise la plus forte du jour avant la hausse attendue de la RBNZ"
+    ]
+   },
+   "pos": "Aucune position ouverte ni ordre en attente.",
+   "next": "Mar. 8/12 : RBA (4h30), PIB T3 révisé et salaires japonais, balance commerciale américaine. Mer. 9/12 : RBNZ (2h), BoC (15h45), Fed (20h). Jeu. 10/12 : BNS (9h30) et IPC américain (14h30). Ven. 11/12 : PIB britannique. BCE et BoE le 17/12, BoJ les 17-18/12.",
+   "key": "Le dollar recule légèrement en début de semaine de banques centrales, sans que l'appel de Trump à une baisse géante change le pricing d'une hausse de la Fed mercredi, alors que les données européennes déçoivent et que la BoJ confirme 1,50 % sans accélérer."
+  },
   {
    "d": "04/12/26",
    "tone": "flat",
@@ -454,47 +495,6 @@
    "pos": "Aucune position ouverte ni ordre en attente.",
    "next": "Mar. 24 confiance du Conference Board et Richmond Fed ; mer. 25 CPI australien, PCE sous-jacent américain (0,3 % attendu), PIB américain, inscriptions au chômage, commandes de biens durables et réunion BCE sur les réserves ; jeu. 26 Thanksgiving ; ven. 27 CPI de Tokyo et résultats des élections néo-zélandaises.",
    "key": "Le retour de Jensen Huang chez Nvidia relance les actions, mais le dollar monte avec elles à un plus haut de 19 mois grâce à une hausse de la Fed entièrement pricée."
-  },
-  {
-   "d": "20/11/26",
-   "tone": "down",
-   "ccy": {
-    "USD": [
-     "haussier",
-     "dollar en pause, rendements en baisse et marché moins agressif sur la Fed après décembre"
-    ],
-    "EUR": [
-     "neutre/baissier",
-     "EURUSD sous 1,10, risque politique français et positions vendeuses record"
-    ],
-    "GBP": [
-     "neutre/baissier",
-     "ventes au détail solides, mais GBPUSD près de son plus bas annuel"
-    ],
-    "JPY": [
-     "neutre/haussier",
-     "devise la plus forte, valeur refuge malgré un CPI sous les attentes"
-    ],
-    "CHF": [
-     "neutre/baissier",
-     "soutenu par l'aversion au risque, BNS toujours à 0 %"
-    ],
-    "CAD": [
-     "baissier",
-     "ventes au détail portées par l'essence, octobre attendu en baisse de 1,5 %"
-    ],
-    "AUD": [
-     "baissier",
-     "aversion au risque et RBA vue au sommet après l'emploi"
-    ],
-    "NZD": [
-     "baissier",
-     "rebond effacé, NZDUSD vers 0,549"
-    ]
-   },
-   "pos": "Short NZDJPY : d'après NZDUSD (0,549) et USDJPY (158,8), la paire serait passée vers 87,2, sous le TP de 87,300. Le TP a très probablement été touché (environ +225 $, près de 2,9 R) : à vérifier sur MT5.",
-   "next": "Lun. 23 Bourse de Tokyo fermée ; PMI flash et PCE américain dans la semaine ; mer. 25 réunion BCE sur les réserves et CPI australien ; jeu. 26 Thanksgiving ; ven. 27 CPI de Tokyo et résultats des élections néo-zélandaises.",
-   "key": "La chute des actions liées à l'IA profite surtout au yen et au franc, alors que le dollar marque une pause avec la baisse des rendements."
   }
  ],
  "macro": [
@@ -700,21 +700,21 @@
   {
    "a": "AUDCHF",
    "s": "SHORT",
-   "e": "En cours",
+   "e": "Terminé",
    "q": "⭐⭐⭐⭐⭐",
    "d": "2026-11-30",
-   "g": null,
-   "r": "N/A",
+   "g": -254.88,
+   "r": "SL",
    "risk": 0.01,
    "rr": 3
   },
   {
    "a": "EURJPY",
    "s": "SHORT",
-   "e": "En cours",
+   "e": "Terminé",
    "q": "⭐⭐⭐½",
    "d": "2026-11-26",
-   "g": null,
+   "g": -0.86,
    "r": "BE",
    "risk": 0.0038,
    "rr": 2.3
@@ -907,56 +907,37 @@
    "rr": 3.2
   }
  ],
- "open": [
-  {
-   "pair": "EURJPY",
-   "side": "SHORT",
-   "lot": "≈ 0,2",
-   "entry": "174,897",
-   "sl": "174,897 (BE)",
-   "tp": "173,142",
-   "status": "Stop à break-even très probablement touché mercredi (pic vers 175,24), résultat ≈ 0 $. Paire vers 174,0 ce soir. À clôturer dans le Track Record après vérification."
-  },
-  {
-   "pair": "AUDCHF",
-   "side": "SHORT",
-   "lot": "risque 1 %",
-   "entry": "0,55615",
-   "sl": "0,5620",
-   "tp": "0,5386",
-   "status": "Paire vers 0,562 (AUDUSD 0,660 × USDCHF 0,851) : perte d'environ 1 % (−1 R) très probable depuis mardi. À vérifier puis à clôturer dans le Track Record."
-  }
- ],
+ "open": [],
  "alerts": [
   {
    "lvl": "high",
-   "t": "Semaine des banques centrales",
-   "x": "RBA mardi (pause ≈ 97 %), RBNZ, BoC et Fed mercredi (hausses à 85-95 %), BNS et IPC américain jeudi, PIB britannique vendredi. Pas d'entrée juste avant les annonces."
+   "t": "Fed, BoC et RBNZ mercredi",
+   "x": "RBNZ à 2h (hausse ≈ 90 %), BoC à 15h45 (hausse largement pricée), Fed à 20h (hausse de 25 pb ≈ 95 %, dot plot et conférence de Warsh). Pas d'entrée juste avant."
   },
   {
    "lvl": "high",
-   "t": "EURJPY et AUDCHF toujours « En cours »",
-   "x": "Ton récap note une sortie probable à break-even sur l'EURJPY (≈ 0 $) et un SL probable sur l'AUDCHF (≈ −250 $, −1 %). Vérifie et clôture les deux lignes du Track Record."
+   "t": "RBA cette nuit, BNS et IPC jeudi",
+   "x": "RBA à 4h30 (statu quo ≈ 97 %), BNS jeudi à 9h30 (statu quo attendu), IPC américain à 14h30 (sous-jacent vers 2,9 %)."
   },
   {
    "lvl": "high",
+   "t": "Novembre clôturé : −358 $ sur trois trades",
+   "x": "CADJPY −102,40 $, AUDCHF −254,88 $ (1 % de risque, SL touché après le discours de Bullock) et EURJPY −0,86 $ (sortie au BE, swap compris). Tes notes : traiter les discours de gouverneurs comme des annonces et prendre des gains partiels vers 1,3 R."
+  },
+  {
+   "lvl": "med",
+   "t": "VIX au-dessus de 20",
+   "x": "Le VIX a bondi de 17 % vendredi à 21,67 avec la rechute de l'IA ; la baisse du Nasdaq continue lundi. Climat tendu avant la Fed."
+  },
+  {
+   "lvl": "med",
    "t": "COT extrêmes sur NZD et AUD",
-   "x": "Rapport du 01/12 : NZD vendu à 81,1 % et AUD à 78,8 % (record). Une RBNZ plus ferme que prévu mercredi peut déclencher un rachat brutal."
+   "x": "NZD vendu à 81,1 % et AUD à 78,8 % (rapport du 01/12). Une RBNZ ferme mercredi peut provoquer un rachat brutal du kiwi."
   },
   {
    "lvl": "med",
-   "t": "CAD : COT très vendeur malgré une BoC qui monte",
-   "x": "Les fonds sont vendeurs à 65,8 % (56,8 % avant), alors que la Macro Map passe le CAD en neutre à acheteur : place pour un rachat de shorts si la BoC est ferme."
-  },
-  {
-   "lvl": "med",
-   "t": "Intervention sur le yen possible après la Fed",
-   "x": "L'USDJPY reste vers 160,5-161 ; Katayama et Bessent ont promis une coordination urgente. Pas de long USDJPY sans confirmation."
-  },
-  {
-   "lvl": "med",
-   "t": "Macro Map et Morning alignés",
-   "x": "Les huit biais concordent (USD haussier, CAD, GBP et JPY neutre à haussier, EUR, AUD et NZD neutre à baissier, CHF neutre). Scénarios du récap : USDCHF, CADCHF et GBPNZD à l'achat ; NZDUSD, AUDUSD et EURCAD à la vente."
+   "t": "USDCHF au plus haut depuis avril 2025",
+   "x": "Le franc reste la devise la plus faible avant la BNS : l'écart de taux avec la Fed se creuse. Scénario long USDCHF ou CADCHF du récap, à prendre après les annonces."
   }
  ],
  "calendar": [
@@ -1342,7 +1323,7 @@
   "Risque : 3★ = 0,3 % · 4★ = 0,5-0,7 % · 5★ = 1 %."
  ],
  "stocks": {
-  "context": "La semaine reste positive (S&P 500 +1,5 %, Nasdaq +2,7 % jusqu'à jeudi), mais la tech redevient fragile : Nvidia sous pression au Congrès, alerte sur le chiffrement et doutes sur les revenus d'OpenAI. L'emploi négatif de vendredi freine les paris de hausses de la Fed en 2027 avant la réunion de mercredi.",
+  "context": "Les valeurs de l'IA rechutent (OpenAI sous ses objectifs, Nvidia sous pression au Congrès) et effacent les gains de la semaine, alors que le reste de la cote résiste. La Fed de mercredi et l'IPC de jeudi décideront si le rebond de fin novembre peut reprendre.",
   "criteria": [
    "Thèse en une phrase : pourquoi cette entreprise, pourquoi maintenant",
    "Croissance du chiffre d'affaires et des bénéfices",
@@ -1353,7 +1334,7 @@
    "Niveau technique d'entrée, stop et objectif"
   ],
   "market": {
-   "date": "Ven. 4/12 (clôture, selon ton récap)",
+   "date": "Ven. 4/12 (clôture) · lundi 7/12 en séance",
    "idx": [
     {
      "n": "S&P 500",
@@ -1363,32 +1344,72 @@
     },
     {
      "n": "Nasdaq Composite",
-     "v": "24 773,02",
-     "c": 0.34,
-     "w": 2.7
+     "v": "24 186,78",
+     "c": -2.37,
+     "w": 0.2
     },
     {
      "n": "Dow Jones",
-     "v": "51 156,87",
-     "c": -0.2,
-     "w": 0.8
+     "v": "50 760,79",
+     "c": -0.77,
+     "w": -0.03
     },
     {
      "n": "VIX",
      "v": "21,67",
-     "c": 17.4,
+     "c": 17.39,
      "w": -9.0
     }
    ],
    "notes": [
-    "Semaine stable pour le S&P 500 (−0,01 %) malgré trois séances de hausse en début de semaine.",
-    "Vendredi 4/12 : le Nasdaq chute de 2,4 % (OpenAI sous ses objectifs, Nvidia, bitcoin) et le VIX repasse au-dessus de 20.",
-    "Chiffres du S&P 500 et du VIX tirés de ton récap hebdo (variations du jour calculées depuis jeudi) ; Nasdaq et Dow : dernière clôture connue (jeudi 3/12)."
+    "Vendredi 4/12 : la chute des valeurs de l'IA (OpenAI, Nvidia) efface les gains de la semaine, même si plus d'actions montent que baissent dans le S&P 500.",
+    "Semaine stable pour le S&P 500 et le Dow, Nasdaq +0,2 % ; le VIX finit à 21,67 après un rebond de 17 % vendredi.",
+    "Lundi 7/12 en séance : Nasdaq environ −1,5 % avec Nvidia et Tesla (environ −10 % après l'échec des discussions avec SpaceX), selon ton Morning."
    ],
-   "src": "AP, Capp Notes, Market Scholars, Swingfolio"
+   "src": "AP, ad-hoc-news, FXStreet"
   }
  },
  "news": [
+  {
+   "d": "04/12",
+   "src": "AP",
+   "t": "How major US stock indexes fared Friday 12/4/2026",
+   "fr": "La chute des valeurs de l'IA efface les gains de la semaine : S&P 500 −1,5 % à 7 297,07, Nasdaq −2,4 % à 24 186,78, Dow −0,8 % à 50 760,79.",
+   "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-friday-12-4-2026",
+   "tag": "Actions"
+  },
+  {
+   "d": "04/12",
+   "src": "ad-hoc-news",
+   "t": "VIX Closed Friday at 21.67, Up 17.39% on AI Jitters",
+   "fr": "Le VIX bondit de 17 % sur les doutes autour des revenus d'OpenAI et un dépôt réglementaire retardé de Nvidia.",
+   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closed-friday-at-21-67-up-17-39-prozent-on-ai-jitters/70654462",
+   "tag": "Macro"
+  },
+  {
+   "d": "07/12",
+   "src": "FXStreet",
+   "t": "2026 year-end volatility outlook: S&P 500, Russell 2000 and the VIX",
+   "fr": "Le rebond du VIX vendredi efface une partie de sa chute de près de 35 % entre le 25/11 et le 3/12.",
+   "url": "https://www.fxstreet.com/news/2026-year-end-volatility-outlook-sp-500-russell-2000-and-the-vix-202612070334",
+   "tag": "Macro"
+  },
+  {
+   "d": "04/12",
+   "src": "ADN / AP",
+   "t": "Nvidia, other AI stocks drag down Wall Street, even as most stocks rise",
+   "fr": "SoftBank passe de +15 % à −7 % à Tokyo après l'article sur OpenAI ; la Fed devrait monter ses taux la semaine prochaine.",
+   "url": "https://www.adn.com/business-economy/2026/12/04/nvidia-other-ai-stocks-drag-down-wall-street-even-as-most-stocks-rise/",
+   "tag": "Actions"
+  },
+  {
+   "d": "06/12",
+   "src": "Santiago Capital",
+   "t": "A Macro Pilgrim's Ledger — December 6, 2026",
+   "fr": "Bilan de la semaine : le VIX finit à 21,67, encore sous les 23,81 du vendredi précédent.",
+   "url": "https://research.santiagocapital.com/p/a-macro-pilgrims-ledger-december",
+   "tag": "Macro"
+  },
   {
    "d": "03/12",
    "src": "AP",
@@ -1507,46 +1528,6 @@
    "t": "Market Digest — Tuesday, December 1, 2026",
    "fr": "Hausse portée par l'IA et un ISM meilleur que prévu ; santé et distribution à la traîne.",
    "url": "https://stockmarketwatch.com/digest/2026-12-01",
-   "tag": "Actions"
-  },
-  {
-   "d": "30/11",
-   "src": "AP",
-   "t": "How major US stock indexes fared Monday 11/30/2026",
-   "fr": "S&P 500 +0,6 % à 7 344,73, Nasdaq +1,4 % à 24 479,21, Dow +0,1 % à 50 823,73.",
-   "url": "https://www.ctpost.com/business/article/how-major-us-stock-indexes-fared-monday-11-30-2026-22557302.php",
-   "tag": "Actions"
-  },
-  {
-   "d": "30/11",
-   "src": "Kalkine",
-   "t": "Why the VIX Eased Below 22 as Wall Street Closed Out November",
-   "fr": "Le VIX recule de 1,85 point à 21,96, après 23,81 vendredi.",
-   "url": "https://kalkine.com/news/general-news/why-the-vix-eased-below-22-as-wall-street-closed-out-november",
-   "tag": "Macro"
-  },
-  {
-   "d": "30/11",
-   "src": "Capp Notes",
-   "t": "Closing Look — Monday, November 30, 2026",
-   "fr": "Hausse étroite menée par l'IA et les puces ; les trois indices finissent novembre en baisse, le dollar vise un plus haut de 20 mois.",
-   "url": "https://cappnotes.substack.com/p/closing-look-monday-november-30-2026",
-   "tag": "Actions"
-  },
-  {
-   "d": "30/11",
-   "src": "CNBC",
-   "t": "Nasdaq rises more than 1% Monday, but index posts back-to-back monthly losses",
-   "fr": "Les trois indices sont passés en correction en novembre avant de rebondir ; Nvidia finit à +1 %.",
-   "url": "https://cnbc.com/2026/11/29/stock-market-today-live-updates.html",
-   "tag": "Actions"
-  },
-  {
-   "d": "30/11",
-   "src": "Stock Market Watch",
-   "t": "Market Digest — Monday, November 30, 2026",
-   "fr": "Russell 2000 quasi stable (+0,04 %), or vers 3 653 $.",
-   "url": "https://stockmarketwatch.com/digest/2026-11-30",
    "tag": "Actions"
   }
  ],
