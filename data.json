@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-08T19:30",
- "updatedLabel": "Mar. 8/12 · 19h30 (clôtures US du lundi 7/12, séance de mardi en cours)",
+ "updated": "2026-12-09T19:30",
+ "updatedLabel": "Mer. 9/12 · 19h30 (clôtures US du mardi 8/12, Fed à 20h)",
  "account": {
   "size": 25000,
   "dailyLoss": 1250,
   "dailyGainCap": 800
  },
  "market": {
-  "src": "VIX : clôture du lun. 7/12 · Peur & Avidité : ≈ 32 au 02/12 (récap hebdo)",
+  "src": "VIX : clôture du mar. 8/12 · Peur & Avidité : ≈ 32 au 02/12 (récap hebdo)",
   "vix": {
-   "v": 23.26,
-   "p": 21.67,
+   "v": 21.83,
+   "p": 23.26,
    "hist": [
     {
      "d": "18/11",
@@ -81,6 +81,11 @@
      "d": "07/12",
      "v": 23.26,
      "fg": null
+    },
+    {
+     "d": "08/12",
+     "v": 21.83,
+     "fg": null
     }
    ]
   },
@@ -88,9 +93,50 @@
    "v": 32,
    "p": 29
   },
-  "context": "Lundi 7/12 : deuxième forte baisse d'affilée (S&P 500 −1 %, Nasdaq −1,5 %) : Nvidia retarde son rapport trimestriel (−5,7 %), Tesla chute de 10 % après l'échec des discussions avec SpaceX et le Taiex perd 5 % sur une enquête liée aux exportations de puces. Le VIX monte à 23,26, troisième hausse de suite. Mardi 8/12 en séance : rebond du S&P 500 vers 7 250 (+0,4 %) avant la Fed."
+  "context": "Mardi 8/12 : la tech rebondit après deux séances de baisse (S&P 500 +0,48 %, Nasdaq +0,84 %, Microsoft +4 %) et le VIX recule à 21,83. Mercredi 9/12 : la RBNZ relève à 3,00 % avec une trajectoire plus haute, la BoC monte à 2,75 % en signalant une pause ; la Fed décide à 20h (hausse de 25 pb ≈ 95 %), alors que les futures du S&P 500 reculent et que l'USDJPY repasse au-dessus de 161."
  },
  "morning": [
+  {
+   "d": "09/12/26",
+   "tone": "flat",
+   "ccy": {
+    "USD": [
+     "haussier",
+     "dollar mitigé avant la Fed de ce soir, hausse pricée à 95 % mais barre haute pour une nouvelle progression"
+    ],
+    "EUR": [
+     "neutre/baissier",
+     "excédent commercial allemand à 11,9 Md€, troisième chiffre décevant, EURUSD stable vers 1,087"
+    ],
+    "GBP": [
+     "neutre",
+     "GBPUSD au-dessus de 1,30 avec le repli du dollar, BoE déjà bien pricée"
+    ],
+    "JPY": [
+     "neutre/baissier",
+     "USDJPY vers 161,3, tout près de la zone d'intervention"
+    ],
+    "CHF": [
+     "neutre/baissier",
+     "USDCHF près de son plus haut depuis avril 2025 avant la BNS de demain"
+    ],
+    "CAD": [
+     "neutre",
+     "hausse de la BoC à 2,75 % sans signal de nouvelle hausse, USDCAD vers 1,43"
+    ],
+    "AUD": [
+     "baissier",
+     "rebond technique vers 0,66 dans le sillage du kiwi"
+    ],
+    "NZD": [
+     "neutre/haussier",
+     "RBNZ à 3,00 % avec une trajectoire relevée à 3,5 %, devise la plus forte du jour"
+    ]
+   },
+   "pos": "Aucune position ouverte ni ordre en attente.",
+   "next": "Ce soir : Fed (20h, dot plot et conférence de Warsh à 20h30). Jeu. 10/12 : BNS (9h30) et IPC américain (14h30). Ven. 11/12 : PIB britannique et mise à jour budgétaire australienne. Lun. 14/12 : Tankan. BCE et BoE le 17/12, BoJ les 17-18/12.",
+   "key": "Deux hausses de taux aux effets opposés, une RBNZ ferme qui porte le kiwi et une BoC qui signale une pause et fait reculer le huard, alors que tout le marché attend la Fed de ce soir avec un USDJPY au bord de la zone d'intervention."
+  },
   {
    "d": "08/12/26",
    "tone": "flat",
@@ -459,47 +505,6 @@
    "pos": "EURJPY SHORT (ouvert aujourd'hui) : environ 0,2 lot à 174,897, SL 175,661 (risque d'environ 96 $), TP vers 173,142. Latent quasi nul en fin de journée.",
    "next": "Ven. 27 : CPI de Tokyo et résultats officiels des élections NZ. Dim. 29 : OPEP+ et votations suisses. Lun. 30 : PIB canadien. RBA le 8/12, Fed les 8-9/12, BoC et RBNZ le 9/12, BNS le 10/12, BCE et BoE le 17/12, BoJ les 17-18/12.",
    "key": "La BoJ durcit le ton avec Tamura juste avant le CPI de Tokyo, ce qui soutient le yen face à l'euro et à la livre, alors que le dollar reste figé pendant Thanksgiving malgré un PCE et un PIB qui confirment la hausse de la Fed."
-  },
-  {
-   "d": "24/11/26",
-   "tone": "flat",
-   "ccy": {
-    "USD": [
-     "haussier",
-     "consolidation vers 103,8 malgré une confiance des ménages au plus haut depuis janvier 2025"
-    ],
-    "EUR": [
-     "neutre/baissier",
-     "Ifo meilleur que prévu, EURUSD vers 1,097, mais tarifs américains en vue"
-    ],
-    "GBP": [
-     "neutre/baissier",
-     "rebond depuis le plus bas de 19 mois, GBPUSD vers 1,311"
-    ],
-    "JPY": [
-     "neutre/baissier",
-     "USDJPY stable vers 159,2, risque d'intervention"
-    ],
-    "CHF": [
-     "neutre",
-     "devise la plus forte du jour grâce à la demande refuge"
-    ],
-    "CAD": [
-     "baissier",
-     "simple pause après dix séances de hausse de l'USDCAD"
-    ],
-    "AUD": [
-     "baissier",
-     "stable avant le CPI de demain"
-    ],
-    "NZD": [
-     "baissier",
-     "rebond technique près des plus bas depuis 2009"
-    ]
-   },
-   "pos": "Aucune position ouverte ni ordre en attente.",
-   "next": "Ce soir : annonce possible de nouveaux droits de douane américains. Mer. 25 : CPI australien (4,8 % attendu), PCE d'octobre, PIB américain T3 (2e estimation), biens durables, chômage, Beige Book et réunion BCE sur les réserves. Jeu. 26 : Thanksgiving. Ven. 27 : CPI de Tokyo et élections NZ. Dim. 29 : OPEP+.",
-   "key": "Le dollar rend ses gains de lundi malgré une confiance des ménages très solide, car l'euphorie Nvidia retombe et le retour des droits de douane favorise le franc ; le PCE de demain dira si la hausse de la Fed en janvier se confirme."
   }
  ],
  "macro": [
@@ -631,7 +636,7 @@
    "c": "CAD",
    "flag": "🇨🇦",
    "cb": "BoC",
-   "rate": "2,50 %",
+   "rate": "2,75 %",
    "next": "09/12",
    "proba": "Hausse du 9/12 > 90 %",
    "cpi": "3,1 % (oct.)",
@@ -679,7 +684,7 @@
    "c": "NZD",
    "flag": "🇳🇿",
    "cb": "RBNZ",
-   "rate": "2,75 %",
+   "rate": "3,00 %",
    "next": "09/12",
    "proba": "Hausse à 3,00 % le 9/12 ≈ 85-88 %",
    "cpi": "3,7 % (T3)",
@@ -916,33 +921,33 @@
  "alerts": [
   {
    "lvl": "high",
-   "t": "RBNZ cette nuit, BoC et Fed demain",
-   "x": "RBNZ à 2h (hausse à 3,00 % attendue, mais le marché price beaucoup plus que la trajectoire de la RBNZ), BoC à 15h45 (hausse à 2,75 % pricée), Fed à 20h (hausse de 25 pb, dot plot et Warsh). Pas d'entrée juste avant."
+   "t": "Fed ce soir à 20h",
+   "x": "Hausse de 25 pb vers 4,00-4,25 % pricée à 95 %. Le dot plot et la conférence de Warsh (20h30) décideront de la suite : le marché price déjà au moins deux hausses d'ici mi-2027. Pas d'entrée avant."
   },
   {
    "lvl": "high",
-   "t": "VIX à 23,3, troisième hausse de suite",
-   "x": "Nvidia retarde son rapport trimestriel, Tesla chute de 10 % et Taïwan perd 5 % : le stress se concentre sur la tech. Climat risk-off avant la Fed."
+   "t": "USDJPY au-dessus de 161",
+   "x": "Le yen est la devise la plus faible du jour, tout près du plus haut de 161,48 et des niveaux de l'intervention de juillet. Risque d'intervention conjointe après la Fed."
   },
   {
    "lvl": "high",
-   "t": "BNS et IPC américain jeudi",
-   "x": "BNS à 9h30 (statu quo attendu, USDCHF au plus haut depuis avril 2025) et IPC à 14h30 (sous-jacent vers 2,9 %)."
+   "t": "BNS et IPC américain demain",
+   "x": "BNS à 9h30 (statu quo attendu, ton sur le franc décisif) et IPC à 14h30 (sous-jacent vers 2,9 %)."
   },
   {
    "lvl": "med",
-   "t": "AUD au plus bas d'un an",
-   "x": "La RBA maintient son taux et le marché price une baisse en mai à 65 %. L'AUDUSD touche 0,655 ; les fonds sont déjà vendeurs à 78,8 %."
+   "t": "CAD : la BoC passe en pause",
+   "x": "Hausse à 2,75 % sans mention de nouvelles hausses : le huard recule et l'USDCAD vers 1,43. La Macro Map le note neutre à haussier, le Morning repasse à neutre."
   },
   {
    "lvl": "med",
-   "t": "GBP : Macro Map et Morning divergent",
-   "x": "La Macro Map garde la livre en neutre à haussier (BoE à 83 %), alors que le Morning la ramène à neutre après les ventes BRC décevantes."
+   "t": "NZD : RBNZ plus ferme que prévu",
+   "x": "Hausse à 3,00 % et trajectoire relevée à 3,5 % ; le kiwi est la devise la plus forte du jour. La Macro Map le note neutre à baissier, le Morning passe à neutre à haussier, avec des fonds vendeurs à 81 %."
   },
   {
    "lvl": "med",
-   "t": "Allemagne en chute",
-   "x": "Commandes −3,1 % puis production −2,8 % (automobile −12,3 %). Le marché réduit ses paris de hausses BCE en 2027, mais l'EURUSD résiste vers 1,087."
+   "t": "VIX toujours au-dessus de 20",
+   "x": "Le VIX recule à 21,83 avec le rebond de la tech, mais les futures du S&P 500 baissent avant la Fed."
   }
  ],
  "calendar": [
@@ -1297,6 +1302,13 @@
    "imp": 2
   },
   {
+   "d": "2026-12-14",
+   "h": "",
+   "ccy": "JPY",
+   "ev": "Tankan",
+   "imp": 2
+  },
+  {
    "d": "2026-12-17",
    "h": "",
    "ccy": "GBP",
@@ -1328,7 +1340,7 @@
   "Risque : 3★ = 0,3 % · 4★ = 0,5-0,7 % · 5★ = 1 %."
  ],
  "stocks": {
-  "context": "La tech enchaîne une deuxième séance de forte baisse (Nvidia, Tesla, puces taïwanaises) et le VIX remonte au-dessus de 23. La Fed de mercredi et l'IPC de jeudi seront décisifs pour savoir si le rebond de fin novembre peut reprendre.",
+  "context": "La tech rebondit mardi après deux séances de forte baisse, mais le climat reste fragile (VIX au-dessus de 20, ampleur du marché faible). La Fed ce soir, les résultats de Broadcom et l'IPC de jeudi diront si le rebond peut tenir.",
   "criteria": [
    "Thèse en une phrase : pourquoi cette entreprise, pourquoi maintenant",
    "Croissance du chiffre d'affaires et des bénéfices",
@@ -1339,42 +1351,82 @@
    "Niveau technique d'entrée, stop et objectif"
   ],
   "market": {
-   "date": "Lun. 7/12 (clôture) · mardi 8/12 en séance",
+   "date": "Mar. 8/12 (clôture) · mercredi 9/12 en séance",
    "idx": [
     {
      "n": "S&P 500",
-     "v": "7 222,54",
-     "c": -1.02,
-     "w": -1.02
+     "v": "7 257,08",
+     "c": 0.48,
+     "w": -0.55
     },
     {
      "n": "Nasdaq Composite",
-     "v": "23 826,04",
-     "c": -1.49,
-     "w": -1.49
+     "v": "24 026,10",
+     "c": 0.84,
+     "w": -0.66
     },
     {
      "n": "Dow Jones",
-     "v": "50 420,61",
-     "c": -0.67,
-     "w": -0.67
+     "v": "50 738,80",
+     "c": 0.63,
+     "w": -0.04
     },
     {
      "n": "VIX",
-     "v": "23,26",
-     "c": 7.34,
-     "w": 7.34
+     "v": "21,83",
+     "c": -6.15,
+     "w": 0.74
     }
    ],
    "notes": [
-    "Lundi 7/12 : Nvidia retarde son rapport trimestriel (−5,7 %), Tesla −10,4 % après l'échec des discussions de fusion avec SpaceX, Meta +4 %.",
-    "Le Taiex chute de 5 % sur une enquête liée aux exportations de puces IA ; le Russell 2000 perd 1,7 %.",
-    "Mardi 8/12 en séance : rebond du S&P 500 vers 7 250 (+0,4 %) selon ton Morning, avant la Fed de mercredi."
+    "Mardi 8/12 : rebond de la tech après deux séances de baisse, porté par Microsoft (+4 %) et Apple ; le Russell 2000 recule de 0,3 %.",
+    "Variations « semaine » depuis la clôture du 4/12 (AP).",
+    "Mercredi 9/12 en séance : futures du S&P 500 −0,4 % avant la Fed (20h) ; résultats de Broadcom ce soir."
    ],
-   "src": "AP, Capp Notes, ad-hoc-news, Nacionale"
+   "src": "AP, Stock Market Watch, ad-hoc-news, Libella"
   }
  },
  "news": [
+  {
+   "d": "08/12",
+   "src": "AP",
+   "t": "How major US stock indexes fared Tuesday 12/8/2026",
+   "fr": "La tech rebondit après deux séances de baisse : S&P 500 +0,5 % à 7 257,08, Dow +0,6 %, Nasdaq +0,8 % ; Microsoft et Apple en tête.",
+   "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-8-2026",
+   "tag": "Actions"
+  },
+  {
+   "d": "08/12",
+   "src": "ad-hoc-news",
+   "t": "VIX Closed Tuesday at 21.83, Down 6.15% Ahead of Fed",
+   "fr": "Le VIX recule de 6 % à 21,83 avec le rebond des actions, mais reste élevé avant la Fed et l'IPC.",
+   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closed-tuesday-at-21-83-down-6-15-prozent-ahead-of-fed/70660104",
+   "tag": "Macro"
+  },
+  {
+   "d": "08/12",
+   "src": "Stock Market Watch",
+   "t": "Market Digest — Tuesday, December 8, 2026",
+   "fr": "Rebond des logiciels et des équipements réseau porté par Microsoft (+4 %) ; le Russell 2000 recule de 0,3 %.",
+   "url": "https://stockmarketwatch.com/digest/2026-12-08",
+   "tag": "Actions"
+  },
+  {
+   "d": "08/12",
+   "src": "Libella",
+   "t": "Libella Morning Markets · Tuesday 8 December 2026",
+   "fr": "Ampleur, volatilité, crédit et positionnement signalent un climat risk-off ; Fed et résultats de Broadcom mercredi.",
+   "url": "https://www.libella-group.com/morning/2026-12-08/",
+   "tag": "Macro"
+  },
+  {
+   "d": "08/12",
+   "src": "Portfolio Terminal",
+   "t": "Stock Market Close December 8, 2026: S&P 500 7,257.08 (+0.48%)",
+   "fr": "Le 10 ans se stabilise vers 5,00 %, le pétrole remonte légèrement et l'or recule.",
+   "url": "https://portfolio-terminal.com/markets/stock-market-close/december-8-2026",
+   "tag": "Macro"
+  },
   {
    "d": "07/12",
    "src": "AP",
@@ -1494,46 +1546,6 @@
    "fr": "Le VIX remonte légèrement à 18,46, encore en baisse de 31 % sur cinq séances, sous sa moyenne à 50 jours.",
    "url": "https://journalarta.com/en/2026/12/04/vix-edges-up-to-18-46-but-stays-below-its-50-day-average/",
    "tag": "Macro"
-  },
-  {
-   "d": "02/12",
-   "src": "AP",
-   "t": "How major US stock indexes fared Wednesday 12/2/2026",
-   "fr": "S&P 500 quasi stable (7 401,26), Dow +0,6 % à 51 257,32, Nasdaq −0,4 % ; deux actions sur trois en hausse, mais Nvidia recule après les critiques du Congrès.",
-   "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-wednesday-12-2-2026",
-   "tag": "Actions"
-  },
-  {
-   "d": "02/12",
-   "src": "Capp Notes",
-   "t": "Closing Look — Wednesday, December 2, 2026",
-   "fr": "Septième hausse de suite pour le Dow ; distribution et logiciels en forte baisse sur des perspectives décevantes.",
-   "url": "https://cappnotes.substack.com/p/closing-look-wednesday-december-2",
-   "tag": "Actions"
-  },
-  {
-   "d": "03/12",
-   "src": "FX Broker Trust",
-   "t": "VIX Halves in Six Days, Fastest Retreat in 40 Years",
-   "fr": "Le VIX clôture à 18,38 après une chute de plus de 50 % en six séances, l'un des reculs les plus rapides de son histoire.",
-   "url": "https://www.fxbrokertrust.com/insights/vix-halves-in-six-days-fastest-retreat-in-40-years",
-   "tag": "Macro"
-  },
-  {
-   "d": "03/12",
-   "src": "24/7 Wall St.",
-   "t": "VIX Today: What Wall Street's Fear Gauge Is Telling Investors After the Opening Bell",
-   "fr": "Ouverture difficile jeudi : S&P 500 −0,7 % sur la baisse de Nvidia et des craintes que l'IA casse le chiffrement des banques et des cryptos.",
-   "url": "https://247wallst.com/investing/2026/12/03/vix-today-what-wall-streets-fear-gauge-is-telling-investors-after-the-opening-bell/",
-   "tag": "Actions"
-  },
-  {
-   "d": "02/12",
-   "src": "Swingfolio",
-   "t": "US Close Dec 2, 2026: S&P 500 -0.04%, NVDA -3%",
-   "fr": "Le S&P 500 finit stable : la baisse de 3 % de Nvidia annule le rallye de la santé.",
-   "url": "https://swingfolio.com/daily/us/2026-12-02/afternoon",
-   "tag": "Actions"
   }
  ],
  "research": {
