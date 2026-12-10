@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-09T19:30",
- "updatedLabel": "Mer. 9/12 · 19h30 (clôtures US du mardi 8/12, Fed à 20h)",
+ "updated": "2026-12-10T19:30",
+ "updatedLabel": "Jeu. 10/12 · 19h30 (clôtures US du mercredi 9/12, séance de jeudi en cours)",
  "account": {
   "size": 25000,
   "dailyLoss": 1250,
   "dailyGainCap": 800
  },
  "market": {
-  "src": "VIX : clôture du mar. 8/12 · Peur & Avidité : ≈ 32 au 02/12 (récap hebdo)",
+  "src": "VIX : clôture du mer. 9/12 · Peur & Avidité : ≈ 32 au 02/12 (récap hebdo)",
   "vix": {
-   "v": 21.83,
-   "p": 23.26,
+   "v": 20.73,
+   "p": 21.83,
    "hist": [
     {
      "d": "18/11",
@@ -86,6 +86,11 @@
      "d": "08/12",
      "v": 21.83,
      "fg": null
+    },
+    {
+     "d": "09/12",
+     "v": 20.73,
+     "fg": null
     }
    ]
   },
@@ -93,9 +98,50 @@
    "v": 32,
    "p": 29
   },
-  "context": "Mardi 8/12 : la tech rebondit après deux séances de baisse (S&P 500 +0,48 %, Nasdaq +0,84 %, Microsoft +4 %) et le VIX recule à 21,83. Mercredi 9/12 : la RBNZ relève à 3,00 % avec une trajectoire plus haute, la BoC monte à 2,75 % en signalant une pause ; la Fed décide à 20h (hausse de 25 pb ≈ 95 %), alors que les futures du S&P 500 reculent et que l'USDJPY repasse au-dessus de 161."
+  "context": "Mercredi 9/12 : la Fed monte à 4,00-4,25 % et prévoit deux hausses de plus en 2027 ; le S&P 500 chute de 1,4 % après l'annonce puis efface tout (7 258,07, stable), Micron +11 %, le VIX recule à 20,73 et l'or bondit. Jeudi 10/12 : IPC en ligne (3,7 %, sous-jacent 2,9 %), BNS à 0 % ; le dollar remonte vers 105 et Wall Street ouvre en baisse."
  },
  "morning": [
+  {
+   "d": "10/12/26",
+   "tone": "up",
+   "ccy": {
+    "USD": [
+     "haussier",
+     "Fed à 4,00-4,25 % avec deux hausses de plus en 2027, IPC en ligne mais sous-jacent ferme, indice dollar vers 105"
+    ],
+    "EUR": [
+     "neutre/baissier",
+     "sous-jacent allemand en hausse à 2,2 %, EURUSD retombé vers 1,08"
+    ],
+    "GBP": [
+     "neutre",
+     "GBPUSD ramené vers 1,30 par le dollar, PIB britannique demain"
+    ],
+    "JPY": [
+     "neutre/baissier",
+     "USDJPY au-dessus de 161,5, hausse de la BoJ attendue par tous les économistes"
+    ],
+    "CHF": [
+     "baissier",
+     "BNS à 0 % sans hâte de remonter, USDCHF vers 0,86, devise la plus faible du jour"
+    ],
+    "CAD": [
+     "neutre/baissier",
+     "USDCAD au-dessus de 1,43, huard au plus bas depuis avril 2025"
+    ],
+    "AUD": [
+     "baissier",
+     "AUDUSD vers 0,655, près de son plus bas d'un an"
+    ],
+    "NZD": [
+     "neutre/baissier",
+     "gains de la RBNZ effacés, NZDUSD vers 0,540"
+    ]
+   },
+   "pos": "Aucune position ouverte ni ordre en attente.",
+   "next": "Ven. 11/12 : PIB britannique d'octobre et mise à jour budgétaire australienne. Lun. 14/12 : Tankan et IPC canadien. BCE et BoE le 17/12, BoJ les 17-18/12. BNS le 18/03.",
+   "key": "La Fed monte et annonce deux hausses de plus en 2027, puis un IPC au sous-jacent ferme garde janvier ouvert, ce qui pousse le dollar vers ses plus hauts face à une BNS et une BoC qui restent en retrait."
+  },
   {
    "d": "09/12/26",
    "tone": "flat",
@@ -464,47 +510,6 @@
    "pos": "EURJPY SHORT : environ 0,2 lot à 174,897, SL 175,661, TP vers 173,142. Paire vers 174,4-174,5, gain latent d'environ +50 à +60 $. Stop à break-even à discuter avant le week-end.",
    "next": "Ce soir : revue de la note de la France par S&P. Dim. 29 : OPEP+ et votations suisses. Lun. 30 : PIB canadien T3. Mar. 1/12 : ISM manufacturier et JOLTS. Ven. 4/12 : emploi américain et canadien. RBA le 8/12, Fed les 8-9/12, BoC et RBNZ le 9/12, BNS le 10/12, BCE et BoE le 17/12, BoJ les 17-18/12.",
    "key": "Le goût du risque revient après Thanksgiving et profite à l'australien et à l'or, alors que le dollar reste figé et que l'euro recule légèrement avec une inflation française et espagnole nettement sous les attentes."
-  },
-  {
-   "d": "26/11/26",
-   "tone": "flat",
-   "ccy": {
-    "USD": [
-     "haussier",
-     "PCE sous-jacent à 3,3 % et PIB révisé à 4,3 %, mais dollar stable vers 103,8 pendant Thanksgiving"
-    ],
-    "EUR": [
-     "neutre/baissier",
-     "comptes BCE fermes, GfK décevant, EURUSD vers 1,098"
-    ],
-    "GBP": [
-     "neutre/baissier",
-     "rapport de stabilité sans impact, GBPUSD vers 1,310"
-    ],
-    "JPY": [
-     "neutre/haussier",
-     "Tamura pousse à accélérer les hausses, USDJPY bloqué sous 160"
-    ],
-    "CHF": [
-     "neutre/baissier",
-     "retour du risque, USDCHF vers 0,834"
-    ],
-    "CAD": [
-     "neutre/baissier",
-     "pétrole en soutien, USDCAD vers 1,422"
-    ],
-    "AUD": [
-     "baissier",
-     "CPI à 4,9 % au-dessus des attentes, mais Fed plus agressive"
-    ],
-    "NZD": [
-     "baissier",
-     "rebond essoufflé près des plus bas depuis 2009"
-    ]
-   },
-   "pos": "EURJPY SHORT (ouvert aujourd'hui) : environ 0,2 lot à 174,897, SL 175,661 (risque d'environ 96 $), TP vers 173,142. Latent quasi nul en fin de journée.",
-   "next": "Ven. 27 : CPI de Tokyo et résultats officiels des élections NZ. Dim. 29 : OPEP+ et votations suisses. Lun. 30 : PIB canadien. RBA le 8/12, Fed les 8-9/12, BoC et RBNZ le 9/12, BNS le 10/12, BCE et BoE le 17/12, BoJ les 17-18/12.",
-   "key": "La BoJ durcit le ton avec Tamura juste avant le CPI de Tokyo, ce qui soutient le yen face à l'euro et à la livre, alors que le dollar reste figé pendant Thanksgiving malgré un PCE et un PIB qui confirment la hausse de la Fed."
   }
  ],
  "macro": [
@@ -512,7 +517,7 @@
    "c": "USD",
    "flag": "🇺🇸",
    "cb": "Fed",
-   "rate": "3,75-4,00 %",
+   "rate": "4,00-4,25 %",
    "next": "09/12",
    "proba": "Hausse de 25 pb le 9/12 ≈ 95 %",
    "cpi": "3,7 % (sept.)",
@@ -612,7 +617,7 @@
    "c": "CHF",
    "flag": "🇨🇭",
    "cb": "BNS",
-   "rate": "0,00 %",
+   "rate": "0 %",
    "next": "10/12",
    "proba": "Hausse du 10/12 ≈ 14 % (mars 2027 ≈ 77 %)",
    "cpi": "1,4 % (nov.)",
@@ -921,33 +926,33 @@
  "alerts": [
   {
    "lvl": "high",
-   "t": "Fed ce soir à 20h",
-   "x": "Hausse de 25 pb vers 4,00-4,25 % pricée à 95 %. Le dot plot et la conférence de Warsh (20h30) décideront de la suite : le marché price déjà au moins deux hausses d'ici mi-2027. Pas d'entrée avant."
+   "t": "Fed : deux hausses de plus en 2027",
+   "x": "La Fed monte à 4,00-4,25 % et la médiane 2027 passe à 4,6 %. Avec un sous-jacent à 2,9 %, une hausse en janvier reste possible : le dollar remonte vers 105, son plus haut de 21 mois."
   },
   {
    "lvl": "high",
-   "t": "USDJPY au-dessus de 161",
-   "x": "Le yen est la devise la plus faible du jour, tout près du plus haut de 161,48 et des niveaux de l'intervention de juillet. Risque d'intervention conjointe après la Fed."
+   "t": "USDJPY au-dessus de 161,5",
+   "x": "Plus haut à 161,68, au cœur de la zone d'intervention, une semaine avant la BoJ. Le risque d'une intervention conjointe Japon-États-Unis est maximal."
   },
   {
    "lvl": "high",
-   "t": "BNS et IPC américain demain",
-   "x": "BNS à 9h30 (statu quo attendu, ton sur le franc décisif) et IPC à 14h30 (sous-jacent vers 2,9 %)."
+   "t": "CHF : BNS accommodante",
+   "x": "La BNS reste à 0 % sans hâte de remonter et le franc est la devise la plus faible du jour (USDCHF vers 0,86). La Macro Map le note neutre, le Morning passe à baissier."
   },
   {
    "lvl": "med",
-   "t": "CAD : la BoC passe en pause",
-   "x": "Hausse à 2,75 % sans mention de nouvelles hausses : le huard recule et l'USDCAD vers 1,43. La Macro Map le note neutre à haussier, le Morning repasse à neutre."
+   "t": "CAD au plus bas depuis avril 2025",
+   "x": "La BoC en pause face à une Fed qui monte : USDCAD au-dessus de 1,43. La Macro Map le note neutre à haussier, le Morning neutre à baissier : à revoir dimanche."
   },
   {
    "lvl": "med",
-   "t": "NZD : RBNZ plus ferme que prévu",
-   "x": "Hausse à 3,00 % et trajectoire relevée à 3,5 % ; le kiwi est la devise la plus forte du jour. La Macro Map le note neutre à baissier, le Morning passe à neutre à haussier, avec des fonds vendeurs à 81 %."
+   "t": "BCE et BoE jeudi prochain, BoJ vendredi",
+   "x": "Hausses attendues le 17/12 (BCE, BoE) et le 18/12 (BoJ à 1,50 %). PIB britannique demain, Tankan et IPC canadien lundi."
   },
   {
    "lvl": "med",
-   "t": "VIX toujours au-dessus de 20",
-   "x": "Le VIX recule à 21,83 avec le rebond de la tech, mais les futures du S&P 500 baissent avant la Fed."
+   "t": "VIX vers 20,7",
+   "x": "Le VIX recule après la Fed, mais reste au-dessus de 20 et Wall Street ouvre en baisse jeudi après l'IPC."
   }
  ],
  "calendar": [
@@ -1340,7 +1345,7 @@
   "Risque : 3★ = 0,3 % · 4★ = 0,5-0,7 % · 5★ = 1 %."
  ],
  "stocks": {
-  "context": "La tech rebondit mardi après deux séances de forte baisse, mais le climat reste fragile (VIX au-dessus de 20, ampleur du marché faible). La Fed ce soir, les résultats de Broadcom et l'IPC de jeudi diront si le rebond peut tenir.",
+  "context": "Le marché absorbe une Fed plus ferme que prévu (deux hausses en 2027) sans paniquer : le S&P 500 efface sa chute de mercredi et le rebond s'élargit aux petites capitalisations. L'IPC en ligne de jeudi garde une hausse en janvier sur la table.",
   "criteria": [
    "Thèse en une phrase : pourquoi cette entreprise, pourquoi maintenant",
    "Croissance du chiffre d'affaires et des bénéfices",
@@ -1351,42 +1356,82 @@
    "Niveau technique d'entrée, stop et objectif"
   ],
   "market": {
-   "date": "Mar. 8/12 (clôture) · mercredi 9/12 en séance",
+   "date": "Mer. 9/12 (clôture) · jeudi 10/12 en séance",
    "idx": [
     {
      "n": "S&P 500",
-     "v": "7 257,08",
-     "c": 0.48,
-     "w": -0.55
+     "v": "7 258,07",
+     "c": 0.01,
+     "w": -0.53
     },
     {
      "n": "Nasdaq Composite",
-     "v": "24 026,10",
-     "c": 0.84,
-     "w": -0.66
+     "v": "24 063,38",
+     "c": 0.16,
+     "w": -0.51
     },
     {
      "n": "Dow Jones",
-     "v": "50 738,80",
-     "c": 0.63,
-     "w": -0.04
+     "v": "50 735,17",
+     "c": -0.01,
+     "w": -0.05
     },
     {
      "n": "VIX",
-     "v": "21,83",
-     "c": -6.15,
-     "w": 0.74
+     "v": "20,73",
+     "c": -5.04,
+     "w": -4.34
     }
    ],
    "notes": [
-    "Mardi 8/12 : rebond de la tech après deux séances de baisse, porté par Microsoft (+4 %) et Apple ; le Russell 2000 recule de 0,3 %.",
-    "Variations « semaine » depuis la clôture du 4/12 (AP).",
-    "Mercredi 9/12 en séance : futures du S&P 500 −0,4 % avant la Fed (20h) ; résultats de Broadcom ce soir."
+    "Mercredi 9/12 : le S&P 500 chute jusqu'à −1,4 % après la Fed, puis efface toute la baisse ; Micron +11 %, Microsoft −4 %, Russell 2000 +0,7 %.",
+    "Après la clôture : Broadcom en hausse, Adobe en baisse sur leurs résultats.",
+    "Jeudi 10/12 en séance : IPC en ligne, dollar vers 105, Wall Street ouvre en baisse et les marchés européens perdent environ 1,4 % selon ton Morning."
    ],
-   "src": "AP, Stock Market Watch, ad-hoc-news, Libella"
+   "src": "AP, Stock Market Watch, Swingfolio, Market Scholars"
   }
  },
  "news": [
+  {
+   "d": "09/12",
+   "src": "AP",
+   "t": "How major US stock indexes fared Wednesday 12/9/2026",
+   "fr": "Le S&P 500 chute de 1,4 % après la Fed puis efface tout et finit stable à 7 258,07 ; Nasdaq +0,2 %, Dow quasi stable.",
+   "url": "https://krmg.com/2026/12/09/how-major-us-stock-indexes-fared-wednesday-12-9-2026/",
+   "tag": "Actions"
+  },
+  {
+   "d": "09/12",
+   "src": "Stock Market Watch",
+   "t": "Market Digest — Wednesday, December 9, 2026",
+   "fr": "La Fed de Warsh monte à 4,00-4,25 % et surprend en projetant deux hausses en 2027 ; l'or bondit de 1,8 %.",
+   "url": "https://stockmarketwatch.com/digest/2026-12-09",
+   "tag": "Macro"
+  },
+  {
+   "d": "09/12",
+   "src": "Swingfolio",
+   "t": "US Close Dec 9, 2026: S&P 500 Flat, MU +11.13%",
+   "fr": "Micron +11 % compense Microsoft −4 % ; le 10 ans recule vers 4,97 %, Warsh peu préoccupé par les mouvements boursiers.",
+   "url": "https://swingfolio.com/daily/us/2026-12-09/afternoon",
+   "tag": "Actions"
+  },
+  {
+   "d": "09/12",
+   "src": "Market Scholars",
+   "t": "Fed Raises Rates and Lifts Its 2027 Projection as Stocks Recover",
+   "fr": "Le rebond s'élargit (Russell 2000, équipondéré) après la Fed ; le VIX finit à 20,73 sous ses échéances plus longues.",
+   "url": "https://www.marketscholars.com/market-outlook-december-9-2026/",
+   "tag": "Actions"
+  },
+  {
+   "d": "09/12",
+   "src": "The Closing Print",
+   "t": "Post-Market Summary – December 9, 2026: Fed Hikes and Signals More, but Stocks Recover to Flat",
+   "fr": "Le 10 ans recule de 7 pb à 4,94 %, le VIX perd 5 % et le bitcoin rebondit de près de 6 %.",
+   "url": "https://www.theclosingprint.net/2026/12/post-market-summary-2026-12-09/",
+   "tag": "Macro"
+  },
   {
    "d": "08/12",
    "src": "AP",
@@ -1505,46 +1550,6 @@
    "t": "A Macro Pilgrim's Ledger — December 6, 2026",
    "fr": "Bilan de la semaine : le VIX finit à 21,67, encore sous les 23,81 du vendredi précédent.",
    "url": "https://research.santiagocapital.com/p/a-macro-pilgrims-ledger-december",
-   "tag": "Macro"
-  },
-  {
-   "d": "03/12",
-   "src": "AP",
-   "t": "How major US stock indexes fared Thursday 12/3/2026",
-   "fr": "S&P 500 +0,1 % à 7 405,98, Nasdaq +0,3 %, Dow −0,2 % ; le bitcoin revient à son niveau d'il y a deux ans après une alerte du gouvernement sur une menace découverte par des sociétés d'IA.",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212014343.html",
-   "tag": "Actions"
-  },
-  {
-   "d": "03/12",
-   "src": "Capp Notes",
-   "t": "Closing Look — Thursday, December 3, 2026",
-   "fr": "Bitcoin au plus bas de deux ans sur des craintes liées au chiffrement, valeurs de cybersécurité en forte hausse.",
-   "url": "https://cappnotes.substack.com/p/closing-look-thursday-december-3",
-   "tag": "Actions"
-  },
-  {
-   "d": "03/12",
-   "src": "Market Scholars",
-   "t": "Federal Encryption Warning Sends Palo Alto Networks Up 14% and Coinbase Down 10%",
-   "fr": "Palo Alto Networks +14 %, Coinbase −10 % ; le VIX finit à 18,46 avant l'emploi.",
-   "url": "https://www.marketscholars.com/market-outlook-december-3-2026/",
-   "tag": "Actions"
-  },
-  {
-   "d": "03/12",
-   "src": "Swingfolio",
-   "t": "US Close Dec 3, 2026: S&P 500 +0.06%, cyber stocks jump",
-   "fr": "Le S&P 500 efface une baisse de 0,8 % en matinée et termine en légère hausse.",
-   "url": "https://swingfolio.com/daily/us/2026-12-03/afternoon",
-   "tag": "Actions"
-  },
-  {
-   "d": "04/12",
-   "src": "JournalArta",
-   "t": "VIX edges up to 18.46 but stays below its 50-day average",
-   "fr": "Le VIX remonte légèrement à 18,46, encore en baisse de 31 % sur cinq séances, sous sa moyenne à 50 jours.",
-   "url": "https://journalarta.com/en/2026/12/04/vix-edges-up-to-18-46-but-stays-below-its-50-day-average/",
    "tag": "Macro"
   }
  ],
