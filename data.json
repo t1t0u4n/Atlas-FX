@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-16T19:30",
- "updatedLabel": "Mer. 16/12 · 19h30 (clôtures US du mardi 15/12, séance de mercredi en cours)",
+ "updated": "2026-12-17T19:30",
+ "updatedLabel": "Jeu. 17/12 · 19h30 (clôtures US du mercredi 16/12, séance de jeudi en cours)",
  "account": {
   "size": 25000,
   "dailyLoss": 1250,
   "dailyGainCap": 800
  },
  "market": {
-  "src": "VIX : clôture du mar. 15/12 · Peur & Avidité : 24 au 11/12 (récap hebdo)",
+  "src": "VIX : clôture du mer. 16/12 (23,77, valeur majoritaire ; une source donne 23,72) · Peur & Avidité : 24 au 11/12 (récap hebdo)",
   "vix": {
-   "v": 25.4,
-   "p": 24.61,
+   "v": 23.77,
+   "p": 25.4,
    "hist": [
     {
      "d": "18/11",
@@ -111,6 +111,11 @@
      "d": "15/12",
      "v": 25.4,
      "fg": null
+    },
+    {
+     "d": "16/12",
+     "v": 23.77,
+     "fg": null
     }
    ]
   },
@@ -118,9 +123,50 @@
    "v": 24,
    "p": 32
   },
-  "context": "Mardi 15/12 : deuxième séance d'affilée clôturée au plus bas, S&P 500 −1,3 % (6 893,46) et Dow −1,6 %, avec Nvidia, Apple et Microsoft en tête de la baisse ; le secteur technologique du S&P 500 est en marché baissier (plus de 20 % sous son sommet). Le VIX clôture à 25,40. Mercredi 16/12 en séance : rebond d'environ 0,6 % du S&P 500, indice dollar vers 106,56, dîner Trump-Xi sans prolongation de la trêve."
+  "context": "Mercredi 16/12 : meilleure séance depuis le lendemain de Thanksgiving, S&P 500 +1,2 % (6 974,08) et Nasdaq +1,5 %, portés par Micron, Nvidia et les puces (SOX +5,9 %) ; le VIX retombe à 23,77. Jeudi 17/12 : BoE en statu quo surprise à 4,00 % (5-4), BCE à 2,75 % sans engagement, dollar en repli vers 106,19 et S&P 500 vers +2 % en séance."
  },
  "morning": [
+  {
+   "d": "17/12/26",
+   "tone": "flat",
+   "ccy": {
+    "USD": [
+     "haussier",
+     "indice dollar en repli vers 106,19 après 106,65, immobilier faible mais inscriptions au chômage à 181 000"
+    ],
+    "EUR": [
+     "neutre/baissier",
+     "BCE à 2,75 % comme prévu, inflation 2027 relevée à 3,1 %, aucun engagement sur la suite"
+    ],
+    "GBP": [
+     "neutre/baissier",
+     "statu quo surprise de la BoE à 4,00 % (5 contre 4), hausse possible en février"
+    ],
+    "JPY": [
+     "neutre/baissier",
+     "USDJPY sous 162 avec la hausse des rendements japonais, BoJ déjà pricée"
+    ],
+    "CHF": [
+     "neutre/baissier",
+     "simple répit face au dollar, BNS à 0 %"
+    ],
+    "CAD": [
+     "baissier",
+     "prix à la production en chute de 2,9 %, mais soutien du pétrole"
+    ],
+    "AUD": [
+     "baissier",
+     "meilleure devise du jour, malgré 41 800 emplois à temps plein perdus"
+    ],
+    "NZD": [
+     "neutre/baissier",
+     "PIB à 0,3 %, NZDUSD au plus bas depuis mars 2009"
+    ]
+   },
+   "pos": "Aucune position ouverte ni ordre en attente.",
+   "next": "Cette nuit : inflation japonaise (sous-jacent 2,6 % attendu) puis BoJ (1,50 % attendu) et conférence d'Ueda. Ven. 18/12 : ventes au détail britanniques et canadiennes, Michigan final. Mer. 23/12 : PCE américain.",
+   "key": "La BoE surprend par un statu quo et la BCE monte sans s'engager sur la suite, mais le dollar recule de ses plus hauts de 21 mois avec le rebond des actions ; la BoJ prend le relais cette nuit."
+  },
   {
    "d": "16/12/26",
    "tone": "up",
@@ -489,47 +535,6 @@
    "pos": "EURJPY SHORT : stop à break-even très probablement touché mercredi (≈ 0 $), paire vers 174,0. AUDCHF SHORT : paire vers 0,562, perte d'environ 1 % très probable. À clôturer dans le Track Record après vérification.",
    "next": "Mar. 8/12 : RBA. Mer. 9/12 : Fed, BoC et RBNZ. Jeu. 10/12 : BNS et IPC américain. PIB britannique la semaine prochaine. BCE et BoE le 17/12, BoJ les 17-18/12.",
    "key": "L'emploi américain recule pour la première fois de ce cycle et casse l'élan du dollar après un nouveau plus haut de 21 mois, sans remettre en cause la hausse de la Fed mercredi, alors que le bon emploi canadien fait du huard la devise la plus forte de la semaine."
-  },
-  {
-   "d": "03/12/26",
-   "tone": "down",
-   "ccy": {
-    "USD": [
-     "haussier",
-     "ISM services à 55,8 au-dessus des attentes, indice dollar au plus haut de 21 mois vers 105"
-    ],
-    "EUR": [
-     "baissier",
-     "prix à la production en forte hausse, mais EURUSD à un nouveau plus bas de 20 mois vers 1,0825"
-    ],
-    "GBP": [
-     "neutre/baissier",
-     "Greene juge la BoE en retard, mais GBPUSD sous 1,30 pour la première fois depuis plus de 20 mois"
-    ],
-    "JPY": [
-     "neutre/haussier",
-     "coordination urgente promise par Katayama et Bessent, USDJPY vers 160,7"
-    ],
-    "CHF": [
-     "neutre/baissier",
-     "sixième séance de baisse, USDCHF vers 0,851 au plus haut depuis plus de 19 mois"
-    ],
-    "CAD": [
-     "neutre",
-     "pétrole en baisse, USDCAD vers 1,426 avant l'emploi canadien"
-    ],
-    "AUD": [
-     "baissier",
-     "excédent commercial réduit et aversion au risque, AUDUSD vers 0,662"
-    ],
-    "NZD": [
-     "baissier",
-     "plus faible devise du G10, nouveau plus bas depuis 2009 vers 0,539"
-    ]
-   },
-   "pos": "EURJPY SHORT : stop à break-even très probablement touché mercredi (≈ 0 $), paire revenue vers 174,0. AUDCHF SHORT : paire vers 0,563, au-dessus du SL, perte d'environ 1 % très probable. À vérifier sur la plateforme.",
-   "next": "Ven. 4/12 : emploi américain et canadien (14h30). RBA le 8/12, Fed les 8-9/12, BoC et RBNZ le 9/12, BNS et IPC américain le 10/12, BCE et BoE le 17/12, BoJ les 17-18/12.",
-   "key": "Un ISM services solide maintient l'indice dollar au-dessus de 105 et pousse l'EURUSD, le GBPUSD et le kiwi vers de nouveaux plus bas, alors que la menace d'une intervention conjointe Japon-États-Unis freine l'USDJPY vers 160,7 avant l'emploi américain de demain."
   }
  ],
  "macro": [
@@ -561,7 +566,7 @@
    "c": "EUR",
    "flag": "🇪🇺",
    "cb": "BCE",
-   "rate": "2,50 % (dépôt)",
+   "rate": "2,75 % (dépôt)",
    "next": "17/12",
    "proba": "Hausse du 17/12 ≈ 93 %",
    "cpi": "3,7 % (nov.)",
@@ -690,7 +695,7 @@
    "proba": "Statu quo, baisses attendues dès mi-2027",
    "cpi": "4,9 % (oct.)",
    "core": "3,8 % (trim)",
-   "unemp": "4,9 %",
+   "unemp": "4,8 %",
    "pmiM": "45,7",
    "pmiS": "42,4",
    "gdp": "+0,3 % t/t (T3)",
@@ -717,7 +722,7 @@
    "unemp": "5,7 %",
    "pmiM": "54,9",
    "pmiS": "50,9",
-   "gdp": "+2,6 % a/a (T2)",
+   "gdp": "+0,3 % t/t (T3)",
    "cot": {
     "side": "vendeur",
     "pct": 79.2,
@@ -946,33 +951,33 @@
  "alerts": [
   {
    "lvl": "high",
-   "t": "BoE demain 13h : décision la plus incertaine",
-   "x": "Inflation à 3,6 % (3,7 % attendu) et PMI composite à 50,5 : la hausse à 4,25 % n'est plus pricée qu'à environ 74 %, Berenberg voit un risque majeur de statu quo. GBPUSD à 1,2733, plus bas depuis avril 2025."
+   "t": "BoJ cette nuit",
+   "x": "Hausse à 1,50 % largement attendue : tout dépendra du message d'Ueda sur 2027. USDJPY vers 161,64 après 162,26 mercredi, risque d'intervention toujours élevé vers 162."
   },
   {
    "lvl": "high",
-   "t": "BCE demain 14h15",
-   "x": "Hausse à 2,75 % attendue, mais PMI composite à 51,3 et France à 46,0 : le ton de Lagarde sur 2027 fera bouger l'EURUSD (1,0675, plus bas depuis mars 2025)."
-  },
-  {
-   "lvl": "high",
-   "t": "USDJPY au-dessus de 162",
-   "x": "Vers 162,18 avant la BoJ de vendredi : risque d'intervention élevé, le yen résiste déjà mieux grâce aux avertissements de Tokyo."
-  },
-  {
-   "lvl": "high",
-   "t": "AUD : emploi cette nuit (1h30)",
-   "x": "PMI composite à 42,4, plus bas depuis mai 2020, AUDUSD sous 0,64. Consensus +25 000 emplois, chômage à 4,9 %."
+   "t": "BoE : statu quo surprise à 4,00 %",
+   "x": "Vote 5-4, Bailey a fait pencher la balance ; pic d'inflation abaissé vers 4 % mi-2027, hausse possible dès février. GBPUSD tombé à 1,2711 puis revenu vers 1,2777."
   },
   {
    "lvl": "med",
-   "t": "VIX à 25,4, tech en marché baissier",
-   "x": "Deuxième séance d'affilée clôturée au plus bas ; le secteur tech du S&P 500 est à plus de 20 % sous son sommet. Rebond d'environ 0,6 % mercredi en séance."
+   "t": "BCE à 2,75 % sans engagement",
+   "x": "Inflation 2027 relevée à 3,1 %, retour à 2 % en 2029 ; le marché price encore presque une hausse en 2027. EURUSD vers 1,0713."
   },
   {
    "lvl": "med",
-   "t": "Trêve commerciale sans prolongation",
-   "x": "Le dîner Trump-Xi s'est terminé sans annonce ; la trêve expire le 10 janvier. Risque pour l'AUD et le NZD."
+   "t": "Dollar : prises de profits",
+   "x": "Après 106,65 mercredi, l'indice revient vers 106,19 avec le rebond des actions. Position acheteuse toujours très encombrée."
+  },
+  {
+   "lvl": "med",
+   "t": "NZD au plus bas depuis mars 2009",
+   "x": "PIB T3 à +0,3 % (0,5 % attendu) : NZDUSD à 0,5305 avant un rebond vers 0,5332."
+  },
+  {
+   "lvl": "med",
+   "t": "Ormuz et pétrole",
+   "x": "Attaques de pétroliers près d'Ormuz : WTI vers 81 $, Brent vers 87-89 $. Soutien au CAD."
   }
  ],
  "calendar": [
@@ -1442,7 +1447,7 @@
   "Risque : 3★ = 0,3 % · 4★ = 0,5-0,7 % · 5★ = 1 %."
  ],
  "stocks": {
-  "context": "Le S&P 500 ne gagne plus que 0,7 % sur l'année et la tech est en marché baissier : la crainte d'une Fed qui continue de monter domine. Le rebond de mercredi reste fragile avant la BoE, la BCE et la BoJ.",
+  "context": "Les puces mènent le rebond après deux séances de forte baisse ; le S&P 500 reste en baisse sur la semaine. La BoJ cette nuit et le PCE de mercredi prochain seront les prochains tests.",
   "criteria": [
    "Thèse en une phrase : pourquoi cette entreprise, pourquoi maintenant",
    "Croissance du chiffre d'affaires et des bénéfices",
@@ -1453,42 +1458,74 @@
    "Niveau technique d'entrée, stop et objectif"
   ],
   "market": {
-   "date": "Mar. 15/12 (clôture) · mercredi 16/12 en séance",
+   "date": "Mer. 16/12 (clôture) · jeudi 17/12 en séance",
    "idx": [
     {
      "n": "S&P 500",
-     "v": "6 893,46",
-     "c": -1.3,
-     "w": -2.44
+     "v": "6 974,08",
+     "c": 1.17,
+     "w": -1.3
     },
     {
      "n": "Nasdaq Composite",
-     "v": "23 106,43",
-     "c": -0.87,
-     "w": -2.04
+     "v": "23 448,50",
+     "c": 1.48,
+     "w": -0.59
     },
     {
      "n": "Dow Jones",
-     "v": "47 713,51",
-     "c": -1.62,
-     "w": -2.61
+     "v": "47 916,42",
+     "c": 0.43,
+     "w": -2.2
     },
     {
      "n": "VIX",
-     "v": "25,40",
-     "c": 3.21,
-     "w": 9.25
+     "v": "23,77",
+     "c": -6.42,
+     "w": 2.24
     }
    ],
    "notes": [
-    "Mardi 15/12 : deuxième séance d'affilée clôturée au plus bas ; Nvidia, Apple et Microsoft pèsent le plus.",
-    "Le secteur technologique du S&P 500 est en marché baissier, à plus de 20 % de son sommet ; Oracle (+9,9 %) et Cloudflare (+10,3 %) font exception.",
-    "Mercredi 16/12 en séance : rebond d'environ 0,6 % du S&P 500 vers 6 933, selon ton Morning."
+    "Mercredi 16/12 : meilleure séance depuis fin novembre, menée par les puces (SOX +5,9 %, AMD +9,3 %, Micron +7,9 %).",
+    "Les petites capitalisations ne suivent pas après le PMI flash décevant ; les compagnies aériennes reculent avec le pétrole.",
+    "Jeudi 17/12 en séance : S&P 500 vers +2 %, porté par Nvidia et une coopération sino-américaine sur les puces, selon ton Morning."
    ],
-   "src": "AP, Kalkine, Swingfolio, The Fed Up Report"
+   "src": "AP, Swingfolio, Portfolio Terminal, Stock Market Watch"
   }
  },
  "news": [
+  {
+   "d": "16/12",
+   "src": "AP",
+   "t": "How major US stock indexes fared Wednesday 12/16/2026",
+   "fr": "Meilleure séance depuis le lendemain de Thanksgiving : S&P 500 +1,2 % à 6 974,08, Nasdaq +1,5 %, portés par Micron et Nvidia ; les compagnies aériennes reculent avec le pétrole.",
+   "url": "https://www.beloud.com/news/152814649",
+   "tag": "Actions"
+  },
+  {
+   "d": "16/12",
+   "src": "Swingfolio",
+   "t": "US Close 16 Dec 2026: S&P 500 +1.17%, AMD +9.30%",
+   "fr": "Rebond des fabricants de puces : AMD +9,3 %, Micron +7,9 % sur un accord mémoire avec Apple ; VIX à 23,77.",
+   "url": "https://swingfolio.com/daily/us/2026-12-16/afternoon",
+   "tag": "Actions"
+  },
+  {
+   "d": "16/12",
+   "src": "Portfolio Terminal",
+   "t": "Stock Market Close December 16, 2026: S&P 500 6,974.08 (+1.17%)",
+   "fr": "Le VIX clôture à 23,77 et le 10 ans remonte à 4,895 %.",
+   "url": "https://portfolio-terminal.com/markets/stock-market-close/december-16-2026",
+   "tag": "Macro"
+  },
+  {
+   "d": "16/12",
+   "src": "Stock Market Watch",
+   "t": "Market Digest — Wednesday, December 16, 2026",
+   "fr": "Le rebond tiré par la tech ne profite pas aux petites capitalisations après un PMI composite flash décevant ; l'or recule avec le dollar au plus haut de 21 mois.",
+   "url": "https://stockmarketwatch.com/digest/2026-12-16",
+   "tag": "Macro"
+  },
   {
    "d": "15/12",
    "src": "AP",
@@ -1616,38 +1653,6 @@
    "fr": "Le VIX de jeudi se situe dans le 94e centile de l'année, bien au-dessus de sa moyenne de 18,5.",
    "url": "https://247wallst.com/investing/2026/12/11/vix-today-what-wall-streets-fear-gauge-is-telling-investors-this-morning/",
    "tag": "Macro"
-  },
-  {
-   "d": "09/12",
-   "src": "AP",
-   "t": "How major US stock indexes fared Wednesday 12/9/2026",
-   "fr": "Le S&P 500 chute de 1,4 % après la Fed puis efface tout et finit stable à 7 258,07 ; Nasdaq +0,2 %, Dow quasi stable.",
-   "url": "https://krmg.com/2026/12/09/how-major-us-stock-indexes-fared-wednesday-12-9-2026/",
-   "tag": "Actions"
-  },
-  {
-   "d": "09/12",
-   "src": "Stock Market Watch",
-   "t": "Market Digest — Wednesday, December 9, 2026",
-   "fr": "La Fed de Warsh monte à 4,00-4,25 % et surprend en projetant deux hausses en 2027 ; l'or bondit de 1,8 %.",
-   "url": "https://stockmarketwatch.com/digest/2026-12-09",
-   "tag": "Macro"
-  },
-  {
-   "d": "09/12",
-   "src": "Swingfolio",
-   "t": "US Close Dec 9, 2026: S&P 500 Flat, MU +11.13%",
-   "fr": "Micron +11 % compense Microsoft −4 % ; le 10 ans recule vers 4,97 %, Warsh peu préoccupé par les mouvements boursiers.",
-   "url": "https://swingfolio.com/daily/us/2026-12-09/afternoon",
-   "tag": "Actions"
-  },
-  {
-   "d": "09/12",
-   "src": "Market Scholars",
-   "t": "Fed Raises Rates and Lifts Its 2027 Projection as Stocks Recover",
-   "fr": "Le rebond s'élargit (Russell 2000, équipondéré) après la Fed ; le VIX finit à 20,73 sous ses échéances plus longues.",
-   "url": "https://www.marketscholars.com/market-outlook-december-9-2026/",
-   "tag": "Actions"
   }
  ],
  "research": {
