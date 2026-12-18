@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-17T19:30",
- "updatedLabel": "Jeu. 17/12 · 19h30 (clôtures US du mercredi 16/12, séance de jeudi en cours)",
+ "updated": "2026-12-18T19:30",
+ "updatedLabel": "Ven. 18/12 · 19h30 (clôtures US du jeudi 17/12, séance de vendredi en cours)",
  "account": {
   "size": 25000,
   "dailyLoss": 1250,
   "dailyGainCap": 800
  },
  "market": {
-  "src": "VIX : clôture du mer. 16/12 (23,77, valeur majoritaire ; une source donne 23,72) · Peur & Avidité : 24 au 11/12 (récap hebdo)",
+  "src": "VIX : clôture du jeu. 17/12 · Peur & Avidité : 24 au 11/12 (récap hebdo)",
   "vix": {
-   "v": 23.77,
-   "p": 25.4,
+   "v": 20.38,
+   "p": 23.77,
    "hist": [
     {
      "d": "18/11",
@@ -116,6 +116,11 @@
      "d": "16/12",
      "v": 23.77,
      "fg": null
+    },
+    {
+     "d": "17/12",
+     "v": 20.38,
+     "fg": null
     }
    ]
   },
@@ -123,9 +128,50 @@
    "v": 24,
    "p": 32
   },
-  "context": "Mercredi 16/12 : meilleure séance depuis le lendemain de Thanksgiving, S&P 500 +1,2 % (6 974,08) et Nasdaq +1,5 %, portés par Micron, Nvidia et les puces (SOX +5,9 %) ; le VIX retombe à 23,77. Jeudi 17/12 : BoE en statu quo surprise à 4,00 % (5-4), BCE à 2,75 % sans engagement, dollar en repli vers 106,19 et S&P 500 vers +2 % en séance."
+  "context": "Jeudi 17/12 : S&P 500 +3,2 % (7 196,60), deuxième meilleure séance de l'année, Nasdaq +4,1 % ; Nvidia (+11,8 %) et AMD (+11,6 %) mènent, le SOX gagne 8,7 %. Le VIX chute de 14 % à 20,38, juste au-dessus de 20. Vendredi 18/12 : BoJ à 1,50 % sans calendrier, dollar reparti vers 106,41, actions en pause (Micron −8 %) lors d'une quadruple sorcière record."
  },
  "morning": [
+  {
+   "d": "18/12/26",
+   "tone": "up",
+   "ccy": {
+    "USD": [
+     "haussier",
+     "indice dollar remonté vers 106,41, Michigan à 56,4 et Williams favorable à plus de resserrement, huitième hausse hebdomadaire en vue"
+    ],
+    "EUR": [
+     "neutre/baissier",
+     "devise la plus faible du jour, GfK à -31,2, EURUSD vers 1,0684"
+    ],
+    "GBP": [
+     "neutre/baissier",
+     "ventes au détail à +0,3 % flattées par le Black Friday, GBPUSD sans direction vers 1,28"
+    ],
+    "JPY": [
+     "neutre/baissier",
+     "BoJ à 1,50 % (7 contre 2) sans calendrier, USDJPY revenu vers 161,7"
+    ],
+    "CHF": [
+     "neutre/baissier",
+     "parmi les plus faibles du jour, BNS à 0 %"
+    ],
+    "CAD": [
+     "baissier",
+     "ventes au détail à -1,0 %, moins pire que prévu, USDCAD stable vers 1,443"
+    ],
+    "AUD": [
+     "baissier",
+     "meilleure devise du jour, AUDUSD jusqu'à 0,6479 avec l'appétit pour le risque"
+    ],
+    "NZD": [
+     "neutre/baissier",
+     "NZDUSD vers 0,5358, rebond lié au risque"
+    ]
+   },
+   "pos": "Aucune position ouverte ni ordre en attente.",
+   "next": "Semaine de Noël écourtée, volumes réduits. Mer. 23/12 : PCE américain. Ven. 25/12 : marchés fermés. Prochaine Fed le 27/01.",
+   "key": "La BoJ monte à 1,50 % sans donner de calendrier, ce qui renvoie l'USDJPY au-dessus de 161, et le dollar repart à la hausse vers ses plus hauts de 21 mois avant une semaine de Noël calme, dominée par le PCE de mercredi."
+  },
   {
    "d": "17/12/26",
    "tone": "flat",
@@ -494,47 +540,6 @@
    "pos": "Aucune position ouverte ni ordre en attente.",
    "next": "Mar. 8/12 : RBA (4h30), PIB T3 révisé et salaires japonais, balance commerciale américaine. Mer. 9/12 : RBNZ (2h), BoC (15h45), Fed (20h). Jeu. 10/12 : BNS (9h30) et IPC américain (14h30). Ven. 11/12 : PIB britannique. BCE et BoE le 17/12, BoJ les 17-18/12.",
    "key": "Le dollar recule légèrement en début de semaine de banques centrales, sans que l'appel de Trump à une baisse géante change le pricing d'une hausse de la Fed mercredi, alors que les données européennes déçoivent et que la BoJ confirme 1,50 % sans accélérer."
-  },
-  {
-   "d": "04/12/26",
-   "tone": "flat",
-   "ccy": {
-    "USD": [
-     "haussier",
-     "emploi à −6 000 et révisions négatives, mais chômage à 4,0 % et hausse du 9/12 toujours entièrement pricée"
-    ],
-    "EUR": [
-     "neutre/baissier",
-     "ventes au détail atones, Nagel et Radev fermes, EURUSD vers 1,084 après un plus bas à 1,079"
-    ],
-    "GBP": [
-     "neutre/baissier",
-     "anticipations d'inflation en hausse, GBPUSD revenu vers 1,30 après un plus bas de l'année"
-    ],
-    "JPY": [
-     "neutre/haussier",
-     "la BoJ craint plus d'inflation en 2027, USDJPY vers 160,5 sous la menace d'intervention"
-    ],
-    "CHF": [
-     "neutre/baissier",
-     "devise la plus faible de la semaine, USDCHF vers 0,851 près de son plus haut de 20 mois"
-    ],
-    "CAD": [
-     "neutre/haussier",
-     "emploi à +23 900 et chômage à 6,4 %, devise la plus forte de la semaine"
-    ],
-    "AUD": [
-     "baissier",
-     "aversion au risque et cuivre en baisse, AUDUSD vers 0,660"
-    ],
-    "NZD": [
-     "baissier",
-     "nouveau plus bas depuis 2009 à 0,536 avant un rebond vers 0,540"
-    ]
-   },
-   "pos": "EURJPY SHORT : stop à break-even très probablement touché mercredi (≈ 0 $), paire vers 174,0. AUDCHF SHORT : paire vers 0,562, perte d'environ 1 % très probable. À clôturer dans le Track Record après vérification.",
-   "next": "Mar. 8/12 : RBA. Mer. 9/12 : Fed, BoC et RBNZ. Jeu. 10/12 : BNS et IPC américain. PIB britannique la semaine prochaine. BCE et BoE le 17/12, BoJ les 17-18/12.",
-   "key": "L'emploi américain recule pour la première fois de ce cycle et casse l'élan du dollar après un nouveau plus haut de 21 mois, sans remettre en cause la hausse de la Fed mercredi, alors que le bon emploi canadien fait du huard la devise la plus forte de la semaine."
   }
  ],
  "macro": [
@@ -618,10 +623,10 @@
    "c": "JPY",
    "flag": "🇯🇵",
    "cb": "BoJ",
-   "rate": "1,25 %",
+   "rate": "1,50 %",
    "next": "18/12",
    "proba": "Hausse à 1,50 % le 18/12 ≈ 93 %",
-   "cpi": "2,3 % (oct.)",
+   "cpi": "2,5 % (nov.)",
    "core": "2,2 %",
    "unemp": "2,4 %",
    "pmiM": "54,8",
@@ -951,33 +956,33 @@
  "alerts": [
   {
    "lvl": "high",
-   "t": "BoJ cette nuit",
-   "x": "Hausse à 1,50 % largement attendue : tout dépendra du message d'Ueda sur 2027. USDJPY vers 161,64 après 162,26 mercredi, risque d'intervention toujours élevé vers 162."
+   "t": "Dollar : huitième hausse hebdomadaire en vue",
+   "x": "Indice remonté vers 106,41, près du plus haut de 21 mois (106,65) ; Williams veut une politique « plus restrictive ». Une première depuis 2023, sur une position déjà très encombrée."
   },
   {
    "lvl": "high",
-   "t": "BoE : statu quo surprise à 4,00 %",
-   "x": "Vote 5-4, Bailey a fait pencher la balance ; pic d'inflation abaissé vers 4 % mi-2027, hausse possible dès février. GBPUSD tombé à 1,2711 puis revenu vers 1,2777."
+   "t": "PCE américain mercredi 23/12",
+   "x": "Seul rendez-vous majeur d'une semaine de Noël écourtée : volumes réduits, mouvements possiblement exagérés. Marchés fermés le 25/12."
   },
   {
    "lvl": "med",
-   "t": "BCE à 2,75 % sans engagement",
-   "x": "Inflation 2027 relevée à 3,1 %, retour à 2 % en 2029 ; le marché price encore presque une hausse en 2027. EURUSD vers 1,0713."
+   "t": "BoJ à 1,50 % sans calendrier",
+   "x": "Vote 7-2, biais de resserrement maintenu mais Ueda renvoie aux négociations salariales du printemps. USDJPY tombé à 160,78 puis remonté vers 161,69 ; risque d'intervention toujours présent vers 162."
   },
   {
    "lvl": "med",
-   "t": "Dollar : prises de profits",
-   "x": "Après 106,65 mercredi, l'indice revient vers 106,19 avec le rebond des actions. Position acheteuse toujours très encombrée."
+   "t": "VIX retombé à 20,4",
+   "x": "Après le +3,2 % du S&P 500 jeudi, le VIX est juste au-dessus du seuil de 20 : climat encore fragile, Micron recule d'environ 8 % vendredi."
   },
   {
    "lvl": "med",
-   "t": "NZD au plus bas depuis mars 2009",
-   "x": "PIB T3 à +0,3 % (0,5 % attendu) : NZDUSD à 0,5305 avant un rebond vers 0,5332."
+   "t": "Pétrole sous tension",
+   "x": "Tirs de missiles iraniens vers Ormuz et frappes houthies sur des raffineries saoudiennes : Brent jusqu'à 90,35 $. Soutien au CAD."
   },
   {
-   "lvl": "med",
-   "t": "Ormuz et pétrole",
-   "x": "Attaques de pétroliers près d'Ormuz : WTI vers 81 $, Brent vers 87-89 $. Soutien au CAD."
+   "lvl": "low",
+   "t": "AUD et NZD : rebond technique",
+   "x": "AUDUSD jusqu'à 0,6479 (options à 0,6490), NZDUSD vers 0,5358 avec l'appétit pour le risque ; le fond reste baissier."
   }
  ],
  "calendar": [
@@ -1447,7 +1452,7 @@
   "Risque : 3★ = 0,3 % · 4★ = 0,5-0,7 % · 5★ = 1 %."
  ],
  "stocks": {
-  "context": "Les puces mènent le rebond après deux séances de forte baisse ; le S&P 500 reste en baisse sur la semaine. La BoJ cette nuit et le PCE de mercredi prochain seront les prochains tests.",
+  "context": "Après deux séances de forte baisse, les puces ont porté un rebond spectaculaire : le S&P 500 repasse en hausse sur la semaine. Le PCE de mercredi sera le principal test d'une semaine de Noël aux volumes réduits.",
   "criteria": [
    "Thèse en une phrase : pourquoi cette entreprise, pourquoi maintenant",
    "Croissance du chiffre d'affaires et des bénéfices",
@@ -1458,42 +1463,74 @@
    "Niveau technique d'entrée, stop et objectif"
   ],
   "market": {
-   "date": "Mer. 16/12 (clôture) · jeudi 17/12 en séance",
+   "date": "Jeu. 17/12 (clôture) · vendredi 18/12 en séance",
    "idx": [
     {
      "n": "S&P 500",
-     "v": "6 974,08",
-     "c": 1.17,
-     "w": -1.3
+     "v": "7 196,60",
+     "c": 3.19,
+     "w": 1.85
     },
     {
      "n": "Nasdaq Composite",
-     "v": "23 448,50",
-     "c": 1.48,
-     "w": -0.59
+     "v": "24 420,18",
+     "c": 4.14,
+     "w": 3.53
     },
     {
      "n": "Dow Jones",
-     "v": "47 916,42",
-     "c": 0.43,
-     "w": -2.2
+     "v": "48 973,79",
+     "c": 2.21,
+     "w": -0.04
     },
     {
      "n": "VIX",
-     "v": "23,77",
-     "c": -6.42,
-     "w": 2.24
+     "v": "20,38",
+     "c": -14.26,
+     "w": -12.34
     }
    ],
    "notes": [
-    "Mercredi 16/12 : meilleure séance depuis fin novembre, menée par les puces (SOX +5,9 %, AMD +9,3 %, Micron +7,9 %).",
-    "Les petites capitalisations ne suivent pas après le PMI flash décevant ; les compagnies aériennes reculent avec le pétrole.",
-    "Jeudi 17/12 en séance : S&P 500 vers +2 %, porté par Nvidia et une coopération sino-américaine sur les puces, selon ton Morning."
+    "Jeudi 17/12 : deuxième meilleure séance de l'année pour le S&P 500, revenu à moins de 8 % de son record.",
+    "Les puces mènent (SOX +8,7 %, Nvidia +11,8 %, AMD +11,6 %) ; Micron recule après la clôture malgré un trimestre record.",
+    "Vendredi 18/12 en séance : pause vers 7 190, Micron vers −8 %, quadruple sorcière record, selon ton Morning."
    ],
-   "src": "AP, Swingfolio, Portfolio Terminal, Stock Market Watch"
+   "src": "AP, Swingfolio, Kalkine, The Fed Up Report"
   }
  },
  "news": [
+  {
+   "d": "17/12",
+   "src": "AP",
+   "t": "How major US stock indexes fared Thursday 12/17/2026",
+   "fr": "Wall Street s'envole avec Nvidia et les valeurs de l'IA : S&P 500 +3,2 % à 7 196,60, deuxième meilleure séance de l'année, revenu à moins de 8 % de son record.",
+   "url": "https://www.chron.com/business/article/how-major-us-stock-indexes-fared-thursday-22586631.php",
+   "tag": "Actions"
+  },
+  {
+   "d": "17/12",
+   "src": "Swingfolio",
+   "t": "US Close 17 Dec 2026: S&P 500 +3.19%, NVDA +11.75%",
+   "fr": "Nvidia +11,8 %, AMD +11,6 %, Nasdaq +4,1 % ; Micron recule de plus de 5 % après la clôture malgré un trimestre record.",
+   "url": "https://swingfolio.com/daily/us/2026-12-17/afternoon",
+   "tag": "Actions"
+  },
+  {
+   "d": "17/12",
+   "src": "Kalkine",
+   "t": "Why Did the VIX Drop 14.26% to 20.38 While Still Sitting 36.32% Higher for 2026?",
+   "fr": "Le VIX chute de 3,39 points à 20,38, juste au-dessus du seuil de 20 associé à un marché calme.",
+   "url": "https://kalkine.com/news/general-news/why-did-the-vix-drop-1426-to-2038-while-still-sitting-3632-higher-for-2026",
+   "tag": "Macro"
+  },
+  {
+   "d": "17/12",
+   "src": "Portfolio Terminal",
+   "t": "Stock Market Close December 17, 2026: S&P 500 7,196.60 (+3.19%)",
+   "fr": "Le 10 ans remonte à 4,971 % malgré le rallye des actions.",
+   "url": "https://portfolio-terminal.com/markets/stock-market-close/december-17-2026",
+   "tag": "Macro"
+  },
   {
    "d": "16/12",
    "src": "AP",
@@ -1621,38 +1658,6 @@
    "fr": "S&P 500 −2,9 % à 7 046,57, Dow −3,1 % à 49 148,59, Nasdaq −3 % ; le S&P 500 revient à 9,9 % sous son record, Broadcom monte après ses résultats.",
    "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-10-2026",
    "tag": "Actions"
-  },
-  {
-   "d": "10/12",
-   "src": "ad-hoc-news",
-   "t": "VIX Closes at 26.23, Up 26.53% as AI Fears Hit Stocks",
-   "fr": "Le VIX bondit de 26,5 % : inflation, Fed plus ferme et inquiétudes sur le financement de l'IA.",
-   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-at-26-23-up-26-53-prozent-as-ai-fears-hit-stocks/70663989",
-   "tag": "Macro"
-  },
-  {
-   "d": "10/12",
-   "src": "Vista Partners",
-   "t": "Dow Falls 1,587 Points as Sticky CPI, a Hawkish Fed and AI Funding Worries Rattle Wall Street",
-   "fr": "Toutes les grandes places perdent environ 3 % ; les craintes sur les taux et le financement de l'IA dépassent la seule tech.",
-   "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
-   "tag": "Actions"
-  },
-  {
-   "d": "10/12",
-   "src": "Stock Market Watch",
-   "t": "Market Digest — Thursday, December 10, 2026",
-   "fr": "Le marché intègre une Fed « plus haut plus longtemps » après le relèvement de 50 pb du dot plot 2027.",
-   "url": "https://stockmarketwatch.com/digest/2026-12-10",
-   "tag": "Macro"
-  },
-  {
-   "d": "11/12",
-   "src": "24/7 Wall St.",
-   "t": "VIX Today: What Wall Street's Fear Gauge Is Telling Investors This Morning",
-   "fr": "Le VIX de jeudi se situe dans le 94e centile de l'année, bien au-dessus de sa moyenne de 18,5.",
-   "url": "https://247wallst.com/investing/2026/12/11/vix-today-what-wall-streets-fear-gauge-is-telling-investors-this-morning/",
-   "tag": "Macro"
   }
  ],
  "research": {
