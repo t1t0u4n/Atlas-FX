@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-24T19:30",
- "updatedLabel": "Jeu. 24/12 · 19h30 (clôtures US du mercredi 23/12, séance écourtée de jeudi)",
+ "updated": "2026-12-27T11:30",
+ "updatedLabel": "Dim. 27/12 · 11h30 (Macro Map, COT du 21/12 et récap hebdo)",
  "account": {
   "size": 25000,
   "dailyLoss": 1250,
   "dailyGainCap": 800
  },
  "market": {
-  "src": "VIX : clôture du mer. 23/12 (15,68, valeur majoritaire) · Peur & Avidité : 40 au 18/12 (récap hebdo)",
+  "src": "VIX : clôture du jeu. 24/12 · Peur & Avidité : 54 au 24/12 (récap hebdo)",
   "vix": {
-   "v": 15.68,
-   "p": 17.35,
+   "v": 14.83,
+   "p": 15.68,
    "hist": [
     {
      "d": "18/11",
@@ -141,12 +141,17 @@
      "d": "23/12",
      "v": 15.68,
      "fg": null
+    },
+    {
+     "d": "24/12",
+     "v": 14.83,
+     "fg": 54
     }
    ]
   },
   "fg": {
-   "v": 40,
-   "p": 24
+   "v": 54,
+   "p": 40
   },
   "context": "Mercredi 23/12 : le S&P 500 gagne 0,8 % (7 378,44), sa plus haute clôture depuis le 3/12, avec les 11 secteurs en hausse malgré un PCE sous-jacent au plus haut ; le Nasdaq prend 1,1 % et le VIX tombe à 15,68, au plus bas depuis le 13/10. Jeudi 24/12 : trêve sino-américaine prolongée jusqu'au 10/07/2027, S&P 500 vers +0,8 % en séance écourtée, dollar vers 106,2."
  },
@@ -569,7 +574,7 @@
    "cb": "Fed",
    "rate": "4,00-4,25 %",
    "next": "27/01",
-   "proba": "Hausse du 27/01 ≈ 85 %",
+   "proba": "Hausse du 27/01 ≈ 85-86 %",
    "cpi": "3,7 % (nov.)",
    "core": "3,4 % (PCE sous-jacent, nov.)",
    "unemp": "4,0 %",
@@ -578,13 +583,13 @@
    "gdp": "+4,3 % ann. (T3 révisé)",
    "cot": {
     "side": "acheteur",
-    "pct": 67.5,
+    "pct": 69.6,
     "net": null
    },
    "etat": "Hawkish",
-   "note": "Acheteur : hausse de la Fed le 27/01 pricée à ~80-83 %, groupe de contrôle des ventes au détail +0,7 %, Michigan 56,4, COT acheteur (67,5 %).",
+   "note": "Acheteur : hausse de la Fed le 27/01 pricée à ~85-86 % après un PCE sous-jacent à 3,4 %, dépenses +0,4 %, inscriptions au chômage à 181k, COT acheteur (69,6 %).",
    "horizon": null,
-   "upd": "20/12",
+   "upd": "27/12",
    "url": "https://app.notion.com/p/451c6fc6303d83c592af01ddec64d4c0"
   },
   {
@@ -593,7 +598,7 @@
    "cb": "BCE",
    "rate": "2,75 % (dépôt)",
    "next": "—",
-   "proba": "Hausse pricée d'ici l'été 2027",
+   "proba": "Pause « probable » (Stournaras), sans calendrier",
    "cpi": "3,7 % (nov.)",
    "core": "2,4 %",
    "unemp": "6,6 %",
@@ -602,13 +607,13 @@
    "gdp": "+1,3 % a/a (T3)",
    "cot": {
     "side": "vendeur",
-    "pct": 57.7,
+    "pct": 58.0,
     "net": null
    },
    "etat": "N-Dovish",
-   "note": "Neutre à vendeur : BCE à 2,75 % (dépôt) sans guidance face à une Fed encore attendue en hausse en janvier, PMI flash en baisse (52,1 / 50,9) ; COT vendeur (57,7 %).",
+   "note": "Neutre à vendeur : BCE à 2,75 % (dépôt) sans calendrier pour la suite face à une Fed attendue en hausse le 27/01 (~85 %), PMI flash en baisse ; COT vendeur (58,0 %).",
    "horizon": null,
-   "upd": "20/12",
+   "upd": "27/12",
    "url": "https://app.notion.com/p/318c6fc6303d837face68134c7e49961"
   },
   {
@@ -617,7 +622,7 @@
    "cb": "BoE",
    "rate": "4,00 %",
    "next": "—",
-   "proba": "Hausse en février ≈ 60 %",
+   "proba": "Hausse en février ≈ 60-83 %",
    "cpi": "3,6 %",
    "core": "2,8 %",
    "unemp": "4,7 %",
@@ -626,17 +631,17 @@
    "gdp": "+0,6 % t/t (T3 révisé)",
    "cot": {
     "side": "vendeur",
-    "pct": 52.5,
+    "pct": 55.1,
     "net": null
    },
    "etat": "Neutre",
-   "note": "Neutre : statu quo surprise de la BoE à 4,00 % (5-4), chômage 4,7 % et salaires en ralentissement, mais février reste ouvert (~60 %) et COT quasi équilibré (52,5 % vendeurs).",
+   "note": "Neutre : statu quo BoE à 4,00 % (5-4), PIB T3 révisé à 0,6 % et COT plus vendeur (55,1 %), mais une hausse en février reste pricée à 60-83 %.",
    "horizon": [
     "Neutre / haussier",
     "Neutre",
     "Neutre"
    ],
-   "upd": "20/12",
+   "upd": "27/12",
    "url": "https://app.notion.com/p/a27c6fc6303d824d8ce881caaf2d5908"
   },
   {
@@ -646,21 +651,21 @@
    "rate": "1,50 %",
    "next": "—",
    "proba": "Prochaine hausse attendue en mars-avril 2027",
-   "cpi": "2,5 % (nov.)",
+   "cpi": "3,1 % (Tokyo, déc.)",
    "core": "2,2 %",
-   "unemp": "2,4 %",
+   "unemp": "2,5 %",
    "pmiM": "54,8",
    "pmiS": "52,7",
    "gdp": "−0,2 % t/t (T3 révisé)",
    "cot": {
     "side": "acheteur",
-    "pct": 50.8,
+    "pct": 52.8,
     "net": null
    },
    "etat": "N-Dovish",
-   "note": "Neutre à vendeur : BoJ à 1,50 % sans calendrier pour la suite (USDJPY > 161), Fed plus agressive, déficit commercial creusé, COT acheteur tombé à 50,8 %.",
+   "note": "Neutre à vendeur : BoJ à 1,50 % sans calendrier face à une Fed attendue en hausse (~86 %), USDJPY vers 162 ; IPC de Tokyo à 3,1 % et risque d'intervention limitent la baisse, COT quasi équilibré (52,8 % acheteurs).",
    "horizon": null,
-   "upd": "20/12",
+   "upd": "27/12",
    "url": "https://app.notion.com/p/9e6c6fc6303d83ae888a01072645edf2"
   },
   {
@@ -682,9 +687,9 @@
     "net": null
    },
    "etat": "N-Dovish",
-   "note": "Neutre à vendeur : BNS à 0 % sans hausse projetée face à une BCE et une Fed qui montent, COT très vendeur (75,2 %) ; prix à l'importation en hausse et mars pricé à ~80 % limitent la baisse.",
+   "note": "Neutre à vendeur : BNS à 0 % sans hausse projetée face à une Fed attendue en hausse (~85 %), COT très vendeur (75,2 %) ; sentiment ZEW en hausse (9,8) et mars pricé à ~80 % limitent la baisse.",
    "horizon": null,
-   "upd": "20/12",
+   "upd": "27/12",
    "url": "https://app.notion.com/p/952c6fc6303d83f8871b814abcda821a"
   },
   {
@@ -693,7 +698,7 @@
    "cb": "BoC",
    "rate": "2,75 %",
    "next": "27/01",
-   "proba": "Statu quo du 27/01 ≈ 75 %",
+   "proba": "Statu quo du 27/01 ≈ 75-84 %",
    "cpi": "2,4 % (nov.)",
    "core": "1,7 % (trim)",
    "unemp": "6,4 %",
@@ -702,13 +707,13 @@
    "gdp": "+0,2 % m/m (oct.)",
    "cot": {
     "side": "vendeur",
-    "pct": 81.5,
+    "pct": 81.2,
     "net": null
    },
    "etat": "Dovish",
-   "note": "Vendeur : IPC tombé à 2,4 % (moyenne tronquée 1,7 %), pause BoC le 27/01 pricée à 84 % face à une Fed qui monte, ventes au détail en baisse, COT très vendeur (81,5 %).",
+   "note": "Vendeur : pause BoC le 27/01 pricée à 84 % (IPC 2,4 %) face à une Fed attendue en hausse, T4 quasi nul (PIB novembre -0,1 %), droits de douane US à 50 % au 01/01, COT très vendeur (81,2 %).",
    "horizon": null,
-   "upd": "20/12",
+   "upd": "27/12",
    "url": "https://app.notion.com/p/525c6fc6303d82339a1c81b33754912e"
   },
   {
@@ -726,13 +731,13 @@
    "gdp": "+0,3 % t/t (T3)",
    "cot": {
     "side": "vendeur",
-    "pct": 70.8,
+    "pct": 72.4,
     "net": null
    },
    "etat": "N-Dovish",
-   "note": "Neutre à vendeur : première baisse RBA pricée pour juin 2027 face à une Fed qui monte, PMI manufacturier flash à 45,7 ; chômage en repli (4,8 %), inflation à 4,9 % et COT moins vendeur (70,8 %) limitent la baisse.",
+   "note": "Neutre à vendeur : première baisse RBA pricée pour juin 2027 (~50 pb de baisses sur l'année) face à une Fed qui monte, PMI flash à 45,7, COT plus vendeur (72,4 %) ; minutes ouvertes à une hausse et inflation à 4,9 % limitent la baisse.",
    "horizon": null,
-   "upd": "20/12",
+   "upd": "27/12",
    "url": "https://app.notion.com/p/3c3c6fc6303d82eba2ff81721590f27b"
   },
   {
@@ -741,7 +746,7 @@
    "cb": "RBNZ",
    "rate": "3,00 %",
    "next": "09/12",
-   "proba": "Paris de février en recul au profit de mars",
+   "proba": "Mars reste le scénario central",
    "cpi": "3,7 % (T3)",
    "core": "—",
    "unemp": "5,7 %",
@@ -750,17 +755,17 @@
    "gdp": "+0,3 % t/t (T3)",
    "cot": {
     "side": "vendeur",
-    "pct": 73.4,
+    "pct": 74.0,
     "net": null
    },
    "etat": "N-Dovish",
-   "note": "Neutre à vendeur : PIB T3 décevant (+0,3 %) qui réduit les paris RBNZ de février face à une Fed qui monte, GDT -3,0 % ; COT moins vendeur (73,4 %) et déficit commercial réduit limitent la baisse.",
+   "note": "Neutre à vendeur : PIB T3 décevant (+0,3 %) qui réduit les paris RBNZ de février face à une Fed attendue en hausse (~85 %), GDT en baisse ; COT vendeur stable (74,0 %).",
    "horizon": null,
-   "upd": "20/12",
+   "upd": "27/12",
    "url": "https://app.notion.com/p/fdcc6fc6303d836fa482814444fd3270"
   }
  ],
- "cotDate": "16/12",
+ "cotDate": "21/12",
  "trades": [
   {
    "a": "AUDCHF",
@@ -976,33 +981,33 @@
  "alerts": [
   {
    "lvl": "high",
-   "t": "IPC de Tokyo cette nuit (0h30)",
-   "x": "Sous-jacent attendu à 3,2 % (2,9 % précédemment). Un chiffre fort rapprocherait une hausse de la BoJ en mars ; USDJPY bloqué sous 161,92, risque d'intervention vers 162-163 dans une liquidité très faible."
+   "t": "Minutes du FOMC mercredi 30/12 (20h)",
+   "x": "Elles doivent confirmer une majorité favorable à de nouvelles hausses pour garder janvier au-dessus de 80 % (≈ 85-86 % aujourd'hui). Un ton plus prudent, dans une semaine sans liquidité, déclencherait des prises de profits sur un dollar acheteur (COT 69,6 %)."
   },
   {
    "lvl": "high",
-   "t": "1er janvier : deux échéances",
-   "x": "Trump doit signer ou non la loi sur les puces (Pékin promet des représailles), et l'accord commercial Washington-Ottawa doit être trouvé (menace de 50 % sur l'automobile canadienne)."
+   "t": "CAD : échéance du 1er janvier",
+   "x": "Droits de douane américains à 50 % sur l'automobile et l'acier canadiens faute d'accord. Un accord pourrait déclencher un rachat de shorts (COT vendeur 81,2 %, extrême) : attendre la décision avant tout long USDCAD."
+  },
+  {
+   "lvl": "high",
+   "t": "USDJPY collé à 162",
+   "x": "Bute trois fois sur 161,92 ; résumé des opinions de la BoJ lundi. Pas de long au-delà de 162 (zone d'intervention)."
   },
   {
    "lvl": "med",
-   "t": "Trêve sino-américaine prolongée",
-   "x": "Jusqu'au 10 juillet 2027 : retour de l'appétit pour le risque, AUDUSD au-dessus de 0,65 et NZDUSD vers 0,5384."
+   "t": "Loi sur les puces : décision de Trump avant le 01/01",
+   "x": "Pékin promet des représailles ; risque pour l'AUD et le NZD malgré la trêve prolongée jusqu'au 10/07/2027."
   },
   {
    "lvl": "med",
-   "t": "VIX au plus bas depuis mi-octobre",
-   "x": "15,68 mercredi, sous 16 pour la première fois depuis le 13/10. Ouverture de la fenêtre du rallye de Noël, mais complaisance élevée avec un 10 ans à 5,03 %."
-  },
-  {
-   "lvl": "med",
-   "t": "Croissance US : GDPNow à 0,8 %",
-   "x": "La Fed d'Atlanta abaisse sa prévision du T4 (1,5 % le 17/12), alors que la hausse du 27/01 reste pricée à 85-86 %."
+   "t": "COT extrêmes",
+   "x": "CAD 81,2 % vendeur, CHF 75,2 %, NZD 74,0 %, AUD 72,4 % (en hausse) : positionnements très chargés, exposés à des rachats brusques."
   },
   {
    "lvl": "low",
-   "t": "Calendrier des fêtes",
-   "x": "Marchés fermés vendredi 25/12 ; lundi 28/12, Londres, Toronto, Sydney et Wellington restent fermés."
+   "t": "Risque détendu, fêtes peu liquides",
+   "x": "VIX à 14,83, plus bas depuis le 22/09, Peur & Avidité à 54 (neutre). Lundi, Londres, Toronto, Sydney et Wellington sont fermés ; vendredi 01/01 tous les marchés."
   }
  ],
  "calendar": [
