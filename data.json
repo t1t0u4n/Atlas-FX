@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-27T11:30",
- "updatedLabel": "Dim. 27/12 · 11h30 (Macro Map, COT du 21/12 et récap hebdo)",
+ "updated": "2026-12-28T19:30",
+ "updatedLabel": "Lun. 28/12 · 19h30 (clôtures US du jeudi 24/12, séance de lundi en cours)",
  "account": {
   "size": 25000,
   "dailyLoss": 1250,
   "dailyGainCap": 800
  },
  "market": {
-  "src": "VIX : clôture du jeu. 24/12 · Peur & Avidité : 54 au 24/12 (récap hebdo)",
+  "src": "VIX : clôture du jeu. 24/12 (14,82, valeur majoritaire ; le récap hebdo indique 14,83) · Peur & Avidité : 54 au 24/12 (récap hebdo)",
   "vix": {
-   "v": 14.83,
+   "v": 14.82,
    "p": 15.68,
    "hist": [
     {
@@ -144,7 +144,7 @@
     },
     {
      "d": "24/12",
-     "v": 14.83,
+     "v": 14.82,
      "fg": 54
     }
    ]
@@ -153,9 +153,50 @@
    "v": 54,
    "p": 40
   },
-  "context": "Mercredi 23/12 : le S&P 500 gagne 0,8 % (7 378,44), sa plus haute clôture depuis le 3/12, avec les 11 secteurs en hausse malgré un PCE sous-jacent au plus haut ; le Nasdaq prend 1,1 % et le VIX tombe à 15,68, au plus bas depuis le 13/10. Jeudi 24/12 : trêve sino-américaine prolongée jusqu'au 10/07/2027, S&P 500 vers +0,8 % en séance écourtée, dollar vers 106,2."
+  "context": "Jeudi 24/12 (séance écourtée) : S&P 500 +0,7 % (7 430,93), revenu à moins de 5 % de son record, Dow +0,9 % (50 539,15), Nasdaq +0,6 % ; deuxième semaine de hausse d'affilée et VIX à 14,82, plus bas depuis le 22/09. Lundi 28/12 : frappe américaine sur La Havane, Trump laisse entrer en vigueur la loi sur les puces, déficit commercial record ; dollar vers 106,4-106,5, S&P 500 vers −0,5 % et Nasdaq vers −0,8 % en séance."
  },
  "morning": [
+  {
+   "d": "28/12/26",
+   "tone": "down",
+   "ccy": {
+    "USD": [
+     "haussier",
+     "frappe sur Cuba et loi sur les puces : le dollar remonte vers 106,4-106,5 malgré un déficit commercial record et une Fed de Dallas à -1,9"
+    ],
+    "EUR": [
+     "neutre/baissier",
+     "EURUSD vers 1,0670-1,0680, tout près de son plus bas de l'année"
+    ],
+    "GBP": [
+     "neutre/baissier",
+     "marchés fermés, GBPUSD vers 1,2772"
+    ],
+    "JPY": [
+     "baissier",
+     "résumé de la BoJ sans calendrier, USDJPY au-dessus de 162,50 et au plus haut depuis juillet"
+    ],
+    "CHF": [
+     "neutre/baissier",
+     "aucun effet refuge, USDCHF vers 0,8670"
+    ],
+    "CAD": [
+     "baissier",
+     "marchés fermés, USDCAD vers 1,4360-1,4390 dans son range"
+    ],
+    "AUD": [
+     "neutre/baissier",
+     "fin de sept séances de hausse, AUDUSD vers 0,6500"
+    ],
+    "NZD": [
+     "neutre/baissier",
+     "NZDUSD retombe vers 0,5365 avec les tensions sur les puces"
+    ]
+   },
+   "pos": "Aucune position ouverte ni ordre en attente.",
+   "next": "Mar. 29/12 : services de la Fed de Dallas. Mer. 30/12 : minutes du FOMC, inflation espagnole (4 % attendu). Jeu. 31/12 : PMI manufacturier chinois (49,4 attendu), inscriptions au chômage. Ven. 01/01 : marchés fermés, loi sur les puces en vigueur, échéance Washington-Ottawa. Début janvier : ISM (5 et 7/01), emploi US et canadien (8/01).",
+   "key": "La frappe sur Cuba et la loi sur les puces relancent le dollar vers ses sommets, et l'USDJPY au-dessus de 162,50 entre dans la zone où une intervention japonaise devient très probable."
+  },
   {
    "d": "24/12/26",
    "tone": "flat",
@@ -524,47 +565,6 @@
    "pos": "Aucune position ouverte ni ordre en attente.",
    "next": "Mar. 15/12 : chômage britannique, PPI américain, rencontre Trump-Xi au G20. Mer. 16/12 : inflation britannique, PMI flash, ventes au détail américaines. Jeu. 17/12 : BCE, BoE, emploi australien. Ven. 18/12 : BoJ.",
    "key": "Le dollar touche ses plus hauts de l'année face à presque toutes les majeures, porté par une Fed toujours ferme, alors que l'inflation canadienne bien plus faible que prévu enterre de nouvelles hausses de la BoC."
-  },
-  {
-   "d": "11/12/26",
-   "tone": "down",
-   "ccy": {
-    "USD": [
-     "haussier",
-     "prises de bénéfices vers 105,2 après un plus haut de 21 mois, mais Goolsbee et Barkin restent fermes"
-    ],
-    "EUR": [
-     "neutre/baissier",
-     "rebond technique vers 1,081 depuis le plus bas d'un an"
-    ],
-    "GBP": [
-     "neutre/baissier",
-     "PIB d'octobre à 0,0 %, BoE peut-être en fin de cycle, GBPUSD vers 1,294"
-    ],
-    "JPY": [
-     "neutre",
-     "la BoJ envisage d'autres hausses après décembre, USDJPY revenu vers 161"
-    ],
-    "CHF": [
-     "neutre/baissier",
-     "devise la plus forte du jour, USDCHF vers 0,858"
-    ],
-    "CAD": [
-     "neutre/baissier",
-     "USDCAD vers 1,436, pétrole au plus bas depuis août"
-    ],
-    "AUD": [
-     "baissier",
-     "MYEFO sans effet sur la RBA, AUDUSD au plus bas depuis novembre 2025 puis vers 0,652"
-    ],
-    "NZD": [
-     "neutre/baissier",
-     "rebond vers 0,539 après un plus bas depuis 2009"
-    ]
-   },
-   "pos": "Aucune position ouverte ni ordre en attente.",
-   "next": "Ce soir : échéance du financement de l'État fédéral américain (risque de shutdown). Lun. 14/12 : Tankan et IPC canadien. Jeu. 17/12 : BCE et BoE. Ven. 18/12 : BoJ.",
-   "key": "Le dollar corrige après son plus haut de 21 mois grâce à la baisse des rendements et à l'effondrement du pétrole, mais les membres de la Fed restent fermes, alors que le PIB britannique déçoit et que la BoJ prépare des hausses au-delà de décembre."
   }
  ],
  "macro": [
@@ -981,33 +981,33 @@
  "alerts": [
   {
    "lvl": "high",
+   "t": "USDJPY au-dessus de 162,50",
+   "x": "Plus haut depuis fin juillet, sans intervention de Tokyo pour l'instant ; liquidité de fin d'année très faible. Ton Morning passe le JPY en baissier, la Macro Map le garde N-Dovish. Pas de long au-delà de 162 : risque d'intervention très élevé."
+  },
+  {
+   "lvl": "high",
    "t": "Minutes du FOMC mercredi 30/12 (20h)",
-   "x": "Elles doivent confirmer une majorité favorable à de nouvelles hausses pour garder janvier au-dessus de 80 % (≈ 85-86 % aujourd'hui). Un ton plus prudent, dans une semaine sans liquidité, déclencherait des prises de profits sur un dollar acheteur (COT 69,6 %)."
+   "x": "Dollar vers 106,4-106,5, près du plus haut de 21 mois (106,65), hausse de janvier pricée à 85-86 %. Un ton plus prudent déclencherait des prises de profits sur une position acheteuse encombrée."
+  },
+  {
+   "lvl": "high",
+   "t": "Loi sur les puces en vigueur après le 1er janvier",
+   "x": "Trump ne la signera pas mais la laisse entrer en vigueur ; Pékin parle d'un « coup porté ». Semi-conducteurs en recul, AUD (vers 0,6500) et NZD (vers 0,5365) pénalisés."
   },
   {
    "lvl": "high",
    "t": "CAD : échéance du 1er janvier",
-   "x": "Droits de douane américains à 50 % sur l'automobile et l'acier canadiens faute d'accord. Un accord pourrait déclencher un rachat de shorts (COT vendeur 81,2 %, extrême) : attendre la décision avant tout long USDCAD."
-  },
-  {
-   "lvl": "high",
-   "t": "USDJPY collé à 162",
-   "x": "Bute trois fois sur 161,92 ; résumé des opinions de la BoJ lundi. Pas de long au-delà de 162 (zone d'intervention)."
+   "x": "Toujours pas d'accord Washington-Ottawa, menace de 50 % sur l'automobile et l'acier. COT vendeur à 81,2 % : rachat de shorts possible en cas d'accord."
   },
   {
    "lvl": "med",
-   "t": "Loi sur les puces : décision de Trump avant le 01/01",
-   "x": "Pékin promet des représailles ; risque pour l'AUD et le NZD malgré la trêve prolongée jusqu'au 10/07/2027."
+   "t": "Frappe américaine sur Cuba",
+   "x": "Opération présentée comme limitée, sans autre frappe prévue. Le dollar profite de la prudence, pas le franc (USDCHF vers 0,8670)."
   },
   {
    "lvl": "med",
-   "t": "COT extrêmes",
-   "x": "CAD 81,2 % vendeur, CHF 75,2 %, NZD 74,0 %, AUD 72,4 % (en hausse) : positionnements très chargés, exposés à des rachats brusques."
-  },
-  {
-   "lvl": "low",
-   "t": "Risque détendu, fêtes peu liquides",
-   "x": "VIX à 14,83, plus bas depuis le 22/09, Peur & Avidité à 54 (neutre). Lundi, Londres, Toronto, Sydney et Wellington sont fermés ; vendredi 01/01 tous les marchés."
+   "t": "Croissance US en question",
+   "x": "Déficit commercial des biens record à 162,7 Md$, Fed de Dallas à −1,9 ; Goldman abaisse le T4 à 1,9 %."
   }
  ],
  "calendar": [
@@ -1477,7 +1477,7 @@
   "Risque : 3★ = 0,3 % · 4★ = 0,5-0,7 % · 5★ = 1 %."
  ],
  "stocks": {
-  "context": "Le rallye de Noël démarre malgré un PCE tenace : la trêve sino-américaine prolongée rassure sur les puces. Restent l'échéance du 1er janvier pour la loi sur les puces et un 10 ans à 5 %.",
+  "context": "Le rallye de Noël bute sur la loi sur les puces et la frappe sur Cuba. Avec un VIX au plus bas depuis septembre, la complaisance est élevée avant les minutes du FOMC et l'échéance du 1er janvier.",
   "criteria": [
    "Thèse en une phrase : pourquoi cette entreprise, pourquoi maintenant",
    "Croissance du chiffre d'affaires et des bénéfices",
@@ -1488,42 +1488,74 @@
    "Niveau technique d'entrée, stop et objectif"
   ],
   "market": {
-   "date": "Mer. 23/12 (clôture) · jeudi 24/12 séance écourtée",
+   "date": "Jeu. 24/12 (clôture, semaine du 21 au 24/12) · lundi 28/12 en séance",
    "idx": [
     {
      "n": "S&P 500",
-     "v": "7 378,44",
-     "c": 0.82,
-     "w": 1.06
+     "v": "7 430,93",
+     "c": 0.71,
+     "w": 1.78
     },
     {
      "n": "Nasdaq Composite",
-     "v": "25 028,96",
-     "c": 1.14,
-     "w": 0.57
+     "v": "25 187,15",
+     "c": 0.63,
+     "w": 1.2
     },
     {
      "n": "Dow Jones",
-     "v": "50 106,46",
-     "c": 0.65,
-     "w": 1.07
+     "v": "50 539,15",
+     "c": 0.86,
+     "w": 1.95
     },
     {
      "n": "VIX",
-     "v": "15,68",
-     "c": -9.63,
-     "w": -9.83
+     "v": "14,82",
+     "c": -5.48,
+     "w": -14.78
     }
    ],
    "notes": [
-    "Mercredi 23/12 : plus haute clôture du S&P 500 depuis le 3/12, les 11 secteurs en hausse ; le Dow repasse au-dessus de 50 000.",
-    "Nvidia rebondit de 4,4 % avec la prolongation de la trêve sino-américaine, et les compagnies aériennes profitent de la baisse du pétrole.",
-    "Jeudi 24/12 : séance écourtée (clôture à 19h, heure de Paris), S&P 500 vers +0,8 % en séance selon ton Morning."
+    "Semaine du 21 au 24/12 : S&P 500 +1,8 %, Dow +1,9 %, Nasdaq +1,2 % ; deuxième semaine de hausse d'affilée.",
+    "Le S&P 500 revient à moins de 5 % de son record ; le VIX a chuté de 59 % en cinq semaines, un record depuis 1990.",
+    "Lundi 28/12 en séance : S&P 500 vers −0,5 %, Nasdaq vers −0,8 %, semi-conducteurs et transport en recul, selon ton Morning."
    ],
-   "src": "AP, TheStreet, Swingfolio, Stock Market Watch"
+   "src": "AP, Kalkine, 24/7 Wall St., Stock Market Watch"
   }
  },
  "news": [
+  {
+   "d": "24/12",
+   "src": "AP",
+   "t": "How major US stock indexes fared Thursday 12/24/2026",
+   "fr": "Deuxième semaine de hausse d'affilée : S&P 500 +0,7 % à 7 430,93 en séance écourtée, revenu à moins de 5 % de son record ; Dow +0,9 % à 50 539,15, Nasdaq +0,6 % à 25 187,15.",
+   "url": "https://www.thetelegraph.com/business/article/how-major-us-stock-indexes-fared-thursday-22596909.php",
+   "tag": "Actions"
+  },
+  {
+   "d": "28/12",
+   "src": "Kalkine",
+   "t": "How the VIX Slumped to Its Lowest Close Since September 22",
+   "fr": "Le VIX passe de 23,76 le 16/12 à moins de 15 le 24/12, son plus bas depuis le 22/09, avec le rebond du S&P 500.",
+   "url": "https://kalkine.com/news/general-news/how-the-vix-slumped-to-its-lowest-close-since-september-22",
+   "tag": "Macro"
+  },
+  {
+   "d": "26/12",
+   "src": "24/7 Wall St. (AOL)",
+   "t": "The VIX Just Fell 59% in Five Weeks",
+   "fr": "Plus forte baisse du VIX sur cinq semaines depuis 1990 en clôtures hebdomadaires, pendant que le S&P 500 gagnait 7,5 %.",
+   "url": "https://www.aol.com/articles/vix-just-fell-59-five-203244000.html",
+   "tag": "Macro"
+  },
+  {
+   "d": "24/12",
+   "src": "Andra Markets",
+   "t": "Thin holiday tape lifts risk broadly as vol collapses into year end",
+   "fr": "Séance calme et peu liquide : 23 hausses pour 3 baisses dans le monde, VVIX au plus bas de 52 semaines.",
+   "url": "https://andramarkets.com/reports/2026-12-24/",
+   "tag": "Macro"
+  },
   {
    "d": "23/12",
    "src": "AP",
@@ -1650,38 +1682,6 @@
    "t": "Why Did the VIX Drop 14.26% to 20.38 While Still Sitting 36.32% Higher for 2026?",
    "fr": "Le VIX chute de 3,39 points à 20,38, juste au-dessus du seuil de 20 associé à un marché calme.",
    "url": "https://kalkine.com/news/general-news/why-did-the-vix-drop-1426-to-2038-while-still-sitting-3632-higher-for-2026",
-   "tag": "Macro"
-  },
-  {
-   "d": "17/12",
-   "src": "Portfolio Terminal",
-   "t": "Stock Market Close December 17, 2026: S&P 500 7,196.60 (+3.19%)",
-   "fr": "Le 10 ans remonte à 4,971 % malgré le rallye des actions.",
-   "url": "https://portfolio-terminal.com/markets/stock-market-close/december-17-2026",
-   "tag": "Macro"
-  },
-  {
-   "d": "16/12",
-   "src": "AP",
-   "t": "How major US stock indexes fared Wednesday 12/16/2026",
-   "fr": "Meilleure séance depuis le lendemain de Thanksgiving : S&P 500 +1,2 % à 6 974,08, Nasdaq +1,5 %, portés par Micron et Nvidia ; les compagnies aériennes reculent avec le pétrole.",
-   "url": "https://www.beloud.com/news/152814649",
-   "tag": "Actions"
-  },
-  {
-   "d": "16/12",
-   "src": "Swingfolio",
-   "t": "US Close 16 Dec 2026: S&P 500 +1.17%, AMD +9.30%",
-   "fr": "Rebond des fabricants de puces : AMD +9,3 %, Micron +7,9 % sur un accord mémoire avec Apple ; VIX à 23,77.",
-   "url": "https://swingfolio.com/daily/us/2026-12-16/afternoon",
-   "tag": "Actions"
-  },
-  {
-   "d": "16/12",
-   "src": "Portfolio Terminal",
-   "t": "Stock Market Close December 16, 2026: S&P 500 6,974.08 (+1.17%)",
-   "fr": "Le VIX clôture à 23,77 et le 10 ans remonte à 4,895 %.",
-   "url": "https://portfolio-terminal.com/markets/stock-market-close/december-16-2026",
    "tag": "Macro"
   }
  ],
