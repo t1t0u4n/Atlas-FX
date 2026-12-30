@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-29T19:30",
- "updatedLabel": "Mar. 29/12 · 19h30 (clôtures US du lundi 28/12, séance de mardi en cours)",
+ "updated": "2026-12-30T19:30",
+ "updatedLabel": "Mer. 30/12 · 19h30 (clôtures US du mardi 29/12, séance de mercredi en cours)",
  "account": {
   "size": 25000,
   "dailyLoss": 1250,
   "dailyGainCap": 800
  },
  "market": {
-  "src": "VIX : clôture du lun. 28/12 (15,43, chiffre final Cboe et valeur majoritaire) · Peur & Avidité : 54 au 24/12 (récap hebdo)",
+  "src": "VIX : clôture du mar. 29/12 (15,55, valeur majoritaire) · Peur & Avidité : 54 au 24/12 (récap hebdo)",
   "vix": {
-   "v": 15.43,
-   "p": 14.82,
+   "v": 15.55,
+   "p": 15.43,
    "hist": [
     {
      "d": "18/11",
@@ -151,6 +151,11 @@
      "d": "28/12",
      "v": 15.43,
      "fg": null
+    },
+    {
+     "d": "29/12",
+     "v": 15.55,
+     "fg": null
     }
    ]
   },
@@ -158,9 +163,50 @@
    "v": 54,
    "p": 40
   },
-  "context": "Lundi 28/12 : léger repli après la frappe américaine sur Cuba et les craintes sur les puces, S&P 500 −0,2 % (7 418,97), Nasdaq −0,4 %, la Big Tech pesant le plus ; le VIX remonte à 15,43 après un pic à 17,29 avant l'ouverture. Mardi 29/12 : pas d'escalade, dollar stable vers 106,35, mais 10 ans vers 5,08 % ; actions sans direction en séance."
+  "context": "Mardi 29/12 : le S&P 500 recule de 0,3 % (7 393,40) et le Nasdaq de 0,6 %, plombés par la Big Tech (Alphabet, puces) ; environ 58 % des valeurs du S&P 500 finissent en baisse, le VIX remonte à 15,55. Mercredi 30/12 : dollar vers 106,80, plus haute clôture depuis mars 2025, EURUSD au plus bas de 22 mois après une inflation espagnole plus faible que prévu ; minutes du FOMC à 20h."
  },
  "morning": [
+  {
+   "d": "30/12/26",
+   "tone": "up",
+   "ccy": {
+    "USD": [
+     "haussier",
+     "plus haute clôture depuis mars 2025, indice dollar vers 106,80 avant les minutes de 20 h, malgré un PMI de Chicago décevant (53,9)"
+    ],
+    "EUR": [
+     "baissier",
+     "inflation espagnole sous les attentes (3,5 %), EURUSD casse 1,0662 et touche un plus bas de 22 mois vers 1,0605-1,0620"
+    ],
+    "GBP": [
+     "neutre/baissier",
+     "troisième séance de baisse, GBPUSD vers 1,2720"
+    ],
+    "JPY": [
+     "baissier",
+     "brusque rebond du yen vers 162,05 qui fait craindre une intervention, USDJPY revenu vers 162,30"
+    ],
+    "CHF": [
+     "neutre/baissier",
+     "USDCHF stable sous 0,8700"
+    ],
+    "CAD": [
+     "baissier",
+     "chute du pétrole et échéance tarifaire du 1er janvier, USDCAD au-dessus de 1,4400"
+    ],
+    "AUD": [
+     "neutre/baissier",
+     "AUDUSD repasse sous 0,6500, vers 0,6478"
+    ],
+    "NZD": [
+     "neutre/baissier",
+     "léger recul, toujours près des plus bas depuis 2009"
+    ]
+   },
+   "pos": "Aucune position ouverte ni ordre en attente.",
+   "next": "Ce soir 20h : minutes du FOMC. Jeu. 31/12 : PMI manufacturier chinois (49,4 attendu), inscriptions au chômage. Ven. 01/01 : marchés fermés, loi sur les puces en vigueur, droits de douane de 50 % sur les véhicules canadiens. Lun. 04/01 : PMI britanniques ; ISM (5 et 7/01), inflation zone euro et emploi US et canadien (8/01).",
+   "key": "Le dollar aborde les minutes de la Fed au plus haut depuis début 2025, et l'EURUSD a cassé 1,0662 après une inflation espagnole plus faible que prévu, alors que l'USDJPY reste exposé à une intervention dans une liquidité de fin d'année très mince."
+  },
   {
    "d": "29/12/26",
    "tone": "flat",
@@ -529,47 +575,6 @@
    "pos": "Aucune position ouverte ni ordre en attente.",
    "next": "Ce soir : PIB néo-zélandais (22h45). Jeu. 17/12 : emploi australien (1h30), BoE (13h), BCE (14h15), inscriptions au chômage et Philly Fed. Ven. 18/12 : inflation japonaise et BoJ.",
    "key": "Le dollar atteint un nouveau plus haut de 21 mois face à des devises fragilisées par des PMI décevants, et la BoE devient la décision la plus incertaine de demain après une inflation britannique plus faible que prévu."
-  },
-  {
-   "d": "15/12/26",
-   "tone": "flat",
-   "ccy": {
-    "USD": [
-     "haussier",
-     "PPI sous-jacent à 0,4 %, indice dollar à 106,11 puis repli, position acheteuse très encombrée"
-    ],
-    "EUR": [
-     "neutre/baissier",
-     "ZEW allemand en chute à 24,0, EURUSD à 1,0722 avant un rebond"
-    ],
-    "GBP": [
-     "neutre/baissier",
-     "chômage à 4,7 % et salaires au plus faible depuis 2020, vote de la BoE très serré"
-    ],
-    "JPY": [
-     "neutre/baissier",
-     "USDJPY brièvement au-dessus de 162, BoJ déjà pricée"
-    ],
-    "CHF": [
-     "neutre/baissier",
-     "prix à la production à 1,8 % sur un an, sans vrai soutien pour le franc"
-    ],
-    "CAD": [
-     "baissier",
-     "mises en chantier solides, mais USDCAD à un nouveau plus haut de l'année"
-    ],
-    "AUD": [
-     "baissier",
-     "devise la plus faible du jour, données chinoises décevantes, AUDUSD sous 0,6440"
-    ],
-    "NZD": [
-     "neutre/baissier",
-     "NZDUSD vers 0,5350, toujours au plus bas depuis 2009"
-    ]
-   },
-   "pos": "Aucune position ouverte ni ordre en attente.",
-   "next": "Ce soir : Williams (Fed), Macklem (BoC), dîner Trump-Xi. Mer. 16/12 : inflation britannique (3,7 % attendu), PMI flash, ventes au détail américaines. Jeu. 17/12 : PIB néo-zélandais, emploi australien, BoE, BCE. Ven. 18/12 : BoJ.",
-   "key": "Le dollar atteint un plus haut de 21 mois mais ne profite plus des bonnes surprises, car la hausse de janvier est déjà largement pricée ; l'inflation britannique de demain sera décisive pour la BoE."
   }
  ],
  "macro": [
@@ -579,7 +584,7 @@
    "cb": "Fed",
    "rate": "4,00-4,25 %",
    "next": "27/01",
-   "proba": "Hausse du 27/01 ≈ 83-85 %, mars ≈ 63 %",
+   "proba": "Hausse du 27/01 ≈ 83 %, ≈ 61 pb en 2027",
    "cpi": "3,7 % (nov.)",
    "core": "3,4 % (PCE sous-jacent, nov.)",
    "unemp": "4,0 %",
@@ -986,33 +991,33 @@
  "alerts": [
   {
    "lvl": "high",
-   "t": "USDJPY vers 162,6-162,8",
-   "x": "Plus haut de cinq mois à 162,91 lundi ; le yen perd environ 4 % sur l'année. Les interventions de 2026 ont provoqué des mouvements de plus de 500 pips : risque maximal dans une liquidité de fin d'année faible. Pas de long au-delà de 162."
+   "t": "Minutes du FOMC ce soir 20h",
+   "x": "Point clé : combien de membres voient une hausse « lors des prochaines réunions ». Hausse de janvier pricée à environ 83 %, dollar vers 106,80 au plus haut depuis mars 2025 : un ton prudent déclencherait des prises de profits."
   },
   {
    "lvl": "high",
-   "t": "Minutes du FOMC demain 20h",
-   "x": "Hausse de janvier pricée à 83-85 % et mars à environ 63 %, 10 ans vers 5,08 % et 2 ans vers 4,89 %. Un ton plus prudent pourrait faire reculer un dollar acheteur très encombré (indice vers 106,35, +8 % sur l'année)."
+   "t": "EURUSD casse 1,0662",
+   "x": "Plus bas de 22 mois vers 1,0605-1,0620 après l'inflation espagnole à 3,5 % (3,7 % attendu). Ton Morning passe l'EUR en baissier ; la Macro Map le garde N-Dovish (à revoir dimanche)."
+  },
+  {
+   "lvl": "high",
+   "t": "USDJPY : soupçon d'intervention",
+   "x": "Brusque repli de 162,79 à 162,05 en Asie sans annonce officielle, puis retour vers 162,30. Monex rappelle que la paire reste en zone d'intervention : prudence sur tout long."
   },
   {
    "lvl": "high",
    "t": "1er janvier : puces et Canada",
-   "x": "Loi sur les puces en vigueur et droits de douane de 50 % sur les véhicules canadiens, toujours sans accord annoncé. COT CAD vendeur à 81,2 % : rachat de shorts possible en cas d'accord."
+   "x": "Loi sur les puces en vigueur et droits de douane de 50 % sur les véhicules canadiens sans accord annoncé ; USDCAD au-dessus de 1,4400 avec la chute du pétrole (WTI vers 76,8 $). COT CAD vendeur à 81,2 %."
   },
   {
    "lvl": "med",
-   "t": "Cuba : pas d'escalade pour l'instant",
-   "x": "Cuba rompt ses relations diplomatiques, Trump prévient qu'il « pourrait y avoir d'autres » frappes ; Pékin juge ses relations avec Washington stables."
+   "t": "GBPUSD près de son plus bas de 20 mois",
+   "x": "Vers 1,2720 après trois séances de baisse, sous le range 1,2750-1,2800 ; plus bas à 1,2710."
   },
   {
    "lvl": "med",
-   "t": "EURUSD au plancher",
-   "x": "Vers 1,0670-1,0680, entre le plus bas de 1,0662 et la moyenne 200 heures (1,0690) ; Stournaras juge une pause de la BCE très probable. L'euro perd environ 9 % sur l'année."
-  },
-  {
-   "lvl": "low",
-   "t": "Fin d'année peu liquide",
-   "x": "Marchés fermés vendredi 01/01, reprise des grandes données avec l'ISM le 05/01."
+   "t": "PMI chinois demain",
+   "x": "PMI manufacturier attendu à 49,4 : test pour l'AUD (vers 0,6478) et le NZD, déjà pénalisés par les tensions sur les puces."
   }
  ],
  "calendar": [
@@ -1482,7 +1487,7 @@
   "Risque : 3★ = 0,3 % · 4★ = 0,5-0,7 % · 5★ = 1 %."
  ],
  "stocks": {
-  "context": "Wall Street tient bien malgré Cuba et les puces : le S&P 500 gagne environ 8,4 % sur l'année. Le vrai risque vient des taux, avec un 10 ans au-dessus de 5 % avant les minutes du FOMC.",
+  "context": "La fin d'année s'essouffle sous le poids de la Big Tech et d'un 10 ans au-dessus de 5 %. Les minutes du FOMC et l'entrée en vigueur de la loi sur les puces le 1er janvier sont les derniers tests de 2026.",
   "criteria": [
    "Thèse en une phrase : pourquoi cette entreprise, pourquoi maintenant",
    "Croissance du chiffre d'affaires et des bénéfices",
@@ -1493,42 +1498,66 @@
    "Niveau technique d'entrée, stop et objectif"
   ],
   "market": {
-   "date": "Lun. 28/12 (clôture) · mardi 29/12 en séance",
+   "date": "Mar. 29/12 (clôture) · mercredi 30/12 en séance",
    "idx": [
     {
      "n": "S&P 500",
-     "v": "7 418,97",
-     "c": -0.16,
-     "w": -0.16
+     "v": "7 393,40",
+     "c": -0.34,
+     "w": -0.51
     },
     {
      "n": "Nasdaq Composite",
-     "v": "25 090,63",
-     "c": -0.38,
-     "w": -0.38
+     "v": "24 936,33",
+     "c": -0.61,
+     "w": -1.0
     },
     {
      "n": "Dow Jones",
-     "v": "50 481,92",
-     "c": -0.11,
-     "w": -0.11
+     "v": "50 455,94",
+     "c": -0.05,
+     "w": -0.16
     },
     {
      "n": "VIX",
-     "v": "15,43",
-     "c": 4.12,
-     "w": 4.12
+     "v": "15,55",
+     "c": 0.78,
+     "w": 4.93
     }
    ],
    "notes": [
-    "Lundi 28/12 : repli limité après la frappe sur Cuba et les craintes sur les puces ; le S&P 500 tient sa moyenne à 200 jours.",
-    "Les valeurs défensives (énergie, consommation de base) résistent, la Big Tech recule.",
-    "Adjudications à 2 et 5 ans en manque de demande : le 10 ans reste au-dessus de 5 %."
+    "Mardi 29/12 : deuxième séance de baisse, menée par Alphabet et les puces (Micron −4,5 %) ; environ 58 % des valeurs du S&P 500 reculent.",
+    "Sur l'année, le S&P 500 gagne environ 8 %, le Nasdaq 7,3 % et le Dow 5 %.",
+    "Mercredi 30/12 en séance : actions en recul sur les doutes autour de l'IA, selon ton Morning."
    ],
-   "src": "AP, TheStreet, Lead-Lag Report, Stock Market Watch"
+   "src": "AP, Swingfolio, Stock Market Watch"
   }
  },
  "news": [
+  {
+   "d": "29/12",
+   "src": "AP",
+   "t": "How major US stock indexes fared Tuesday 12/29/2026",
+   "fr": "Nouveau recul mené par la Big Tech : S&P 500 −0,3 % à 7 393,40, Nasdaq −0,6 % ; environ 58 % des valeurs du S&P 500 finissent en baisse, les rendements montent.",
+   "url": "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-tuesday-12-29-2026/",
+   "tag": "Actions"
+  },
+  {
+   "d": "29/12",
+   "src": "Swingfolio",
+   "t": "US Close 29 Dec 2026: S&P 500 -0.34%, IONQ +8.39%",
+   "fr": "Puces et Alphabet en baisse (Micron −4,5 %), indice dollar à 106,78, 10 ans à 5,06 %, VIX à 15,55.",
+   "url": "https://swingfolio.com/daily/us/2026-12-29/afternoon",
+   "tag": "Actions"
+  },
+  {
+   "d": "29/12",
+   "src": "Stock Market Watch",
+   "t": "Market Digest — Tuesday, December 29, 2026",
+   "fr": "Inquiétudes géopolitiques et hausse des rendements pèsent : Cuba rompt ses relations diplomatiques après les frappes américaines.",
+   "url": "https://stockmarketwatch.com/digest/2026-12-29",
+   "tag": "Macro"
+  },
   {
    "d": "28/12",
    "src": "AP",
@@ -1663,30 +1692,6 @@
    "t": "Market Digest — Monday, December 21, 2026",
    "fr": "Dow à 49 799,83, Nasdaq à 25 017,28 ; clôture anticipée à 13h (heure de New York) le 24/12 et marchés fermés le 25/12.",
    "url": "https://stockmarketwatch.com/digest/2026-12-21",
-   "tag": "Actions"
-  },
-  {
-   "d": "18/12",
-   "src": "AP",
-   "t": "How major US stock indexes fared Friday 12/18/2026",
-   "fr": "Le S&P 500 gagne 1,5 % à 7 301,33 et finit sa meilleure série de trois séances depuis avril 2025, revenu à 6,6 % de son record après avoir chuté de près de 12 % en début de semaine.",
-   "url": "https://www.thetelegraph.com/business/article/how-major-us-stock-indexes-fared-friday-12-18-2026-22588292.php",
-   "tag": "Actions"
-  },
-  {
-   "d": "18/12",
-   "src": "Closing Look",
-   "t": "Friday, December 18, 2026",
-   "fr": "Les 11 secteurs finissent en hausse et 80 % des valeurs du S&P 500 progressent ; Nike et Micron reculent de 6,65 % ; VIX à 17,39.",
-   "url": "https://closinglook.substack.com/p/friday-december-18-2026",
-   "tag": "Actions"
-  },
-  {
-   "d": "18/12",
-   "src": "Stock Market Watch",
-   "t": "Market Digest — Friday, December 18, 2026",
-   "fr": "Une quadruple sorcière record de 7 600 milliards de dollars passe sans encombre ; Nasdaq à 24 888,18, Dow à 49 574,63.",
-   "url": "https://stockmarketwatch.com/digest/2026-12-18",
    "tag": "Actions"
   }
  ],
